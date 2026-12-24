@@ -10,6 +10,7 @@
 - Officer of the Order of Merit of Wallonia (2025, Belgium).
 - Co-initiator of the AI4Humanity campaign behind France's Villani mission (2018); contributed to the France IA national strategy and the EU High-Level Expert Group on AI, and co-authored the Holberton-Turing Oath on AI ethics.
 - Founder of Freedom.AI, an applied AI lab building production-grade GenAI across cloud, on-premise and edge.
+- Co-author, with Marylene Delbourg-Delphis, of the book "Working with Another Intelligence — Why AI Success Depends More on People Than Technology", out on 12 January 2027 as an ebook and paperback, in English and in French: https://working-with-another-intelligence.com
 
 ## Method
 
