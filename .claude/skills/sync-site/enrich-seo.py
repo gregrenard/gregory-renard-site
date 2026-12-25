@@ -60,7 +60,7 @@ PERSON = {
         "https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard",
         "https://scholar.google.com/citations?user=Khit-6kAAAAJ&hl=fr",
         "https://github.com/gregrenard/",
-        "https://twitter.com/Redo",
+        "https://x.com/Redo",
         "https://www.youtube.com/@GregoryRenard",
     ],
 }

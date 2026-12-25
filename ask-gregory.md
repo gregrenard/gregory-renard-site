@@ -169,7 +169,7 @@ He is open to hearing from people with ambitious GenAI ideas at any time, to see
 - Wikipedia (French): https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard
 - Google Scholar: https://scholar.google.com/citations?user=Khit-6kAAAAJ&hl=fr
 - GitHub: https://github.com/gregrenard/
-- X: https://twitter.com/Redo
+- X: https://x.com/Redo
 - YouTube: https://www.youtube.com/@GregoryRenard
 
 ## Scope of this page

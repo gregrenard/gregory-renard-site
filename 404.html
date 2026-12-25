@@ -12,7 +12,7 @@
    Guard: never redirect to the same path (avoids loops if a real page momentarily 404s). */
 (function () {
   var MAP = { 'services': '/Advisory-Execution', 'keynotes-speaker': '/Keynote-Speaker' };
-  var PAGES = ['Why','Contact','Ethics','Press','Publications','Keynote-Speaker','AI-Transformation','AI-Lab','Advisory-Execution'];
+  var PAGES = ['Why','Contact','Ethics','Press','Publications','Keynote-Speaker','Method','Essays','AI-for-Good-2026','WEF-Digital-Safety-2026','AI-for-Humanity-2018','AI-Transformation','AI-Lab','Advisory-Execution'];
   var raw = location.pathname.replace(/^\/+/, '').replace(/\/+$/, '').replace(/\.html$/i, '');
   var key = raw.toLowerCase();
   var dest = MAP[key] || null;
