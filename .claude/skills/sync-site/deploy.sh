@@ -62,7 +62,10 @@ echo "==> 6/6  bump sitemap <lastmod> to today"
 TODAY="$(date +%F)"
 sed -i '' "s|<lastmod>[^<]*</lastmod>|<lastmod>$TODAY</lastmod>|g" sitemap.xml
 
-echo "==> 7/7  static pre-render (headless): real content for no-JS / non-JS crawlers"
+echo "==> 6b/7 French twins: fr/<page>.html + hreflang + bilingual sitemap (build-fr.py)"
+python3 "$SKILL_DIR/build-fr.py"
+
+echo "==> 7/7  static pre-render (headless, EN + FR): real content for no-JS / non-JS crawlers"
 python3 "$SKILL_DIR/prerender.py"
 
 echo

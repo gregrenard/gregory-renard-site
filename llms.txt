@@ -31,6 +31,10 @@ Gregory Renard's Cognitive Orchestration™ approach is a proven three-phase App
 - [WEF Digital Safety 2026](https://gregory-renard.com/WEF-Digital-Safety-2026): Recap of Gregory Renard's participation as invited expert at the World Economic Forum's Global Coalition for Digital Safety workshop (San Francisco, 23 July 2026) — shaping the "Best Practices for Child-Safe AI Systems" white paper.
 - [AI for Humanity 2018](https://gregory-renard.com/AI-for-Humanity-2018): Recap of the Élysée Palace dinner with President Emmanuel Macron on the eve of France's national AI strategy (28 March 2018) — Gregory Renard as one of the three co-initiators of AI4Humanity, at a table with Yann LeCun, Sam Altman, Demis Hassabis and Fei-Fei Li.
 
+## French version
+
+Every page above also exists in French under /fr/ (same names): [Accueil](https://gregory-renard.com/fr/), [Méthode](https://gregory-renard.com/fr/Method), [Essais](https://gregory-renard.com/fr/Essays), [Mon parcours](https://gregory-renard.com/fr/Why), [Conférencier](https://gregory-renard.com/fr/Keynote-Speaker), [Éthique](https://gregory-renard.com/fr/Ethics), [Publications](https://gregory-renard.com/fr/Publications), [Presse](https://gregory-renard.com/fr/Press), [Contact](https://gregory-renard.com/fr/Contact), [AI for Good 2026](https://gregory-renard.com/fr/AI-for-Good-2026), [WEF Digital Safety 2026](https://gregory-renard.com/fr/WEF-Digital-Safety-2026), [AI for Humanity 2018](https://gregory-renard.com/fr/AI-for-Humanity-2018). Each page declares its twin with hreflang.
+
 ## Retired URLs
 
 These paths still return HTTP 200 but are redirect stubs with no content of their own —

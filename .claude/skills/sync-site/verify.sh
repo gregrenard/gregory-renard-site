@@ -45,7 +45,7 @@ for n in $SUBPAGES; do
 done
 
 echo "--- (e) every local asset reference resolves ---"
-for t in $(grep -rhoE "assets/[A-Za-z0-9%@_./-]+\.(png|jpg|jpeg|webp|gif|svg|mp4|pdf)" *.html 2>/dev/null | sort -u); do
+for t in $(grep -rhoE "assets/[A-Za-z0-9%@_./-]+\.(png|jpg|jpeg|webp|gif|svg|mp4|pdf)" *.html fr/*.html 2>/dev/null | sort -u); do
   [ -f "$t" ] && echo "  ok: $t" || { echo "  MISS: $t"; fail=1; }
 done
 
@@ -94,7 +94,8 @@ def norm(u):
 want = {norm(u) for u in sitemap_urls()}          # pages.json = the reference
 
 sm = {norm(m) for m in re.findall(r"<loc>([^<]+)</loc>",
-                                  open("sitemap.xml", encoding="utf-8").read())}
+                                  open("sitemap.xml", encoding="utf-8").read())
+      if not re.match(re.escape(SITE) + r"/fr(/|$)", m)}   # French twins: gate (j)
 
 txt = open("llms.txt", encoding="utf-8").read()
 # only the "## Pages" section, and only on-site links — the "Elsewhere" and
@@ -116,6 +117,46 @@ if bad:
     sys.exit(1)
 print("  ok: pages.json, sitemap.xml and llms.txt agree on the same %d URLs" % len(want))
 PY2
+
+echo "--- (j) French twins: /fr/<page> exist, hreflang is reciprocal, sitemap lists both ---"
+python3 - "$SKILL_DIR" <<'PYJ' || fail=1
+import os, re, sys
+sys.path.insert(0, sys.argv[1])
+from manifest import prerender_files, SITE
+bad = 0
+sm = open("sitemap.xml", encoding="utf-8").read()
+def u(lang, slug):
+    return SITE + (("/" if slug == "index" else "/" + slug) if lang == "en" else ("/fr/" if slug == "index" else "/fr/" + slug))
+for f in prerender_files():
+    slug = "index" if f == "index.html" else f[:-5]
+    fr = os.path.join("fr", f)
+    if not os.path.exists(fr):
+        print("  MISS:", fr); bad = 1; continue
+    en_s = open(f, encoding="utf-8").read(); fr_s = open(fr, encoding="utf-8").read()
+    errs = []
+    if '<html lang="fr">' not in fr_s: errs.append('html lang is not fr')
+    if '<html lang="en">' not in en_s: errs.append('EN html lang is not en')
+    if ('rel="canonical" href="%s"' % u("fr", slug)) not in fr_s: errs.append("FR canonical wrong")
+    if ('rel="canonical" href="%s"' % u("en", slug)) not in en_s: errs.append("EN canonical wrong")
+    for name, txt in (("EN", en_s), ("FR", fr_s)):
+        for hl, target in (("en", u("en", slug)), ("fr", u("fr", slug)), ("x-default", u("en", slug))):
+            if ('hreflang="%s" href="%s"' % (hl, target)) not in txt: errs.append("%s missing hreflang %s" % (name, hl))
+    if re.search(r'(?:src|href)="assets/', fr_s): errs.append("FR page has a relative assets/ reference")
+    if 'src="./support.js"' in fr_s: errs.append("FR page loads ./support.js")
+    m = re.search(r"<!--dc-prerender-start-->(.*?)<!--dc-prerender-end-->", fr_s, re.S)
+    if not m: errs.append("FR pre-render mirror missing")
+    elif re.search(r"\{\{[^}]*\}\}", m.group(1)): errs.append("unresolved {{ }} in FR mirror")
+    if ('href="%s" hreflang="fr"' % u("fr", slug)[len(SITE):]) not in en_s: errs.append("EN toggle does not link to the FR page")
+    if ('href="%s" hreflang="en"' % u("en", slug)[len(SITE):]) not in fr_s: errs.append("FR toggle does not link to the EN page")
+    for lang in ("en", "fr"):
+        if ("<loc>%s</loc>" % u(lang, slug)) not in sm: errs.append("sitemap lacks " + u(lang, slug))
+    if errs:
+        bad = 1
+        for e in errs: print("  BAD: %s: %s" % (fr, e))
+    else:
+        print("  ok:", fr)
+sys.exit(bad)
+PYJ
 
 echo
 [ $fail -eq 0 ] && echo "VERIFY: all checks passed ✅" || echo "VERIFY: FAILURES above ❌"

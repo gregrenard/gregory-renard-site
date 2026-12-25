@@ -14,11 +14,13 @@
   var MAP = { 'services': '/Advisory-Execution', 'keynotes-speaker': '/Keynote-Speaker' };
   var PAGES = ['Why','Contact','Ethics','Press','Publications','Keynote-Speaker','Method','Essays','AI-for-Good-2026','WEF-Digital-Safety-2026','AI-for-Humanity-2018','AI-Transformation','AI-Lab','Advisory-Execution'];
   var raw = location.pathname.replace(/^\/+/, '').replace(/\/+$/, '').replace(/\.html$/i, '');
+  var prefix = '/';
+  if (/^fr(\/|$)/i.test(raw)) { prefix = '/fr/'; raw = raw.replace(/^fr\/?/i, ''); }  // French twins live under /fr/
   var key = raw.toLowerCase();
-  var dest = MAP[key] || null;
+  var dest = MAP[key] ? (prefix === '/' ? MAP[key] : prefix + MAP[key].replace(/^\//, '')) : null;
   if (!dest) {
     for (var i = 0; i < PAGES.length; i++) {
-      if (PAGES[i].toLowerCase() === key) { dest = '/' + PAGES[i]; break; }
+      if (PAGES[i].toLowerCase() === key) { dest = prefix + PAGES[i]; break; }
     }
   }
   if (dest && dest !== location.pathname) { location.replace(dest); }

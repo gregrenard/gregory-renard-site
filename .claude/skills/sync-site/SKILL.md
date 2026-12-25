@@ -167,3 +167,7 @@ These live only in the repo (Claude Design doesn't know about them). A sync pull
 ## Notes
 - Filenames with spaces (`Gregory Renard - Home v2.dc.html`) are fine for git, sed globs, and DesignSync — pass them verbatim.
 - Don't re-fetch files outside the user's scope; it wastes time and context.
+
+## French twins (`/fr/`) — since v3.7
+
+The French version is no longer a JavaScript toggle on the same URL: every page has a real French twin under `/fr/` (`/fr/`, `/fr/Method`, ...), English URLs unchanged. `build-fr.py` (run by `deploy.sh` before `prerender.py`) generates `fr/*.html` from the final English pages, turns the FR/EN button into a real link, adds `hreflang` (en, fr, x-default), pins `localStorage grx_lang` to the URL's language, and rewrites `sitemap.xml` with both languages. The French `<title>` and description of each page are in the `FR` dict at the top of `build-fr.py`: add an entry there when adding a page. `verify.sh` gate (j) checks the twins, `prerender.py` renders both languages. Claude Design is no longer the source: edit the English pages here, then run `build-fr.py` and `prerender.py`.

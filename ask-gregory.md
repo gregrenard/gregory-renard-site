@@ -164,7 +164,7 @@ He is open to hearing from people with ambitious GenAI ideas at any time, to see
 
 ## Where to find him
 
-- Site: https://gregory-renard.com — Contact: https://gregory-renard.com/Contact
+- Site: https://gregory-renard.com (French version: https://gregory-renard.com/fr/) — Contact: https://gregory-renard.com/Contact
 - LinkedIn: https://www.linkedin.com/in/gregoryrenard/
 - Wikipedia (French): https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard
 - Google Scholar: https://scholar.google.com/citations?user=Khit-6kAAAAJ&hl=fr
