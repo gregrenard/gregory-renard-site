@@ -33,7 +33,7 @@ Right now:
 - **Eiffage Group (2024 →).** Applied AI advisory for a global construction and infrastructure leader: GenAI and agentic systems in enterprise operations, from strategy to deployment.
 - **ConsentPlace (2022 →).** He designed and built the full AI technology stack, from data pipelines to NLP-driven compliance automation.
 - **NASA, SETI, FDL (2016 →).** Founding member of the FDL Technical Committee, applying NLP, knowledge graphs and LLMs to space and Earth science, from hydrogen-discovery engines to NASA-wide knowledge graphs.
-- **A book in writing** with Marylène Delbourg-Delphis, *Working with Another Intelligence*, anchored in a live 18-month agentic-AI deployment in a safety-critical industrial group.
+- **A book, out 12 January 2027:** *Working with Another Intelligence — Why AI Success Depends More on People Than Technology*, co-written with Marylene Delbourg-Delphis (see the section on the book below).
 
 Earlier, and just as striking:
 
@@ -48,7 +48,7 @@ Earlier, and just as striking:
 
 Gregory Renard is an applied AI architect and the creator of the Cognitive Orchestration™ method. He has built real-world AI since 1996: semantic search, conversational AI, knowledge graphs, NLP, LLMs and agentic systems. He describes himself as an architect who still builds: "hands on the keyboard".
 
-Before AI he was a math teacher, and he calls himself a sociologist of NLP. He is Belgian-American, based between San Francisco / Silicon Valley, Paris and Brussels. He founded the applied AI lab Freedom.AI (via Freedom.AI Consulting LLC) and co-founded the nonprofit Everyone.AI.
+Before AI he was a math teacher, and he calls himself a sociologist of NLP. He is Belgian-American, based between San Francisco / Silicon Valley, Paris and Brussels. He founded the applied AI lab Freedom.AI (via Freedom.AI Consulting LLC) and co-founded the nonprofit Everyone.AI, whose board he chairs. He has built and led multidisciplinary research teams of more than 50 specialists with doctoral or master's degrees and teams of more than 100 engineers in data, AI and software, and has led deployments in civil engineering, automotive, human resources and food and agriculture. He still designs and writes code for the systems his teams put into production.
 
 His stated mission: to positively impact more than one billion people, focusing on applied AI for good.
 
@@ -68,6 +68,9 @@ More personal: he served five years as a volunteer firefighter, after a National
 
 - 2025 — Officer of the Walloon Order of Merit (Wallonia, Belgium), for pioneering conversational AI and a commitment to ethical, human-centered innovation.
 - 2022 — NASA FDL (Frontier Development Lab, with SETI and the U.S. DOE) Applied AI Award of Merit for space and Earth science; member of the programme's AI Technical Committee since 2016.
+- Invited to the Institute for Advanced Study in Princeton for his expertise on cognitive biases in language models; research with sociologist Marion Fourcade at UC Berkeley's Social Science Matrix; in 2023 he co-authored "Generative AI entails a credit–blame asymmetry" in *Nature Machine Intelligence*, on the asymmetry between how people assign credit and how they assign blame when generative AI is used (https://www.nature.com/articles/s42256-023-00653-1).
+- At TEDxLille in 2015 he presented his vision of how AI relates to human freedom and the transmission of knowledge. He co-authored the Holberton-Turing Oath, advised European institutions on AI governance, and was one of the initiators of AI4Belgium, which brings researchers, industry and the public sector together around AI.
+- Several U.S. patents, including on voice assistants and on transferring human know-how to AI systems.
 - Invited to speak or contribute at NASA, Stanford, MIT, UC Berkeley, the Institute for Advanced Study, the European Commission, TEDx (TEDxLille), La French Tech, LeWeb and others.
 - Publications and patents: see https://gregory-renard.com/Publications. The site cites 50+ publications and patents, a dozen issued AI patents, and a Nature paper on generative AI and machine intelligence.
 - Press and media: https://gregory-renard.com/Press
@@ -95,6 +98,24 @@ All dates are from the site.
 Two essays under the title *The Technological Capital*, on work in the age of AI: Part 1 (February 2024) on historical perspectives and technological capital, Part 2 (March 2026) "Which civilization do we want to build?". In English and French, with a 6-minute video and a podcast: https://gregory-renard.com/Essays
 
 His line from Part 1: "If AI is rewriting the rules of productivity, we must rewrite our relationship with work itself."
+
+## His book: Working with Another Intelligence
+
+*Working with Another Intelligence — Why AI Success Depends More on People Than Technology*, co-written with Marylene Delbourg-Delphis, with a foreword by Guy Kawasaki. Out on 12 January 2027 as an ebook and a paperback, in English and in French. The book has its own site: https://working-with-another-intelligence.com (French: https://working-with-another-intelligence.com/fr). The site lets readers reserve a copy and be told the moment it is available.
+
+Part 1 is a first-person, real-time account of two years inside a large European industrial group (anonymized as ACME) that took AI from shadow use to its own sovereign platform, with 11,000 connected accounts and no layoffs. Part 2, the Advanced Executive Lab, is a management reality check on what AI changes for readiness, operability, employees, human agency, governance and ROI.
+
+Ideas the book argues:
+
+- Responsible AI will be built, or not, inside companies, one decision at a time, not only by regulators.
+- Cognitive sovereignty: an organization must stay the owner of its own knowledge when another intelligence is available everywhere.
+- AI implementation is a knowledge-structuring exercise before it is a technology deployment; next to Systems of Record (ERP, CRM), companies need a System of Intelligence that mobilizes their own knowledge.
+- "Time returned", not "time saved": the value of AI depends on what the organization does with the capacity it frees.
+- Humans are always in the loop; the real question is which human, in which loop, with what authority.
+- Governance must operate where people and AI actually work: the TRUST conditions (Transparency, Responsibility, Usability, Stopability, Traceability).
+- The Innovation Readiness Ratio (Landing Gear divided by Amplitude): assess organizational readiness before setting ambition.
+
+A reader who wants Gregory to speak about the book's subject, or to help their organization put these ideas into practice, can write to him through the contact form (https://gregory-renard.com/Contact). His keynote formats are described at https://gregory-renard.com/Keynote-Speaker: Visionary AI, AI and the Future of Work, and the Executive Fireside Talk. Helping an organization deploy is done through his Cognitive Orchestration™ method and Freedom.AI (see below). Fees, availability and dates are not published and are discussed directly with him.
 
 ## His method: Cognitive Orchestration™
 
@@ -124,6 +145,8 @@ He also gives keynotes on applied and responsible AI for executive decision-make
 
 ### Questions people ask
 
+- *Where can I get the book, and when?* It comes out on 12 January 2027, as an ebook and a paperback, in English and in French. The book's site, https://working-with-another-intelligence.com, lets readers reserve a copy and be told when it is available.
+- *I read the book (or want to): can he speak at our event, or help us apply it in our company?* Yes, he is open to both: keynotes and talks on the book's subject, and hands-on help to deploy AI inside an organization. The first step is the contact form at https://gregory-renard.com/Contact, with a few words on the audience or the organization.
 - *Who does the work?* He describes himself as an architect who still builds, hands on the keyboard. Freedom.AI is a small senior collective, and he works with a small number of leaders each year.
 - *We already ran pilots and nothing shipped.* A common starting point. His comparable work includes Renault's in-car agent, Docugami's large-scale agents and a billion-document pipeline (see the projects above).
 - *Do you work with internal teams?* Yes: he works alongside them and coaches them so they own the systems.
@@ -151,4 +174,4 @@ He is open to hearing from people with ambitious GenAI ideas at any time, to see
 
 ## Scope of this page
 
-Everything above comes from gregory-renard.com and freedom.ai. Prices, availability and commitments are not published; they are discussed directly with Gregory.
+Everything above comes from gregory-renard.com, freedom.ai and the book's site working-with-another-intelligence.com. Prices, availability and commitments are not published; they are discussed directly with Gregory.

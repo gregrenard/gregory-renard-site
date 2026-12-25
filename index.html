@@ -58,6 +58,7 @@
   .grx-h1-fr{font-size:clamp(25px,2.62vw,36px) !important}
   .grx-record>div{border-left:1px solid rgba(244,239,227,0.14);padding:0 30px}
   .grx-record>div:first-child{border-left:none;padding-left:0}
+  @media (max-width:900px){.grx-book{grid-template-columns:1fr !important;gap:22px !important;padding:20px !important}}
   .grx-marq:hover .grx-track{animation-play-state:paused}
   @media (max-width:900px){
     .grx-navlink{display:none !important}
@@ -185,6 +186,7 @@
   .grx-h1-fr{font-size:clamp(25px,2.62vw,36px) !important}
   .grx-record>div{border-left:1px solid rgba(244,239,227,0.14);padding:0 30px}
   .grx-record>div:first-child{border-left:none;padding-left:0}
+  @media (max-width:900px){.grx-book{grid-template-columns:1fr !important;gap:22px !important;padding:20px !important}}
   .grx-marq:hover .grx-track{animation-play-state:paused}
   @media (max-width:900px){
     .grx-navlink{display:none !important}
@@ -380,12 +382,18 @@
 
   <!-- ============ BOOK ============ -->
   <section data-reveal class="grx-pad" style="max-width:1240px;margin:0 auto;padding:52px 32px 6px">
-    <a href="https://working-with-another-intelligence.com" target="_blank" rel="noopener noreferrer" class="grx-2" style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:44px;align-items:center;border:1px solid rgba(var(--line-rgb),0.14);border-radius:4px;background:var(--surface);padding:28px 36px;color:inherit" style-hover="border-color:var(--accent)">
+    <a href="https://working-with-another-intelligence.com" target="_blank" rel="noopener noreferrer" class="grx-2 grx-book" style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:44px;align-items:center;border:1px solid rgba(var(--line-rgb),0.14);border-radius:4px;background:var(--surface);padding:28px 36px;color:inherit" style-hover="border-color:var(--accent)">
       <img src="assets/book-share.png" alt="Working with Another Intelligence — the book by Marylene Delbourg-Delphis and Gregory Renard" style="width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 22px 50px rgba(0,0,0,0.28)">
       <div>
         <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px">{{ t.bookKicker }}</div>
         <h2 style="font-size:clamp(26px,2.8vw,38px);line-height:1.1;letter-spacing:-0.025em;font-weight:560">{{ t.bookTitle }}</h2>
         <p style="margin-top:14px;font-size:16px;line-height:1.6;color:var(--text-soft)">{{ t.bookBody }}</p>
+        <div style="margin-top:18px;border-left:3px solid var(--accent);padding-left:16px">
+          <p style="font-size:15px;line-height:1.5;font-style:italic;color:var(--text)">“{{ t.bookQuote1 }}”</p>
+          <p style="margin-top:4px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-mute)">{{ t.bookQuote1By }}</p>
+          <p style="margin-top:14px;font-size:15px;line-height:1.5;font-style:italic;color:var(--text)">“{{ t.bookQuote2 }}”</p>
+          <p style="margin-top:4px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-mute)">{{ t.bookQuote2By }}</p>
+        </div>
         <p style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent)">{{ t.bookRelease }}</p>
         <div style="display:flex;justify-content:center;margin-top:22px"><span style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--btn-fg);background:var(--btn-bg);padding:13px 28px;border-radius:3px">{{ t.bookCta }} →</span></div>
       </div>
@@ -766,336 +774,342 @@ that </span><span data-dc-tpl="62" style="color: var(--accent); font-style: ital
 
   
   <section data-dc-tpl="120" data-reveal="" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 6px;">
-    <a data-dc-tpl="121" href="https://working-with-another-intelligence.com" target="_blank" rel="noopener noreferrer" class="grx-2 scp8" style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 28px 36px; color: inherit;">
+    <a data-dc-tpl="121" href="https://working-with-another-intelligence.com" target="_blank" rel="noopener noreferrer" class="grx-2 grx-book scp8" style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 28px 36px; color: inherit;">
       <img data-dc-tpl="122" src="assets/book-share.png" alt="Working with Another Intelligence — the book by Marylene Delbourg-Delphis and Gregory Renard" style="width: 100%; height: auto; display: block; border-radius: 3px; box-shadow: rgba(0, 0, 0, 0.28) 0px 22px 50px;">
       <div data-dc-tpl="123">
         <div data-dc-tpl="124" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px;"><span class="sc-interp">The book</span></div>
         <h2 data-dc-tpl="125" style="font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -0.025em; font-weight: 560;"><span class="sc-interp">Working with Another Intelligence</span></h2>
         <p data-dc-tpl="126" style="margin-top: 14px; font-size: 16px; line-height: 1.6; color: var(--text-soft);"><span class="sc-interp">Why AI success depends more on people than technology. Co-written with Marylene Delbourg-Delphis: two years inside a large European industrial group that took AI from shadow use to its own sovereign platform, and what it means for every executive.</span></p>
-        <p data-dc-tpl="127" style="margin-top: 16px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--accent);"><span class="sc-interp">🗓 Out 12 January 2027 · ebook and paperback, in English and in French.</span></p>
-        <div data-dc-tpl="128" style="display: flex; justify-content: center; margin-top: 22px;"><span data-dc-tpl="129" style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; color: var(--btn-fg); background: var(--btn-bg); padding: 13px 28px; border-radius: 3px;"><span class="sc-interp">Discover the book</span> →</span></div>
+        <div data-dc-tpl="127" style="margin-top: 18px; border-left: 3px solid var(--accent); padding-left: 16px;">
+          <p data-dc-tpl="128" style="font-size: 15px; line-height: 1.5; font-style: italic; color: var(--text);">“<span class="sc-interp">Most AI books are written from a conference stage. This one comes from the trenches.</span>”</p>
+          <p data-dc-tpl="129" style="margin-top: 4px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--text-mute);"><span class="sc-interp">— Carlos Diaz, host of Silicon Carne</span></p>
+          <p data-dc-tpl="130" style="margin-top: 14px; font-size: 15px; line-height: 1.5; font-style: italic; color: var(--text);">“<span class="sc-interp">A must-read for leaders navigating this new era of AI.</span>”</p>
+          <p data-dc-tpl="131" style="margin-top: 4px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--text-mute);"><span class="sc-interp">— Mariane Bekker, Founder, Founders Bay</span></p>
+        </div>
+        <p data-dc-tpl="132" style="margin-top: 16px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--accent);"><span class="sc-interp">🗓 Out 12 January 2027 · ebook and paperback, in English and in French.</span></p>
+        <div data-dc-tpl="133" style="display: flex; justify-content: center; margin-top: 22px;"><span data-dc-tpl="134" style="display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; color: var(--btn-fg); background: var(--btn-bg); padding: 13px 28px; border-radius: 3px;"><span class="sc-interp">Discover the book</span> →</span></div>
       </div>
     </a>
   </section>
 
   
-  <section data-dc-tpl="130" data-reveal="" class="grx-pad" data-screen-label="Essays" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 6px;">
-    <a data-dc-tpl="131" href="Essays" class="grx-essayband scp8" style="display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; border: 1px solid rgba(var(--accent-rgb),0.28); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.08),rgba(var(--line-rgb),0.015)); padding: 32px 36px; text-decoration: none; transition: border-color 0.2s;">
-      <span data-dc-tpl="132" class="grx-essayband-thumbs" style="display: flex; gap: 12px; flex: 0 0 auto;">
-        <img data-dc-tpl="133" src="https://static.wixstatic.com/media/fa93f3_99bdf3267913492f8bea91a4cadb2547~mv2.png/v1/fill/w_320,h_415,al_c,q_85,enc_auto/essay.png" alt="Essay — Part 1" loading="lazy" style="width: 96px; height: auto; border-radius: 6px; box-shadow: rgba(23, 33, 57, 0.16) 0px 12px 28px;">
-        <img data-dc-tpl="134" src="https://static.wixstatic.com/media/fa93f3_a0fcf77449c04dad9b2cc37e20b39a98~mv2.png/v1/fill/w_320,h_415,al_c,q_85,enc_auto/essay2.png" alt="Essay — Part 2" loading="lazy" style="width: 96px; height: auto; border-radius: 6px; box-shadow: rgba(23, 33, 57, 0.16) 0px 12px 28px;">
+  <section data-dc-tpl="135" data-reveal="" class="grx-pad" data-screen-label="Essays" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 6px;">
+    <a data-dc-tpl="136" href="Essays" class="grx-essayband scp8" style="display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; border: 1px solid rgba(var(--accent-rgb),0.28); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.08),rgba(var(--line-rgb),0.015)); padding: 32px 36px; text-decoration: none; transition: border-color 0.2s;">
+      <span data-dc-tpl="137" class="grx-essayband-thumbs" style="display: flex; gap: 12px; flex: 0 0 auto;">
+        <img data-dc-tpl="138" src="https://static.wixstatic.com/media/fa93f3_99bdf3267913492f8bea91a4cadb2547~mv2.png/v1/fill/w_320,h_415,al_c,q_85,enc_auto/essay.png" alt="Essay — Part 1" loading="lazy" style="width: 96px; height: auto; border-radius: 6px; box-shadow: rgba(23, 33, 57, 0.16) 0px 12px 28px;">
+        <img data-dc-tpl="139" src="https://static.wixstatic.com/media/fa93f3_a0fcf77449c04dad9b2cc37e20b39a98~mv2.png/v1/fill/w_320,h_415,al_c,q_85,enc_auto/essay2.png" alt="Essay — Part 2" loading="lazy" style="width: 96px; height: auto; border-radius: 6px; box-shadow: rgba(23, 33, 57, 0.16) 0px 12px 28px;">
       </span>
-      <span data-dc-tpl="135" style="display: block; min-width: 240px;">
-        <span data-dc-tpl="136" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);"><span class="sc-interp">Essays · The thinking behind the work</span></span>
-        <span data-dc-tpl="137" style="display: block; margin-top: 9px; font-family: var(--font-display); font-size: clamp(21px, 2.2vw, 29px); line-height: 1.14; letter-spacing: -0.02em; font-weight: 600; color: var(--text);"><span class="sc-interp">Work in the Age of AI</span></span>
-        <span data-dc-tpl="138" style="display: block; margin-top: 9px; font-size: 14.5px; line-height: 1.55; color: var(--text-soft); max-width: 660px;"><span class="sc-interp">Two essays — The Technological Capital — distilling 30 years of applied AI into a vision for the future of work. Now available in English and French, with a 6-minute video overview.</span></span>
+      <span data-dc-tpl="140" style="display: block; min-width: 240px;">
+        <span data-dc-tpl="141" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);"><span class="sc-interp">Essays · The thinking behind the work</span></span>
+        <span data-dc-tpl="142" style="display: block; margin-top: 9px; font-family: var(--font-display); font-size: clamp(21px, 2.2vw, 29px); line-height: 1.14; letter-spacing: -0.02em; font-weight: 600; color: var(--text);"><span class="sc-interp">Work in the Age of AI</span></span>
+        <span data-dc-tpl="143" style="display: block; margin-top: 9px; font-size: 14.5px; line-height: 1.55; color: var(--text-soft); max-width: 660px;"><span class="sc-interp">Two essays — The Technological Capital — distilling 30 years of applied AI into a vision for the future of work. Now available in English and French, with a 6-minute video overview.</span></span>
       </span>
-      <span data-dc-tpl="139" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; font-weight: 600; color: var(--accent); white-space: nowrap;"><span class="sc-interp">Read the essays</span> →</span>
+      <span data-dc-tpl="144" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; font-weight: 600; color: var(--accent); white-space: nowrap;"><span class="sc-interp">Read the essays</span> →</span>
     </a>
   </section>
 
   
-  <section data-dc-tpl="140" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 34px 32px 6px;">
-    <div data-dc-tpl="141">
-      <div data-dc-tpl="142" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px;"><span data-dc-tpl="143" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">My why</span></div>
-      <p data-dc-tpl="144" style="font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 34px); line-height: 1.3; letter-spacing: -0.015em; color: var(--text); text-wrap: balance;"><span class="sc-interp">The technology has never been the point.</span></p>
-      <p data-dc-tpl="145" style="margin-top: 22px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.75; color: var(--text-soft); text-wrap: pretty;"><span class="sc-interp">What moves me are the people living through this shift — the teams afraid of being replaced, the children growing up in a world reshaped by AI. I’ve spent my life making sure AI amplifies what makes us human instead of erasing it.</span></p>
-      <p data-dc-tpl="146" style="margin-top: 20px; font-family: var(--font-display); font-style: italic; font-size: clamp(19px, 2vw, 24px); line-height: 1.4; letter-spacing: -0.01em; color: var(--accent); text-wrap: pretty;"><span class="sc-interp">That’s why I build, I teach, and I speak — all in service of one goal: to use technology to impact </span><span data-dc-tpl="147" style="font-weight: 700; font-style: normal;"><span class="sc-interp">a billion lives</span></span><span class="sc-interp"> for the better.</span></p>
-      <div data-dc-tpl="148" style="margin-top: 22px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.04em; color: var(--text-mute);"><span class="sc-interp">— Gregory</span></div>
+  <section data-dc-tpl="145" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 34px 32px 6px;">
+    <div data-dc-tpl="146">
+      <div data-dc-tpl="147" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px;"><span data-dc-tpl="148" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">My why</span></div>
+      <p data-dc-tpl="149" style="font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 34px); line-height: 1.3; letter-spacing: -0.015em; color: var(--text); text-wrap: balance;"><span class="sc-interp">The technology has never been the point.</span></p>
+      <p data-dc-tpl="150" style="margin-top: 22px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.75; color: var(--text-soft); text-wrap: pretty;"><span class="sc-interp">What moves me are the people living through this shift — the teams afraid of being replaced, the children growing up in a world reshaped by AI. I’ve spent my life making sure AI amplifies what makes us human instead of erasing it.</span></p>
+      <p data-dc-tpl="151" style="margin-top: 20px; font-family: var(--font-display); font-style: italic; font-size: clamp(19px, 2vw, 24px); line-height: 1.4; letter-spacing: -0.01em; color: var(--accent); text-wrap: pretty;"><span class="sc-interp">That’s why I build, I teach, and I speak — all in service of one goal: to use technology to impact </span><span data-dc-tpl="152" style="font-weight: 700; font-style: normal;"><span class="sc-interp">a billion lives</span></span><span class="sc-interp"> for the better.</span></p>
+      <div data-dc-tpl="153" style="margin-top: 22px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.04em; color: var(--text-mute);"><span class="sc-interp">— Gregory</span></div>
     </div>
   </section>
 
   
-  <section data-dc-tpl="149" class="grx-pad" style="max-width: 1100px; margin: 0px auto; padding: 62px 32px 26px;">
-    <figure data-dc-tpl="150" data-reveal="" style="margin: 0px; text-align: center;">
-      <div data-dc-tpl="151" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px;"><span data-dc-tpl="152" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">In my own words</span></div>
-      <blockquote data-dc-tpl="153" style="margin: 0px; font-size: clamp(22px, 2.7vw, 36px); line-height: 1.34; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance;">“Good news: AI isn't going to replace you.<br data-dc-tpl="154">Bad news: a person who uses AI will.<br data-dc-tpl="155">One thing is certain — <span data-dc-tpl="156" style="color: var(--accent);">talent will matter even more</span>.”</blockquote>
-      <figcaption data-dc-tpl="157" style="margin-top: 22px; font-size: 14px; color: var(--text-mute);">— Gregory Renard · 2016</figcaption>
+  <section data-dc-tpl="154" class="grx-pad" style="max-width: 1100px; margin: 0px auto; padding: 62px 32px 26px;">
+    <figure data-dc-tpl="155" data-reveal="" style="margin: 0px; text-align: center;">
+      <div data-dc-tpl="156" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px;"><span data-dc-tpl="157" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">In my own words</span></div>
+      <blockquote data-dc-tpl="158" style="margin: 0px; font-size: clamp(22px, 2.7vw, 36px); line-height: 1.34; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance;">“Good news: AI isn't going to replace you.<br data-dc-tpl="159">Bad news: a person who uses AI will.<br data-dc-tpl="160">One thing is certain — <span data-dc-tpl="161" style="color: var(--accent);">talent will matter even more</span>.”</blockquote>
+      <figcaption data-dc-tpl="162" style="margin-top: 22px; font-size: 14px; color: var(--text-mute);">— Gregory Renard · 2016</figcaption>
     </figure>
   </section>
 
   
-  <section data-dc-tpl="158" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 34px 32px 6px;">
-    <div data-dc-tpl="159" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px;"><span data-dc-tpl="160" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Trusted by</span></div>
-    <h2 data-dc-tpl="161" class="grx-clients-title" style="font-size: clamp(20px, 2.1vw, 29px); line-height: 1.16; letter-spacing: -0.02em; font-weight: 560; white-space: nowrap;"><span class="sc-interp">Leaders building at scale — and the ventures shaping what’s next</span></h2>
-    <div data-dc-tpl="162" class="grx-clients" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: rgba(var(--line-rgb),0.08); border: 1px solid rgba(var(--line-rgb),0.08); border-radius: 4px; overflow: hidden; margin-top: 24px;">
+  <section data-dc-tpl="163" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 34px 32px 6px;">
+    <div data-dc-tpl="164" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px;"><span data-dc-tpl="165" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Trusted by</span></div>
+    <h2 data-dc-tpl="166" class="grx-clients-title" style="font-size: clamp(20px, 2.1vw, 29px); line-height: 1.16; letter-spacing: -0.02em; font-weight: 560; white-space: nowrap;"><span class="sc-interp">Leaders building at scale — and the ventures shaping what’s next</span></h2>
+    <div data-dc-tpl="167" class="grx-clients" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: rgba(var(--line-rgb),0.08); border: 1px solid rgba(var(--line-rgb),0.08); border-radius: 4px; overflow: hidden; margin-top: 24px;">
       
-        <div data-dc-tpl="167" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">Actual</span></div>
+        <div data-dc-tpl="172" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">Actual</span></div>
       
-        <a data-dc-tpl="165" href="https://www.bright.ai/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Bright.AI</span></a>
+        <a data-dc-tpl="170" href="https://www.bright.ai/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Bright.AI</span></a>
       
-        <a data-dc-tpl="165" href="https://consentplace.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">ConsentPlace</span></a>
+        <a data-dc-tpl="170" href="https://consentplace.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">ConsentPlace</span></a>
       
-        <a data-dc-tpl="165" href="https://www.docugami.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Docugami</span></a>
+        <a data-dc-tpl="170" href="https://www.docugami.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Docugami</span></a>
       
-        <a data-dc-tpl="165" href="https://www.eiffage.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Eiffage Group</span></a>
+        <a data-dc-tpl="170" href="https://www.eiffage.com/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Eiffage Group</span></a>
       
-        <div data-dc-tpl="167" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">IDEA Group</span></div>
+        <div data-dc-tpl="172" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">IDEA Group</span></div>
       
-        <a data-dc-tpl="165" href="https://www.injectsense.com" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Injectsense</span></a>
+        <a data-dc-tpl="170" href="https://www.injectsense.com" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Injectsense</span></a>
       
-        <a data-dc-tpl="165" href="https://frontierdevelopmentlab.org/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">NASA · FDL</span></a>
+        <a data-dc-tpl="170" href="https://frontierdevelopmentlab.org/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">NASA · FDL</span></a>
       
-        <a data-dc-tpl="165" href="https://www.renaultgroup.com/en/news-on-air/news/artificial-intelligence-renault-group-accelerates/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Renault Group</span></a>
+        <a data-dc-tpl="170" href="https://www.renaultgroup.com/en/news-on-air/news/artificial-intelligence-renault-group-accelerates/" target="_blank" rel="noopener noreferrer" class="scp9" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center; text-decoration: none; transition: color 0.25s, background 0.25s;"><span class="sc-interp">Renault Group</span></a>
       
-        <div data-dc-tpl="167" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">Sodebo</span></div>
-      
-    </div>
-  </section>
-
-  
-  <section data-dc-tpl="168" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 24px 32px 8px;">
-    <div data-dc-tpl="169" class="grx-stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(var(--line-rgb),0.08); border: 1px solid rgba(var(--line-rgb),0.08); border-radius: 4px; overflow: hidden;">
-      
-        <div data-dc-tpl="171" style="background: var(--surface); padding: 22px;">
-          <a data-dc-tpl="173" href="https://connaitrelawallonie.wallonie.be/fr/wallons-marquants/distinction-du-merite-wallon/merites-wallons/renard-gregory" target="_blank" rel="noopener noreferrer" class="scpa" style="display: inline-flex; align-items: center; gap: 6px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">Officer 2025</span><span data-dc-tpl="174" style="font-size: 11px; opacity: 0.55;">↗</span></a>
-          <div data-dc-tpl="177" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Order of Merit — Wallonia · AI &amp; Ethics</span></div>
-        </div>
-      
-        <div data-dc-tpl="171" style="background: var(--surface); padding: 22px;">
-          <div data-dc-tpl="176" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">14 yrs</span></div>
-          <div data-dc-tpl="177" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">In Silicon Valley — at the heart of AI</span></div>
-        </div>
-      
-        <div data-dc-tpl="171" style="background: var(--surface); padding: 22px;">
-          <div data-dc-tpl="176" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">$500M+</span></div>
-          <div data-dc-tpl="177" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Raised by the startups I’ve advised or been part of</span></div>
-        </div>
-      
-        <div data-dc-tpl="171" style="background: var(--surface); padding: 22px;">
-          <a data-dc-tpl="173" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scpa" style="display: inline-flex; align-items: center; gap: 6px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">50+</span><span data-dc-tpl="174" style="font-size: 11px; opacity: 0.55;">↗</span></a>
-          <div data-dc-tpl="177" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Publications &amp; patents · TEDx, Stanford, MIT, Berkeley</span></div>
-        </div>
+        <div data-dc-tpl="172" style="display: flex; align-items: center; justify-content: center; min-height: 88px; padding: 20px 16px; background: var(--surface); font-family: var(--font-display); font-size: 17px; color: var(--text-soft); text-align: center;"><span class="sc-interp">Sodebo</span></div>
       
     </div>
   </section>
 
   
-  <section data-dc-tpl="178" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 64px 32px 12px;">
-    <div data-dc-tpl="179" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px;"><span data-dc-tpl="180" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Case study</span></div>
-    <h2 data-dc-tpl="181" style="font-size: clamp(26px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.025em; font-weight: 560;"><span class="sc-interp">Direct, measurable impact</span></h2>
-    <div data-dc-tpl="182" style="margin-top: 26px; border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 36px 40px;">
-      <div data-dc-tpl="183" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent);"><span class="sc-interp">Global Civil Engineering &amp; Concessions Group</span></div>
-      <div data-dc-tpl="184" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 28px; margin-top: 26px;">
+  <section data-dc-tpl="173" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 24px 32px 8px;">
+    <div data-dc-tpl="174" class="grx-stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(var(--line-rgb),0.08); border: 1px solid rgba(var(--line-rgb),0.08); border-radius: 4px; overflow: hidden;">
+      
+        <div data-dc-tpl="176" style="background: var(--surface); padding: 22px;">
+          <a data-dc-tpl="178" href="https://connaitrelawallonie.wallonie.be/fr/wallons-marquants/distinction-du-merite-wallon/merites-wallons/renard-gregory" target="_blank" rel="noopener noreferrer" class="scpa" style="display: inline-flex; align-items: center; gap: 6px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">Officer 2025</span><span data-dc-tpl="179" style="font-size: 11px; opacity: 0.55;">↗</span></a>
+          <div data-dc-tpl="182" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Order of Merit — Wallonia · AI &amp; Ethics</span></div>
+        </div>
+      
+        <div data-dc-tpl="176" style="background: var(--surface); padding: 22px;">
+          <div data-dc-tpl="181" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">14 yrs</span></div>
+          <div data-dc-tpl="182" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">In Silicon Valley — at the heart of AI</span></div>
+        </div>
+      
+        <div data-dc-tpl="176" style="background: var(--surface); padding: 22px;">
+          <div data-dc-tpl="181" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">$500M+</span></div>
+          <div data-dc-tpl="182" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Raised by the startups I’ve advised or been part of</span></div>
+        </div>
+      
+        <div data-dc-tpl="176" style="background: var(--surface); padding: 22px;">
+          <a data-dc-tpl="178" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scpa" style="display: inline-flex; align-items: center; gap: 6px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: clamp(17px, 1.6vw, 22px); font-weight: 600; color: var(--accent); letter-spacing: -0.01em;"><span class="sc-interp">50+</span><span data-dc-tpl="179" style="font-size: 11px; opacity: 0.55;">↗</span></a>
+          <div data-dc-tpl="182" style="margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--text-mute);"><span class="sc-interp">Publications &amp; patents · TEDx, Stanford, MIT, Berkeley</span></div>
+        </div>
+      
+    </div>
+  </section>
+
+  
+  <section data-dc-tpl="183" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 64px 32px 12px;">
+    <div data-dc-tpl="184" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px;"><span data-dc-tpl="185" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Case study</span></div>
+    <h2 data-dc-tpl="186" style="font-size: clamp(26px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.025em; font-weight: 560;"><span class="sc-interp">Direct, measurable impact</span></h2>
+    <div data-dc-tpl="187" style="margin-top: 26px; border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 36px 40px;">
+      <div data-dc-tpl="188" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent);"><span class="sc-interp">Global Civil Engineering &amp; Concessions Group</span></div>
+      <div data-dc-tpl="189" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 28px; margin-top: 26px;">
         
-          <div data-dc-tpl="186">
-            <div data-dc-tpl="187" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">€23B+</span></div>
-            <div data-dc-tpl="188" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">annual revenue</span></div>
+          <div data-dc-tpl="191">
+            <div data-dc-tpl="192" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">€23B+</span></div>
+            <div data-dc-tpl="193" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">annual revenue</span></div>
           </div>
         
-          <div data-dc-tpl="186">
-            <div data-dc-tpl="187" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">84,000+</span></div>
-            <div data-dc-tpl="188" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">employees</span></div>
+          <div data-dc-tpl="191">
+            <div data-dc-tpl="192" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">84,000+</span></div>
+            <div data-dc-tpl="193" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">employees</span></div>
           </div>
         
-          <div data-dc-tpl="186">
-            <div data-dc-tpl="187" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">15k+</span></div>
-            <div data-dc-tpl="188" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">white-collar staff onboarded to GenAI</span></div>
+          <div data-dc-tpl="191">
+            <div data-dc-tpl="192" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">15k+</span></div>
+            <div data-dc-tpl="193" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">white-collar staff onboarded to GenAI</span></div>
           </div>
         
-          <div data-dc-tpl="186">
-            <div data-dc-tpl="187" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">12 mo</span></div>
-            <div data-dc-tpl="188" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">with productivity gains</span></div>
+          <div data-dc-tpl="191">
+            <div data-dc-tpl="192" style="font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 42px); line-height: 1; font-weight: 600; letter-spacing: -0.02em; color: var(--text);"><span class="sc-interp">12 mo</span></div>
+            <div data-dc-tpl="193" style="margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--text-mute);"><span class="sc-interp">with productivity gains</span></div>
           </div>
         
       </div>
-      <div data-dc-tpl="189" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
-        <span data-dc-tpl="190" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; color: var(--text-soft); flex: 1 1 0%; min-width: 240px;"><span class="sc-interp">Cognitive Orchestration™ — Phases 1 &amp; 2 delivered · Phase 3 renewed.</span></span>
-        <a data-dc-tpl="191" href="Method" class="scpa" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; font-weight: 600; color: var(--accent); border-bottom: 1px solid rgba(var(--accent-rgb),0.4); padding-bottom: 2px; white-space: nowrap;"><span class="sc-interp">See the method</span> →</a>
-      </div>
-    </div>
-  </section>
-
-  
-  <section data-dc-tpl="192" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 48px 32px 12px;">
-    <div data-dc-tpl="193" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px;"><span data-dc-tpl="194" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Trusted by the people who’ve worked with me</span></div>
-    <div data-dc-tpl="195" class="grx-testi" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
-      
-        <figure data-dc-tpl="197" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
-          <div data-dc-tpl="198" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
-          <blockquote data-dc-tpl="199" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A thought leader in Applied AI and NLP — and a pragmatic, scrappy engineer who consistently ships functional, performant solutions. A true expert who can inform technology strategy and bring those ideas to life with code.</span></blockquote>
-          <figcaption data-dc-tpl="200" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
-            <div data-dc-tpl="201" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Daniel LeBlanc</span></div>
-            <div data-dc-tpl="202" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Data, Software &amp; AI Engineering · Ex-McKinsey</span></div>
-          </figcaption>
-        </figure>
-      
-        <figure data-dc-tpl="197" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
-          <div data-dc-tpl="198" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
-          <blockquote data-dc-tpl="199" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">His ability to blend technical mastery and big-picture business vision is a very rare gift. His holistic approach to bringing AI to the corporate world always creates immediate value for businesses and people.</span></blockquote>
-          <figcaption data-dc-tpl="200" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
-            <div data-dc-tpl="201" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Audrey Duet</span></div>
-            <div data-dc-tpl="202" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Head, Data &amp; AI Innovation · World Economic Forum</span></div>
-          </figcaption>
-        </figure>
-      
-        <figure data-dc-tpl="197" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
-          <div data-dc-tpl="198" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
-          <blockquote data-dc-tpl="199" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A true innovator with strong ethical values who always tries to make others great. Beyond his talent for innovation, Gregory consistently turns bold ideas into real, working products.</span></blockquote>
-          <figcaption data-dc-tpl="200" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
-            <div data-dc-tpl="201" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Bernard Ourghanlian</span></div>
-            <div data-dc-tpl="202" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">CTO &amp; CSO · Microsoft France</span></div>
-          </figcaption>
-        </figure>
-      
-        <figure data-dc-tpl="197" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
-          <div data-dc-tpl="198" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
-          <blockquote data-dc-tpl="199" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A proven AI leader with strong conviction around AI-powered products that augment human ability. Ultra-connected in the AI and startup ecosystem, in France and in Silicon Valley.</span></blockquote>
-          <figcaption data-dc-tpl="200" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
-            <div data-dc-tpl="201" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Laurent Vernhes</span></div>
-            <div data-dc-tpl="202" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Chief Technology Officer · mentor</span></div>
-          </figcaption>
-        </figure>
-      
-    </div>
-  </section>
-
-  
-  <section data-dc-tpl="203" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 48px 32px 8px;">
-    <div data-dc-tpl="204" style="border: 1px solid rgba(var(--accent-rgb),0.22); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.07),rgba(var(--line-rgb),0.015)); padding: 44px; text-align: center;">
-      <div data-dc-tpl="205" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px;"><span data-dc-tpl="206" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Who I work with</span></div>
-      <h2 data-dc-tpl="207" style="font-size: clamp(24px, 2.8vw, 36px); line-height: 1.22; letter-spacing: -0.02em; font-weight: 560; max-width: 880px; margin: 0px auto; text-wrap: balance;"><span class="sc-interp">I advise CEOs, boards and executive committees — when they need decisions, execution and measurable outcomes.</span></h2>
-      <div data-dc-tpl="208" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
-        
-          <span data-dc-tpl="210" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">CEOs · Boards · Executive Committees</span></span>
-        
-          <span data-dc-tpl="210" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Business · IT · Data leaders</span></span>
-        
-          <span data-dc-tpl="210" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Organizations &amp; public institutions</span></span>
-        
-          <span data-dc-tpl="210" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Investors &amp; transformation programs</span></span>
-        
+      <div data-dc-tpl="194" style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
+        <span data-dc-tpl="195" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; color: var(--text-soft); flex: 1 1 0%; min-width: 240px;"><span class="sc-interp">Cognitive Orchestration™ — Phases 1 &amp; 2 delivered · Phase 3 renewed.</span></span>
+        <a data-dc-tpl="196" href="Method" class="scpa" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; font-weight: 600; color: var(--accent); border-bottom: 1px solid rgba(var(--accent-rgb),0.4); padding-bottom: 2px; white-space: nowrap;"><span class="sc-interp">See the method</span> →</a>
       </div>
     </div>
   </section>
 
   
-  <section data-dc-tpl="211" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 84px 32px 40px;">
-    <div data-dc-tpl="212" class="grx-ethics" style="border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 46px 48px; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center;">
-      <div data-dc-tpl="213">
-        <div data-dc-tpl="214" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;"><span data-dc-tpl="215" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Work with me · via Freedom.AI</span></div>
-        <h2 data-dc-tpl="216" style="font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 560;"><span class="sc-interp">Ready to put AI to work?</span></h2>
-        <p data-dc-tpl="217" style="margin-top: 16px; font-size: 16px; line-height: 1.66; color: var(--text-soft); max-width: 600px;"><span class="sc-interp">Start a collaboration through Freedom.AI — my Applied AI lab &amp; advisory, where my team and I design, prototype and operationalize frontier Generative AI into production-grade systems. We work end-to-end across cloud, on-premise, edge and fully local: advanced LLM orchestration, conversational platforms, tool-using AI, knowledge graphs, grounded reasoning and operational AI workflows. We validate what truly works under real constraints — then turn it into repeatable methods and playbooks.</span></p>
-        <div data-dc-tpl="218" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 30px;">
+  <section data-dc-tpl="197" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 48px 32px 12px;">
+    <div data-dc-tpl="198" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 24px;"><span data-dc-tpl="199" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Trusted by the people who’ve worked with me</span></div>
+    <div data-dc-tpl="200" class="grx-testi" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
+      
+        <figure data-dc-tpl="202" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
+          <div data-dc-tpl="203" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
+          <blockquote data-dc-tpl="204" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A thought leader in Applied AI and NLP — and a pragmatic, scrappy engineer who consistently ships functional, performant solutions. A true expert who can inform technology strategy and bring those ideas to life with code.</span></blockquote>
+          <figcaption data-dc-tpl="205" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
+            <div data-dc-tpl="206" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Daniel LeBlanc</span></div>
+            <div data-dc-tpl="207" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Data, Software &amp; AI Engineering · Ex-McKinsey</span></div>
+          </figcaption>
+        </figure>
+      
+        <figure data-dc-tpl="202" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
+          <div data-dc-tpl="203" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
+          <blockquote data-dc-tpl="204" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">His ability to blend technical mastery and big-picture business vision is a very rare gift. His holistic approach to bringing AI to the corporate world always creates immediate value for businesses and people.</span></blockquote>
+          <figcaption data-dc-tpl="205" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
+            <div data-dc-tpl="206" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Audrey Duet</span></div>
+            <div data-dc-tpl="207" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Head, Data &amp; AI Innovation · World Economic Forum</span></div>
+          </figcaption>
+        </figure>
+      
+        <figure data-dc-tpl="202" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
+          <div data-dc-tpl="203" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
+          <blockquote data-dc-tpl="204" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A true innovator with strong ethical values who always tries to make others great. Beyond his talent for innovation, Gregory consistently turns bold ideas into real, working products.</span></blockquote>
+          <figcaption data-dc-tpl="205" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
+            <div data-dc-tpl="206" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Bernard Ourghanlian</span></div>
+            <div data-dc-tpl="207" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">CTO &amp; CSO · Microsoft France</span></div>
+          </figcaption>
+        </figure>
+      
+        <figure data-dc-tpl="202" style="margin: 0px; display: flex; flex-direction: column; border: 1px solid rgba(var(--line-rgb),0.1); border-radius: 4px; background: var(--surface); padding: 28px;">
+          <div data-dc-tpl="203" style="font-family: var(--font-display); font-size: 44px; line-height: 0.6; color: rgba(var(--accent-rgb),0.5); height: 22px;">“</div>
+          <blockquote data-dc-tpl="204" style="margin: 0px; font-size: 15px; line-height: 1.62; color: var(--text-soft); flex: 1 1 0%;"><span class="sc-interp">A proven AI leader with strong conviction around AI-powered products that augment human ability. Ultra-connected in the AI and startup ecosystem, in France and in Silicon Valley.</span></blockquote>
+          <figcaption data-dc-tpl="205" style="margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(var(--line-rgb),0.1);">
+            <div data-dc-tpl="206" style="font-weight: 700; font-size: 14.5px; color: var(--text);"><span class="sc-interp">Laurent Vernhes</span></div>
+            <div data-dc-tpl="207" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; color: var(--accent); margin-top: 4px;"><span class="sc-interp">Chief Technology Officer · mentor</span></div>
+          </figcaption>
+        </figure>
+      
+    </div>
+  </section>
+
+  
+  <section data-dc-tpl="208" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 48px 32px 8px;">
+    <div data-dc-tpl="209" style="border: 1px solid rgba(var(--accent-rgb),0.22); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.07),rgba(var(--line-rgb),0.015)); padding: 44px; text-align: center;">
+      <div data-dc-tpl="210" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 18px;"><span data-dc-tpl="211" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Who I work with</span></div>
+      <h2 data-dc-tpl="212" style="font-size: clamp(24px, 2.8vw, 36px); line-height: 1.22; letter-spacing: -0.02em; font-weight: 560; max-width: 880px; margin: 0px auto; text-wrap: balance;"><span class="sc-interp">I advise CEOs, boards and executive committees — when they need decisions, execution and measurable outcomes.</span></h2>
+      <div data-dc-tpl="213" style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+        
+          <span data-dc-tpl="215" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">CEOs · Boards · Executive Committees</span></span>
+        
+          <span data-dc-tpl="215" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Business · IT · Data leaders</span></span>
+        
+          <span data-dc-tpl="215" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Organizations &amp; public institutions</span></span>
+        
+          <span data-dc-tpl="215" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-soft); border: 1px solid rgba(var(--line-rgb),0.18); border-radius: 100px; padding: 9px 16px;"><span class="sc-interp">Investors &amp; transformation programs</span></span>
+        
+      </div>
+    </div>
+  </section>
+
+  
+  <section data-dc-tpl="216" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 84px 32px 40px;">
+    <div data-dc-tpl="217" class="grx-ethics" style="border: 1px solid rgba(var(--line-rgb),0.14); border-radius: 4px; background: var(--surface); padding: 46px 48px; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center;">
+      <div data-dc-tpl="218">
+        <div data-dc-tpl="219" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;"><span data-dc-tpl="220" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Work with me · via Freedom.AI</span></div>
+        <h2 data-dc-tpl="221" style="font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 560;"><span class="sc-interp">Ready to put AI to work?</span></h2>
+        <p data-dc-tpl="222" style="margin-top: 16px; font-size: 16px; line-height: 1.66; color: var(--text-soft); max-width: 600px;"><span class="sc-interp">Start a collaboration through Freedom.AI — my Applied AI lab &amp; advisory, where my team and I design, prototype and operationalize frontier Generative AI into production-grade systems. We work end-to-end across cloud, on-premise, edge and fully local: advanced LLM orchestration, conversational platforms, tool-using AI, knowledge graphs, grounded reasoning and operational AI workflows. We validate what truly works under real constraints — then turn it into repeatable methods and playbooks.</span></p>
+        <div data-dc-tpl="223" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 30px;">
           
-            <div data-dc-tpl="220" style="padding-top: 15px; border-top: 2px solid rgba(var(--accent-rgb),0.55);">
-              <div data-dc-tpl="221" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.03em; color: var(--accent); margin-bottom: 8px;"><span class="sc-interp">01 · Applied AI Advisory &amp; Execution</span></div>
-              <div data-dc-tpl="222" style="font-size: 14px; line-height: 1.5; color: var(--text-soft);"><span class="sc-interp">Strategy &amp; hands-on execution for leaders and boards.</span></div>
+            <div data-dc-tpl="225" style="padding-top: 15px; border-top: 2px solid rgba(var(--accent-rgb),0.55);">
+              <div data-dc-tpl="226" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.03em; color: var(--accent); margin-bottom: 8px;"><span class="sc-interp">01 · Applied AI Advisory &amp; Execution</span></div>
+              <div data-dc-tpl="227" style="font-size: 14px; line-height: 1.5; color: var(--text-soft);"><span class="sc-interp">Strategy &amp; hands-on execution for leaders and boards.</span></div>
             </div>
           
-            <div data-dc-tpl="220" style="padding-top: 15px; border-top: 2px solid rgba(var(--accent-rgb),0.55);">
-              <div data-dc-tpl="221" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.03em; color: var(--accent); margin-bottom: 8px;"><span class="sc-interp">02 · AI Lab</span></div>
-              <div data-dc-tpl="222" style="font-size: 14px; line-height: 1.5; color: var(--text-soft);"><span class="sc-interp">Frontier GenAI, prototyped and shipped to production.</span></div>
+            <div data-dc-tpl="225" style="padding-top: 15px; border-top: 2px solid rgba(var(--accent-rgb),0.55);">
+              <div data-dc-tpl="226" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.03em; color: var(--accent); margin-bottom: 8px;"><span class="sc-interp">02 · AI Lab</span></div>
+              <div data-dc-tpl="227" style="font-size: 14px; line-height: 1.5; color: var(--text-soft);"><span class="sc-interp">Frontier GenAI, prototyped and shipped to production.</span></div>
             </div>
           
         </div>
-        <a data-dc-tpl="223" href="https://www.freedom.ai/#offerings" target="_blank" rel="noopener noreferrer" class="scp2" style="display: inline-flex; align-items: center; gap: 9px; margin-top: 30px; font-weight: 600; font-size: 15px; color: var(--btn-fg); background: var(--btn-bg); padding: 14px 26px; border-radius: 3px; box-shadow: 0 10px 30px var(--btn-shadow);"><span class="sc-interp">Start a collaboration via Freedom.AI</span> ↗</a>
+        <a data-dc-tpl="228" href="https://www.freedom.ai/#offerings" target="_blank" rel="noopener noreferrer" class="scp2" style="display: inline-flex; align-items: center; gap: 9px; margin-top: 30px; font-weight: 600; font-size: 15px; color: var(--btn-fg); background: var(--btn-bg); padding: 14px 26px; border-radius: 3px; box-shadow: 0 10px 30px var(--btn-shadow);"><span class="sc-interp">Start a collaboration via Freedom.AI</span> ↗</a>
       </div>
-      <div data-dc-tpl="224" class="grx-ethics-logo" style="flex: 0 0 auto; width: 250px; display: grid; place-items: center; padding: 10px 24px; border-left: 1px solid rgba(var(--line-rgb),0.1);">
-        <img data-dc-tpl="225" src="assets/freedom-badge.png" alt="Freedom.AI" style="width: 200px; height: auto; display: block;">
-      </div>
-    </div>
-  </section>
-
-  
-  <section data-dc-tpl="226" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 56px 32px 20px;">
-    <div data-dc-tpl="227" class="grx-ethics" style="border: 1px solid rgba(var(--accent-rgb),0.22); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.08),rgba(var(--line-rgb),0.015)); padding: 44px; display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center;">
-      <div data-dc-tpl="228">
-        <div data-dc-tpl="229" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;"><span data-dc-tpl="230" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Ethics &amp; responsibility</span></div>
-        <p data-dc-tpl="231" style="font-size: clamp(18px, 1.8vw, 24px); line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; color: var(--text);"><span class="sc-interp">Since 2016, a public advocate for ethical, responsible AI — co-initiator of </span><a data-dc-tpl="234" href="https://www.youtube.com/live/ADi_8OL6vRk" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">AI4Humanity</span></a><span class="sc-interp"> and co-author of the </span><a data-dc-tpl="234" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">Holberton-Turing Oath</span></a><span class="sc-interp">, rooted in the belief that every technological advance must remain centered on humanity.</span></p>
-        <p data-dc-tpl="236" style="margin-top: 16px; font-size: 15px; line-height: 1.6; color: var(--text-soft); max-width: 620px;"><span class="sc-interp">In 2024 he co-founded </span><a data-dc-tpl="239" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">Everyone.AI</span></a><span class="sc-interp">, a nonprofit anticipating the opportunities and risks of AI for children — notably through </span><a data-dc-tpl="239" href="https://everyone.ai/research/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">The Future of Child Development in the AI Era</span></a><span class="sc-interp"> (2024).</span></p>
-        <a data-dc-tpl="241" href="Ethics" class="scpc" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-size: 14px; font-weight: 600; color: var(--text); background: rgba(var(--accent-rgb),0.18); border: 1px solid rgba(var(--accent-rgb),0.4); padding: 11px 20px; border-radius: 3px;"><span class="sc-interp">On ethics &amp; AI</span> →</a>
-      </div>
-      <div data-dc-tpl="242" class="grx-ethics-logo" style="flex: 0 0 auto; width: 150px; display: grid; place-items: center; padding: 18px; border-left: 1px solid rgba(var(--line-rgb),0.1);">
-        <img data-dc-tpl="243" src="https://static.wixstatic.com/media/758a70_bcd5c592084e492fb02f32943ddb4d55~mv2.webp/v1/fill/w_108,h_118,al_c,q_85,enc_auto/AI.webp" alt="Everyone.AI" style="width: 96px; height: auto; display: block; animation: 5s ease-in-out 0s infinite normal none running grx-floaty;">
+      <div data-dc-tpl="229" class="grx-ethics-logo" style="flex: 0 0 auto; width: 250px; display: grid; place-items: center; padding: 10px 24px; border-left: 1px solid rgba(var(--line-rgb),0.1);">
+        <img data-dc-tpl="230" src="assets/freedom-badge.png" alt="Freedom.AI" style="width: 200px; height: auto; display: block;">
       </div>
     </div>
   </section>
 
   
-  <section data-dc-tpl="244" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 80px 32px 90px; text-align: center;">
-    <div data-dc-tpl="245" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 18px;"><span class="sc-interp">SAN FRANCISCO · PARIS · BRUSSELS</span></div>
-    <h2 data-dc-tpl="246" style="font-size: clamp(40px, 5.5vw, 76px); line-height: 1; letter-spacing: -0.035em; font-weight: 560;"><span class="sc-interp">Let’s build together!</span></h2>
-    <p data-dc-tpl="247" style="margin: 22px auto 0px; font-size: 18px; line-height: 1.55; color: var(--text-soft); max-width: 560px;"><span class="sc-interp">I partner with a small number of leaders each year — from strategy to production. No hype, no endless POCs.</span></p>
-    <a data-dc-tpl="248" href="Contact" class="scpd" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 34px; font-weight: 600; font-size: 16px; color: var(--btn-fg); background: var(--btn-bg); padding: 16px 32px; border-radius: 3px; box-shadow: 0 14px 40px var(--btn-shadow);"><span class="sc-interp">Contact Gregory</span> →</a>
+  <section data-dc-tpl="231" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 56px 32px 20px;">
+    <div data-dc-tpl="232" class="grx-ethics" style="border: 1px solid rgba(var(--accent-rgb),0.22); border-radius: 4px; background: linear-gradient(120deg,rgba(var(--accent-rgb),0.08),rgba(var(--line-rgb),0.015)); padding: 44px; display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center;">
+      <div data-dc-tpl="233">
+        <div data-dc-tpl="234" style="display: inline-flex; align-items: center; gap: 15px; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px;"><span data-dc-tpl="235" style="width: 36px; height: 1px; background: var(--accent); display: inline-block;"></span><span class="sc-interp">Ethics &amp; responsibility</span></div>
+        <p data-dc-tpl="236" style="font-size: clamp(18px, 1.8vw, 24px); line-height: 1.45; font-weight: 600; letter-spacing: -0.01em; color: var(--text);"><span class="sc-interp">Since 2016, a public advocate for ethical, responsible AI — co-initiator of </span><a data-dc-tpl="239" href="https://www.youtube.com/live/ADi_8OL6vRk" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">AI4Humanity</span></a><span class="sc-interp"> and co-author of the </span><a data-dc-tpl="239" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">Holberton-Turing Oath</span></a><span class="sc-interp">, rooted in the belief that every technological advance must remain centered on humanity.</span></p>
+        <p data-dc-tpl="241" style="margin-top: 16px; font-size: 15px; line-height: 1.6; color: var(--text-soft); max-width: 620px;"><span class="sc-interp">In 2024 he co-founded </span><a data-dc-tpl="244" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">Everyone.AI</span></a><span class="sc-interp">, a nonprofit anticipating the opportunities and risks of AI for children — notably through </span><a data-dc-tpl="244" href="https://everyone.ai/research/" target="_blank" rel="noopener noreferrer" class="scpb" style="color: var(--accent); text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: rgba(var(--accent-rgb),0.4); text-underline-offset: 3px;"><span class="sc-interp">The Future of Child Development in the AI Era</span></a><span class="sc-interp"> (2024).</span></p>
+        <a data-dc-tpl="246" href="Ethics" class="scpc" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-size: 14px; font-weight: 600; color: var(--text); background: rgba(var(--accent-rgb),0.18); border: 1px solid rgba(var(--accent-rgb),0.4); padding: 11px 20px; border-radius: 3px;"><span class="sc-interp">On ethics &amp; AI</span> →</a>
+      </div>
+      <div data-dc-tpl="247" class="grx-ethics-logo" style="flex: 0 0 auto; width: 150px; display: grid; place-items: center; padding: 18px; border-left: 1px solid rgba(var(--line-rgb),0.1);">
+        <img data-dc-tpl="248" src="https://static.wixstatic.com/media/758a70_bcd5c592084e492fb02f32943ddb4d55~mv2.webp/v1/fill/w_108,h_118,al_c,q_85,enc_auto/AI.webp" alt="Everyone.AI" style="width: 96px; height: auto; display: block; animation: 5s ease-in-out 0s infinite normal none running grx-floaty;">
+      </div>
+    </div>
   </section>
 
   
-  <footer data-dc-tpl="249" style="border-top: 1px solid rgba(var(--line-rgb),0.08); background: var(--bg);">
-    <div data-dc-tpl="250" class="grx-footer" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 30px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;">
-      <div data-dc-tpl="251">
-        <div data-dc-tpl="252" style="display: flex; align-items: center; gap: 11px; margin-bottom: 16px;">
-          <img data-dc-tpl="253" src="assets/freedom-tree.png" alt="Freedom.AI" style="width: 30px; height: 30px; object-fit: contain; flex: 0 0 auto;">
-          <span data-dc-tpl="254" style="font-weight: 700; font-size: 15px;">Gregory Renard</span>
+  <section data-dc-tpl="249" data-reveal="" style="max-width: 1240px; margin: 0px auto; padding: 80px 32px 90px; text-align: center;">
+    <div data-dc-tpl="250" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 18px;"><span class="sc-interp">SAN FRANCISCO · PARIS · BRUSSELS</span></div>
+    <h2 data-dc-tpl="251" style="font-size: clamp(40px, 5.5vw, 76px); line-height: 1; letter-spacing: -0.035em; font-weight: 560;"><span class="sc-interp">Let’s build together!</span></h2>
+    <p data-dc-tpl="252" style="margin: 22px auto 0px; font-size: 18px; line-height: 1.55; color: var(--text-soft); max-width: 560px;"><span class="sc-interp">I partner with a small number of leaders each year — from strategy to production. No hype, no endless POCs.</span></p>
+    <a data-dc-tpl="253" href="Contact" class="scpd" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 34px; font-weight: 600; font-size: 16px; color: var(--btn-fg); background: var(--btn-bg); padding: 16px 32px; border-radius: 3px; box-shadow: 0 14px 40px var(--btn-shadow);"><span class="sc-interp">Contact Gregory</span> →</a>
+  </section>
+
+  
+  <footer data-dc-tpl="254" style="border-top: 1px solid rgba(var(--line-rgb),0.08); background: var(--bg);">
+    <div data-dc-tpl="255" class="grx-footer" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 30px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;">
+      <div data-dc-tpl="256">
+        <div data-dc-tpl="257" style="display: flex; align-items: center; gap: 11px; margin-bottom: 16px;">
+          <img data-dc-tpl="258" src="assets/freedom-tree.png" alt="Freedom.AI" style="width: 30px; height: 30px; object-fit: contain; flex: 0 0 auto;">
+          <span data-dc-tpl="259" style="font-weight: 700; font-size: 15px;">Gregory Renard</span>
         </div>
-        <p data-dc-tpl="255" style="font-size: 13.5px; line-height: 1.6; color: var(--text-mute); max-width: 280px;"><span class="sc-interp">Hands-on AI architect &amp; Cognitive Orchestration since 1996. Building operational, AI-native organizations.</span></p>
-        <div data-dc-tpl="256" style="display: flex; flex-wrap: wrap; gap: 12px 14px; margin-top: 18px;">
+        <p data-dc-tpl="260" style="font-size: 13.5px; line-height: 1.6; color: var(--text-mute); max-width: 280px;"><span class="sc-interp">Hands-on AI architect &amp; Cognitive Orchestration since 1996. Building operational, AI-native organizations.</span></p>
+        <div data-dc-tpl="261" style="display: flex; flex-wrap: wrap; gap: 12px 14px; margin-top: 18px;">
           
-            <a data-dc-tpl="258" href="https://www.linkedin.com/in/gregoryrenard/" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">LinkedIn</span></a>
+            <a data-dc-tpl="263" href="https://www.linkedin.com/in/gregoryrenard/" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">LinkedIn</span></a>
           
-            <a data-dc-tpl="258" href="https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">Wikipedia</span></a>
+            <a data-dc-tpl="263" href="https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">Wikipedia</span></a>
           
-            <a data-dc-tpl="258" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">Scholar</span></a>
+            <a data-dc-tpl="263" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">Scholar</span></a>
           
-            <a data-dc-tpl="258" href="https://github.com/gregrenard/" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">GitHub</span></a>
+            <a data-dc-tpl="263" href="https://github.com/gregrenard/" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">GitHub</span></a>
           
-            <a data-dc-tpl="258" href="https://twitter.com/Redo" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">X</span></a>
+            <a data-dc-tpl="263" href="https://twitter.com/Redo" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">X</span></a>
           
-            <a data-dc-tpl="258" href="https://www.youtube.com/@GregoryRenard" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">YouTube</span></a>
+            <a data-dc-tpl="263" href="https://www.youtube.com/@GregoryRenard" target="_blank" rel="noopener noreferrer" class="scpe" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: var(--text-mute);"><span class="sc-interp">YouTube</span></a>
           
         </div>
       </div>
       
-        <div data-dc-tpl="260">
-          <div data-dc-tpl="261" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">Navigate</span></div>
-          <div data-dc-tpl="262" style="display: flex; flex-direction: column; gap: 10px;">
+        <div data-dc-tpl="265">
+          <div data-dc-tpl="266" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">Navigate</span></div>
+          <div data-dc-tpl="267" style="display: flex; flex-direction: column; gap: 10px;">
             
-              <a data-dc-tpl="264" href="./" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Vision</span></a>
+              <a data-dc-tpl="269" href="./" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Vision</span></a>
             
-              <a data-dc-tpl="264" href="Method" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Method</span></a>
+              <a data-dc-tpl="269" href="Method" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Method</span></a>
             
-              <a data-dc-tpl="264" href="Keynote-Speaker" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Talks</span></a>
-            
-          </div>
-        </div>
-      
-        <div data-dc-tpl="260">
-          <div data-dc-tpl="261" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">About</span></div>
-          <div data-dc-tpl="262" style="display: flex; flex-direction: column; gap: 10px;">
-            
-              <a data-dc-tpl="264" href="Why" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Story</span></a>
-            
-              <a data-dc-tpl="264" href="AI-for-Good-2026" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">AI for Good 2026</span></a>
-            
-              <a data-dc-tpl="264" href="Ethics" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Ethics</span></a>
-            
-              <a data-dc-tpl="264" href="Publications" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Publications</span></a>
-            
-              <a data-dc-tpl="264" href="Press" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Press</span></a>
+              <a data-dc-tpl="269" href="Keynote-Speaker" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Talks</span></a>
             
           </div>
         </div>
       
-        <div data-dc-tpl="260">
-          <div data-dc-tpl="261" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">Elsewhere</span></div>
-          <div data-dc-tpl="262" style="display: flex; flex-direction: column; gap: 10px;">
+        <div data-dc-tpl="265">
+          <div data-dc-tpl="266" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">About</span></div>
+          <div data-dc-tpl="267" style="display: flex; flex-direction: column; gap: 10px;">
             
-              <a data-dc-tpl="264" href="Contact" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Contact</span></a>
+              <a data-dc-tpl="269" href="Why" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Story</span></a>
             
-              <a data-dc-tpl="264" href="https://www.freedom.ai/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Freedom.AI ↗</span></a>
+              <a data-dc-tpl="269" href="AI-for-Good-2026" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">AI for Good 2026</span></a>
             
-              <a data-dc-tpl="264" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Everyone.AI ↗</span></a>
+              <a data-dc-tpl="269" href="Ethics" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Ethics</span></a>
             
-              <a data-dc-tpl="264" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Holberton-Turing Oath ↗</span></a>
+              <a data-dc-tpl="269" href="Publications" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Publications</span></a>
+            
+              <a data-dc-tpl="269" href="Press" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Press</span></a>
+            
+          </div>
+        </div>
+      
+        <div data-dc-tpl="265">
+          <div data-dc-tpl="266" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 14px;"><span class="sc-interp">Elsewhere</span></div>
+          <div data-dc-tpl="267" style="display: flex; flex-direction: column; gap: 10px;">
+            
+              <a data-dc-tpl="269" href="Contact" target="_self" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Contact</span></a>
+            
+              <a data-dc-tpl="269" href="https://www.freedom.ai/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Freedom.AI ↗</span></a>
+            
+              <a data-dc-tpl="269" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Everyone.AI ↗</span></a>
+            
+              <a data-dc-tpl="269" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scpa" style="font-size: 14px; color: var(--text-soft);"><span class="sc-interp">Holberton-Turing Oath ↗</span></a>
             
           </div>
         </div>
       
     </div>
-    <div data-dc-tpl="265" style="border-top: 1px solid rgba(var(--line-rgb),0.06);">
-      <div data-dc-tpl="266" style="max-width: 1240px; margin: 0px auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12.5px; color: var(--text-faint);">
-        <span data-dc-tpl="267"><span class="sc-interp">©2026 — Gregory Renard · Freedom.AI Consulting LLC</span></span>
-        <span data-dc-tpl="268" style="font-family: &quot;JetBrains Mono&quot;, monospace;">SF · Silicon Valley · Paris · Bruxelles</span>
+    <div data-dc-tpl="270" style="border-top: 1px solid rgba(var(--line-rgb),0.06);">
+      <div data-dc-tpl="271" style="max-width: 1240px; margin: 0px auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12.5px; color: var(--text-faint);">
+        <span data-dc-tpl="272"><span class="sc-interp">©2026 — Gregory Renard · Freedom.AI Consulting LLC</span></span>
+        <span data-dc-tpl="273" style="font-family: &quot;JetBrains Mono&quot;, monospace;">SF · Silicon Valley · Paris · Bruxelles</span>
       </div>
     </div>
   </footer></div></div></div><!--dc-prerender-end-->
@@ -1164,6 +1178,7 @@ class Component extends DCLogic {
         findMe: 'FIND ME',
         bannerText: 'New · Working with Another Intelligence — the book, out 12 January 2027',
         bookKicker: 'The book', bookTitle: 'Working with Another Intelligence', bookBody: 'Why AI success depends more on people than technology. Co-written with Marylene Delbourg-Delphis: two years inside a large European industrial group that took AI from shadow use to its own sovereign platform, and what it means for every executive.', bookRelease: '🗓 Out 12 January 2027 · ebook and paperback, in English and in French.', bookCta: 'Discover the book',
+        bookQuote1: 'Most AI books are written from a conference stage. This one comes from the trenches.', bookQuote1By: '— Carlos Diaz, host of Silicon Carne', bookQuote2: 'A must-read for leaders navigating this new era of AI.', bookQuote2By: '— Mariane Bekker, Founder, Founders Bay',
         ctaPrimary: "Let's talk", ctaSecondary: 'See the method', ctaStory: 'Read my story', ctaEssays: 'Read my essays',
         essayBandKicker: 'Essays · The thinking behind the work',
         essayBandTitle: 'Work in the Age of AI',
@@ -1217,6 +1232,7 @@ class Component extends DCLogic {
         findMe: 'ME SUIVRE',
         bannerText: 'Nouveau · Travailler avec une autre intelligence — le livre, le 12 janvier 2027',
         bookKicker: 'Le livre', bookTitle: 'Travailler avec une autre intelligence', bookBody: "Pourquoi la réussite de l'IA dépend plus des personnes que de la technologie. Co-écrit avec Marylène Delbourg-Delphis : deux ans au cœur d'un grand groupe industriel européen qui a fait passer l'IA de l'usage clandestin à sa propre plateforme souveraine, et ce que cela change pour tout dirigeant.", bookRelease: '🗓 Sortie le 12 janvier 2027 · ebook et broché, en anglais et en français.', bookCta: 'Découvrir le livre',
+        bookQuote1: "La plupart des livres sur l'IA sont écrits depuis une salle de conférence, celui-ci vient du terrain.", bookQuote1By: '— Carlos Diaz, éditeur en chef, Silicon Carne', bookQuote2: "Une lecture incontournable pour les dirigeants qui abordent cette nouvelle ère de l'IA.", bookQuote2By: '— Mariane Bekker, Founder, Founders Bay',
         ctaPrimary: 'Parlons-en', ctaSecondary: 'Voir la méthode', ctaStory: 'Lire mon parcours', ctaEssays: 'Lire mes essais',
         essayBandKicker: 'Essais · La pensée derrière le travail',
         essayBandTitle: 'Le travail à l’ère de l’IA',
