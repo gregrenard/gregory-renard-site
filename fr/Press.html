@@ -256,6 +256,29 @@
     </div>
   </section>
 
+  <!-- PRESS KIT -->
+  <section class="grx-pad" style="max-width:1240px;margin:0 auto;padding:20px 32px 20px">
+    <div data-reveal style="border:1px solid rgba(23,33,57,0.14);border-radius:4px;background:#FAF7F0;padding:40px 42px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#94731B;margin-bottom:16px">{{ t.kitKicker }}</div>
+      <h2 style="font-size:clamp(22px,2.4vw,32px);line-height:1.12;letter-spacing:-0.02em;font-weight:600;max-width:680px">{{ t.kitTitle }}</h2>
+      <p style="margin-top:14px;font-size:15.5px;line-height:1.62;color:#3E4557;max-width:720px">{{ t.kitBody }}</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:26px">
+        <sc-for list="{{ photos }}" as="ph" hint-placeholder-count="6">
+          <figure style="margin:0">
+            <a href="{{ ph.full }}" download style="display:block;border-radius:3px;overflow:hidden;border:1px solid rgba(23,33,57,0.12);background:#EAE4D6;aspect-ratio:1/1">
+              <img src="{{ ph.thumb }}" alt="{{ ph.alt }}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block">
+            </a>
+            <figcaption style="margin-top:10px;font-size:13.5px;line-height:1.4;color:#3E4557">
+              <strong style="font-weight:600;color:#172139">{{ ph.label }}</strong>
+              <span style="display:block;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#6C7180;margin-top:2px">{{ ph.spec }}</span>
+              <a class="grx-link" href="{{ ph.full }}" download style="display:inline-block;margin-top:6px;font-size:13px;font-weight:600">{{ t.kitDownload }} ↓</a>
+            </figcaption>
+          </figure>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT CTA -->
   <section class="grx-pad" style="max-width:1240px;margin:0 auto;padding:70px 32px 90px;text-align:center">
     <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.08em;color:#94731B;margin-bottom:16px">{{ t.contactLoc }}</div>
@@ -467,74 +490,152 @@
   </section>
 
   
-  <section data-dc-tpl="91" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 70px 32px 90px; text-align: center;">
-    <div data-dc-tpl="92" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; color: rgb(148, 115, 27); margin-bottom: 16px;"><span class="sc-interp">SAN FRANCISCO · PARIS · BRUXELLES</span></div>
-    <h2 data-dc-tpl="93" style="font-size: clamp(32px, 4.4vw, 58px); line-height: 1.03; letter-spacing: -0.03em; font-weight: 600; max-width: 760px; margin: 0px auto;"><span class="sc-interp">Pour la presse &amp; les conférences, écrivez-moi.</span></h2>
-    <a data-dc-tpl="94" href="Contact" class="scp1" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 30px; font-weight: 600; font-size: 16px; color: rgb(23, 33, 57); background: rgb(148, 115, 27); padding: 16px 32px; border-radius: 3px; box-shadow: rgba(148, 115, 27, 0.4) 0px 14px 40px;"><span class="sc-interp">Contacter Gregory</span> →</a>
+  <section data-dc-tpl="91" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 20px 32px;">
+    <div data-dc-tpl="92" data-reveal="" style="border: 1px solid rgba(23, 33, 57, 0.14); border-radius: 4px; background: rgb(250, 247, 240); padding: 40px 42px;">
+      <div data-dc-tpl="93" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(148, 115, 27); margin-bottom: 16px;"><span class="sc-interp">Kit presse</span></div>
+      <h2 data-dc-tpl="94" style="font-size: clamp(22px, 2.4vw, 32px); line-height: 1.12; letter-spacing: -0.02em; font-weight: 600; max-width: 680px;"><span class="sc-interp">Photos haute définition pour la presse</span></h2>
+      <p data-dc-tpl="95" style="margin-top: 14px; font-size: 15.5px; line-height: 1.62; color: rgb(62, 69, 87); max-width: 720px;"><span class="sc-interp">Fichiers originaux en pleine résolution pour articles, interviews et annonces d’événements. Cliquez sur une photo pour la télécharger. Pour un autre format, une légende ou un crédit précis, écrivez-moi.</span></p>
+      <div data-dc-tpl="96" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 26px;">
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/greg-home-orange.png" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/greg-home-orange.webp" alt="Gregory Renard, studio portrait" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">Portrait, studio</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">1037 × 945 px · PNG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/greg-home-orange.png" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/greg-home-hd.png" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/greg-home-hd.webp" alt="Gregory Renard at the lectern" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">Portrait sur scène</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">790 × 988 px · PNG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/greg-home-hd.png" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/ai_for_good_geneve/ai_for_good_greg_portrait.jpg" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/ai_for_good_geneve/ai_for_good_greg_portrait.webp" alt="Gregory Renard at AI for Good 2026, Geneva" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">AI for Good 2026, portrait</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">1800 × 2400 px · JPG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/ai_for_good_geneve/ai_for_good_greg_portrait.jpg" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/ai_for_good_geneve/ai_for_good_greg_onstage.jpg" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/ai_for_good_geneve/ai_for_good_greg_onstage.webp" alt="Gregory Renard on the AI for Good stage" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">AI for Good 2026, sur scène</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">1800 × 2400 px · JPG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/ai_for_good_geneve/ai_for_good_greg_onstage.jpg" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/greg-keynote-mic.jpg" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/greg-keynote-mic.webp" alt="Gregory Renard giving a keynote" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">Keynote, SEED Award 2019</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">1600 × 1067 px · JPG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/greg-keynote-mic.jpg" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="/assets/greg-tedx.png" download="" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/greg-tedx.webp" alt="Gregory Renard on the TEDxLille stage" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(62, 69, 87);">
+              <strong data-dc-tpl="102" style="font-weight: 600; color: rgb(23, 33, 57);"><span class="sc-interp">TEDxLille</span></strong>
+              <span data-dc-tpl="103" style="display: block; font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11.5px; color: rgb(108, 113, 128); margin-top: 2px;"><span class="sc-interp">1126 × 758 px · PNG</span></span>
+              <a data-dc-tpl="104" class="grx-link" href="/assets/greg-tedx.png" download="" style="display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 600;"><span class="sc-interp">Télécharger en HD</span> ↓</a>
+            </figcaption>
+          </figure>
+        
+      </div>
+    </div>
   </section>
 
   
-  <footer data-dc-tpl="95" style="border-top: 1px solid rgba(23, 33, 57, 0.08); background: rgb(241, 236, 225);">
-    <div data-dc-tpl="96" class="grx-footer grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 30px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;">
-      <div data-dc-tpl="97">
-        <div data-dc-tpl="98" style="display: flex; align-items: center; gap: 11px; margin-bottom: 16px;">
-          <img data-dc-tpl="99" src="/assets/freedom-tree.webp" alt="Freedom.AI" style="width: 30px; height: 30px; object-fit: contain; flex: 0 0 auto;">
-          <span data-dc-tpl="100" style="font-weight: 700; font-size: 15px;">Gregory Renard</span>
+  <section data-dc-tpl="105" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 70px 32px 90px; text-align: center;">
+    <div data-dc-tpl="106" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; letter-spacing: 0.08em; color: rgb(148, 115, 27); margin-bottom: 16px;"><span class="sc-interp">SAN FRANCISCO · PARIS · BRUXELLES</span></div>
+    <h2 data-dc-tpl="107" style="font-size: clamp(32px, 4.4vw, 58px); line-height: 1.03; letter-spacing: -0.03em; font-weight: 600; max-width: 760px; margin: 0px auto;"><span class="sc-interp">Pour la presse &amp; les conférences, écrivez-moi.</span></h2>
+    <a data-dc-tpl="108" href="Contact" class="scp1" style="display: inline-flex; align-items: center; gap: 10px; margin-top: 30px; font-weight: 600; font-size: 16px; color: rgb(23, 33, 57); background: rgb(148, 115, 27); padding: 16px 32px; border-radius: 3px; box-shadow: rgba(148, 115, 27, 0.4) 0px 14px 40px;"><span class="sc-interp">Contacter Gregory</span> →</a>
+  </section>
+
+  
+  <footer data-dc-tpl="109" style="border-top: 1px solid rgba(23, 33, 57, 0.08); background: rgb(241, 236, 225);">
+    <div data-dc-tpl="110" class="grx-footer grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 52px 32px 30px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 36px;">
+      <div data-dc-tpl="111">
+        <div data-dc-tpl="112" style="display: flex; align-items: center; gap: 11px; margin-bottom: 16px;">
+          <img data-dc-tpl="113" src="/assets/freedom-tree.webp" alt="Freedom.AI" style="width: 30px; height: 30px; object-fit: contain; flex: 0 0 auto;">
+          <span data-dc-tpl="114" style="font-weight: 700; font-size: 15px;">Gregory Renard</span>
         </div>
-        <p data-dc-tpl="101" style="font-size: 13.5px; line-height: 1.6; color: rgb(108, 113, 128); max-width: 280px;"><span class="sc-interp">Architecte IA de terrain &amp; Orchestration Cognitive depuis 1996. Construire des organisations opérationnelles, AI-native.</span></p>
-        <div data-dc-tpl="102" style="display: flex; flex-wrap: wrap; gap: 12px 14px; margin-top: 18px;">
-          <a data-dc-tpl="104" href="https://www.linkedin.com/in/gregoryrenard/" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">LinkedIn</span></a><a data-dc-tpl="104" href="https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">Wikipedia</span></a><a data-dc-tpl="104" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">Scholar</span></a><a data-dc-tpl="104" href="https://github.com/gregrenard/" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">GitHub</span></a><a data-dc-tpl="104" href="https://x.com/Redo" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">X</span></a><a data-dc-tpl="104" href="https://www.youtube.com/@GregoryRenard" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">YouTube</span></a>
+        <p data-dc-tpl="115" style="font-size: 13.5px; line-height: 1.6; color: rgb(108, 113, 128); max-width: 280px;"><span class="sc-interp">Architecte IA de terrain &amp; Orchestration Cognitive depuis 1996. Construire des organisations opérationnelles, AI-native.</span></p>
+        <div data-dc-tpl="116" style="display: flex; flex-wrap: wrap; gap: 12px 14px; margin-top: 18px;">
+          <a data-dc-tpl="118" href="https://www.linkedin.com/in/gregoryrenard/" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">LinkedIn</span></a><a data-dc-tpl="118" href="https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Renard" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">Wikipedia</span></a><a data-dc-tpl="118" href="https://scholar.google.com/citations?user=Khit-6kAAAAJ&amp;hl=fr" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">Scholar</span></a><a data-dc-tpl="118" href="https://github.com/gregrenard/" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">GitHub</span></a><a data-dc-tpl="118" href="https://x.com/Redo" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">X</span></a><a data-dc-tpl="118" href="https://www.youtube.com/@GregoryRenard" target="_blank" rel="noopener noreferrer" class="scp2" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 12px; color: rgb(108, 113, 128);"><span class="sc-interp">YouTube</span></a>
         </div>
       </div>
       
-        <div data-dc-tpl="106">
-          <div data-dc-tpl="107" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">Naviguer</span></div>
-          <div data-dc-tpl="108" style="display: flex; flex-direction: column; gap: 10px;">
+        <div data-dc-tpl="120">
+          <div data-dc-tpl="121" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">Naviguer</span></div>
+          <div data-dc-tpl="122" style="display: flex; flex-direction: column; gap: 10px;">
             
-              <a data-dc-tpl="110" href="/fr/" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Vision</span></a>
+              <a data-dc-tpl="124" href="/fr/" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Vision</span></a>
             
-              <a data-dc-tpl="110" href="Method" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Méthode</span></a>
+              <a data-dc-tpl="124" href="Method" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Méthode</span></a>
             
-              <a data-dc-tpl="110" href="Keynote-Speaker" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Conférences</span></a>
-            
-          </div>
-        </div>
-      
-        <div data-dc-tpl="106">
-          <div data-dc-tpl="107" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">À propos</span></div>
-          <div data-dc-tpl="108" style="display: flex; flex-direction: column; gap: 10px;">
-            
-              <a data-dc-tpl="110" href="Why" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Parcours</span></a>
-            
-              <a data-dc-tpl="110" href="Ethics" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Éthique</span></a>
-            
-              <a data-dc-tpl="110" href="Publications" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Publications</span></a>
-            
-              <a data-dc-tpl="110" href="Press" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Presse</span></a>
+              <a data-dc-tpl="124" href="Keynote-Speaker" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Conférences</span></a>
             
           </div>
         </div>
       
-        <div data-dc-tpl="106">
-          <div data-dc-tpl="107" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">Ailleurs</span></div>
-          <div data-dc-tpl="108" style="display: flex; flex-direction: column; gap: 10px;">
+        <div data-dc-tpl="120">
+          <div data-dc-tpl="121" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">À propos</span></div>
+          <div data-dc-tpl="122" style="display: flex; flex-direction: column; gap: 10px;">
             
-              <a data-dc-tpl="110" href="Contact" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Contact</span></a>
+              <a data-dc-tpl="124" href="Why" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Parcours</span></a>
             
-              <a data-dc-tpl="110" href="https://www.freedom.ai/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Freedom.AI ↗</span></a>
+              <a data-dc-tpl="124" href="Ethics" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Éthique</span></a>
             
-              <a data-dc-tpl="110" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Everyone.AI ↗</span></a>
+              <a data-dc-tpl="124" href="Publications" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Publications</span></a>
             
-              <a data-dc-tpl="110" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Holberton-Turing Oath ↗</span></a>
+              <a data-dc-tpl="124" href="Press" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Presse</span></a>
+            
+          </div>
+        </div>
+      
+        <div data-dc-tpl="120">
+          <div data-dc-tpl="121" style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(154, 146, 130); margin-bottom: 14px;"><span class="sc-interp">Ailleurs</span></div>
+          <div data-dc-tpl="122" style="display: flex; flex-direction: column; gap: 10px;">
+            
+              <a data-dc-tpl="124" href="Contact" target="_self" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Contact</span></a>
+            
+              <a data-dc-tpl="124" href="https://www.freedom.ai/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Freedom.AI ↗</span></a>
+            
+              <a data-dc-tpl="124" href="https://everyone.ai/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Everyone.AI ↗</span></a>
+            
+              <a data-dc-tpl="124" href="https://www.holbertonturingoath.org/" target="_blank" rel="noopener noreferrer" class="scp3" style="font-size: 14px; color: rgb(62, 69, 87);"><span class="sc-interp">Holberton-Turing Oath ↗</span></a>
             
           </div>
         </div>
       
     </div>
-    <div data-dc-tpl="111" style="border-top: 1px solid rgba(23, 33, 57, 0.06);">
-      <div data-dc-tpl="112" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12.5px; color: rgb(154, 146, 130);">
-        <span data-dc-tpl="113"><span class="sc-interp">©2026 — Gregory Renard · Freedom.AI Consulting LLC</span></span>
-        <span data-dc-tpl="114" style="font-family: &quot;JetBrains Mono&quot;, monospace;">SF · Silicon Valley · Paris · Bruxelles</span>
+    <div data-dc-tpl="125" style="border-top: 1px solid rgba(23, 33, 57, 0.06);">
+      <div data-dc-tpl="126" class="grx-pad" style="max-width: 1240px; margin: 0px auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12.5px; color: rgb(154, 146, 130);">
+        <span data-dc-tpl="127"><span class="sc-interp">©2026 — Gregory Renard · Freedom.AI Consulting LLC</span></span>
+        <span data-dc-tpl="128" style="font-family: &quot;JetBrains Mono&quot;, monospace;">SF · Silicon Valley · Paris · Bruxelles</span>
       </div>
     </div>
   </footer></div></div></div><!--dc-prerender-end-->
@@ -557,6 +658,7 @@ class Component extends DCLogic {
         pressKicker: 'In the media', pressTitle: 'Selected press & interviews',
         stagesKicker: 'On stage', stagesTitle: 'Invited to speak, advise or serve at leading institutions',
         stagesLink: 'See keynotes & talks',
+        kitKicker: 'Press kit', kitTitle: 'High-resolution photos for the press', kitBody: 'Original, full-resolution files for articles, interviews and event announcements. Click a photo to download it. For a specific format, caption or credit, get in touch.', kitDownload: 'Download HD',
         contactLoc: 'SAN FRANCISCO · PARIS · BRUSSELS',
         contactTitle: 'For press & speaking requests, get in touch.',
         contactCta: 'Contact Gregory',
@@ -573,6 +675,7 @@ class Component extends DCLogic {
         pressKicker: 'Dans les médias', pressTitle: 'Presse & interviews sélectionnées',
         stagesKicker: 'Sur scène', stagesTitle: 'Invité à intervenir, conseiller ou siéger dans les plus grandes institutions',
         stagesLink: 'Voir keynotes & talks',
+        kitKicker: 'Kit presse', kitTitle: 'Photos haute définition pour la presse', kitBody: 'Fichiers originaux en pleine résolution pour articles, interviews et annonces d\u2019événements. Cliquez sur une photo pour la télécharger. Pour un autre format, une légende ou un crédit précis, écrivez-moi.', kitDownload: 'Télécharger en HD',
         contactLoc: 'SAN FRANCISCO · PARIS · BRUXELLES',
         contactTitle: 'Pour la presse & les conférences, écrivez-moi.',
         contactCta: 'Contacter Gregory',
@@ -611,6 +714,14 @@ class Component extends DCLogic {
     ];
 
     const stages = ['NASA', 'TEDx', 'MIT', 'Stanford', 'UC Berkeley', 'Institute for Advanced Study', 'European Commission', 'LeWeb', 'France is AI', 'Belgian AI Week', 'La French Tech', 'HUB France IA'];
+    const photos = [
+      { thumb: '/assets/greg-home-orange.webp', full: '/assets/greg-home-orange.png', label: lang === 'fr' ? 'Portrait, studio' : 'Portrait, studio', spec: '1037 × 945 px · PNG', alt: 'Gregory Renard, studio portrait' },
+      { thumb: '/assets/greg-home-hd.webp', full: '/assets/greg-home-hd.png', label: lang === 'fr' ? 'Portrait sur scène' : 'Portrait on stage', spec: '790 × 988 px · PNG', alt: 'Gregory Renard at the lectern' },
+      { thumb: '/assets/ai_for_good_geneve/ai_for_good_greg_portrait.webp', full: '/assets/ai_for_good_geneve/ai_for_good_greg_portrait.jpg', label: 'AI for Good 2026, portrait', spec: '1800 × 2400 px · JPG', alt: 'Gregory Renard at AI for Good 2026, Geneva' },
+      { thumb: '/assets/ai_for_good_geneve/ai_for_good_greg_onstage.webp', full: '/assets/ai_for_good_geneve/ai_for_good_greg_onstage.jpg', label: lang === 'fr' ? 'AI for Good 2026, sur scène' : 'AI for Good 2026, on stage', spec: '1800 × 2400 px · JPG', alt: 'Gregory Renard on the AI for Good stage' },
+      { thumb: '/assets/greg-keynote-mic.webp', full: '/assets/greg-keynote-mic.jpg', label: 'Keynote, SEED Award 2019', spec: '1600 × 1067 px · JPG', alt: 'Gregory Renard giving a keynote' },
+      { thumb: '/assets/greg-tedx.webp', full: '/assets/greg-tedx.png', label: 'TEDxLille', spec: '1126 × 758 px · PNG', alt: 'Gregory Renard on the TEDxLille stage' }
+    ];
 
     const socials = [
       { name: 'LinkedIn', url: 'https://www.linkedin.com/in/gregoryrenard/' },
@@ -660,7 +771,7 @@ class Component extends DCLogic {
 
     return {
       rootRef: (el) => { this._root = el; },
-      lang, t, awards, press, stages, socials, footerCols,
+      lang, t, awards, press, stages, photos, socials, footerCols,
       langLabel: lang === 'en' ? 'FR' : 'EN',
       langHref: '/Press', otherLang: 'en'
     };
