@@ -21,7 +21,7 @@ Wired into deploy.sh (step 5b, after the rename). The ?q= prefill links are unof
 change; Google AI mode is used for Gemini because Gemini itself has no prefill link.
 
 Idempotent (guarded by the id="grx-ask" marker). Collapsed/expanded state is remembered
-in localStorage; first visit is expanded on desktop (>900px) and collapsed on mobile.
+in localStorage but no longer applied on arrival: the widget always starts collapsed (a small pill), on desktop and mobile, and the visitor expands it.
 
 Usage:
   python3 add-ask-widget.py                          # default: index.html
@@ -241,7 +241,7 @@ BLOCK = (
     "try{s=localStorage.getItem(K)}catch(e){}"
     "function set(c){el.classList.toggle('grx-collapsed',c);"
     "try{localStorage.setItem(K,c?'collapsed':'open')}catch(e){}}"
-    "el.classList.toggle('grx-collapsed',s?s==='collapsed':window.innerWidth<=900);"
+    "el.classList.toggle('grx-collapsed',true);"
     "el.querySelector('.grx-ask-min').addEventListener('click',function(){set(true)});"
     "el.querySelector('.grx-ask-pill').addEventListener('click',function(){set(false)});"
     "function isFr(){var bs=document.querySelectorAll('button'),i,t;for(i=0;i<bs.length;i++){if(!bs[i].offsetParent)continue;t=(bs[i].textContent||'').trim();if(t==='EN')return true;if(t==='FR')return false}return /^fr/i.test(document.documentElement.lang||navigator.language||'')}"
