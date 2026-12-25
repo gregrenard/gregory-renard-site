@@ -27,7 +27,7 @@ PERSON = {
     "jobTitle": "AI Architect",
     "disambiguatingDescription": "Pioneer of applied AI, conversational AI and Natural Language Processing (NLP).",
     "url": "https://gregory-renard.com/",
-    "image": "https://gregory-renard.com/assets/og-cover.png",
+    "image": "https://gregory-renard.com/assets/og-cover.jpg",
     "birthDate": "1975-08-12",
     "birthPlace": {"@type": "Place", "name": "Mouscron, Belgium"},
     "nationality": "Belgian-American",
