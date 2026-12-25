@@ -266,7 +266,7 @@
         <sc-for list="{{ photos }}" as="ph" hint-placeholder-count="6">
           <figure style="margin:0">
             <a href="{{ albumUrl }}" target="_blank" rel="noopener noreferrer" style="display:block;border-radius:3px;overflow:hidden;border:1px solid rgba(23,33,57,0.12);background:#EAE4D6;aspect-ratio:1/1">
-              <img src="{{ ph.thumb }}" alt="{{ ph.alt }}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block">
+              <img src="{{ ph.thumb }}" alt="{{ ph.alt }}" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;object-position:{{ ph.pos }};display:block">
             </a>
             <figcaption style="margin-top:10px;font-size:13.5px;line-height:1.4;color:#172139"><strong style="font-weight:600">{{ ph.label }}</strong></figcaption>
           </figure>
@@ -510,6 +510,13 @@
         
           <figure data-dc-tpl="98" style="margin: 0px;">
             <a data-dc-tpl="99" href="https://photos.app.goo.gl/Mf2NbaGLUXBnhprM9" target="_blank" rel="noopener noreferrer" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
+              <img data-dc-tpl="100" src="/assets/press/aiforgood-cerioli.webp" alt="Gregory Renard and Dr. Mathilde Cerioli on the AI for Good stage, Geneva" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: 28% 50%; display: block;">
+            </a>
+            <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(23, 33, 57);"><strong data-dc-tpl="102" style="font-weight: 600;"><span class="sc-interp">AI for Good 2026, avec la Dre Mathilde Cerioli</span></strong></figcaption>
+          </figure>
+        
+          <figure data-dc-tpl="98" style="margin: 0px;">
+            <a data-dc-tpl="99" href="https://photos.app.goo.gl/Mf2NbaGLUXBnhprM9" target="_blank" rel="noopener noreferrer" style="display: block; border-radius: 3px; overflow: hidden; border: 1px solid rgba(23, 33, 57, 0.12); background: rgb(234, 228, 214); aspect-ratio: 1 / 1;">
               <img data-dc-tpl="100" src="/assets/press/aiforgood.webp" alt="Gregory Renard at AI for Good 2026, Geneva" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
             </a>
             <figcaption data-dc-tpl="101" style="margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: rgb(23, 33, 57);"><strong data-dc-tpl="102" style="font-weight: 600;"><span class="sc-interp">AI for Good 2026</span></strong></figcaption>
@@ -725,17 +732,18 @@ class Component extends DCLogic {
     const stages = ['NASA', 'TEDx', 'MIT', 'Stanford', 'UC Berkeley', 'Institute for Advanced Study', 'European Commission', 'LeWeb', 'France is AI', 'Belgian AI Week', 'La French Tech', 'HUB France IA'];
     const albumUrl = 'https://photos.app.goo.gl/Mf2NbaGLUXBnhprM9';
     const photos = [
-      { thumb: '/assets/press/studio.webp', label: 'Portrait, studio', alt: 'Gregory Renard, studio portrait' },
-      { thumb: '/assets/press/stage.webp', label: lang === 'fr' ? 'Portrait sur scène' : 'Portrait on stage', alt: 'Gregory Renard at the lectern' },
-      { thumb: '/assets/press/aiforgood.webp', label: 'AI for Good 2026', alt: 'Gregory Renard at AI for Good 2026, Geneva' },
-      { thumb: '/assets/press/tedxlille.webp', label: 'TEDxLille', alt: 'Gregory Renard on the TEDxLille stage' },
-      { thumb: '/assets/press/nasa-podium.webp', label: 'NASA', alt: 'Gregory Renard at the NASA podium' },
-      { thumb: '/assets/press/stanford.webp', label: 'Stanford', alt: 'Gregory Renard at Stanford' },
-      { thumb: '/assets/press/macron.webp', label: lang === 'fr' ? 'Élysée, avec le président Emmanuel Macron' : 'Élysée Palace, with President Emmanuel Macron', alt: 'Gregory Renard with President Emmanuel Macron at the Élysée' },
-      { thumb: '/assets/press/berners-lee.webp', label: lang === 'fr' ? 'Avec Tim Berners-Lee' : 'With Tim Berners-Lee', alt: 'Gregory Renard with Tim Berners-Lee' },
-      { thumb: '/assets/press/vint-cerf.webp', label: lang === 'fr' ? 'Avec Vint Cerf' : 'With Vint Cerf', alt: 'Gregory Renard with Vint Cerf' },
-      { thumb: '/assets/press/lecun-monier.webp', label: lang === 'fr' ? 'Avec Yann LeCun et Louis Monier' : 'With Yann LeCun and Louis Monier', alt: 'Gregory Renard with Yann LeCun and Louis Monier' },
-      { thumb: '/assets/press/walloon.webp', label: lang === 'fr' ? 'Mérite wallon, 2025' : 'Walloon Order of Merit, 2025', alt: 'Gregory Renard at the Walloon Order of Merit ceremony' }
+      { pos: 'center 20%', thumb: '/assets/press/studio.webp', label: 'Portrait, studio', alt: 'Gregory Renard, studio portrait' },
+      { pos: 'center 20%', thumb: '/assets/press/stage.webp', label: lang === 'fr' ? 'Portrait sur scène' : 'Portrait on stage', alt: 'Gregory Renard at the lectern' },
+      { pos: '28% 50%', thumb: '/assets/press/aiforgood-cerioli.webp', label: lang === 'fr' ? 'AI for Good 2026, avec la Dre Mathilde Cerioli' : 'AI for Good 2026, with Dr. Mathilde Cerioli', alt: 'Gregory Renard and Dr. Mathilde Cerioli on the AI for Good stage, Geneva' },
+      { pos: 'center 20%', thumb: '/assets/press/aiforgood.webp', label: 'AI for Good 2026', alt: 'Gregory Renard at AI for Good 2026, Geneva' },
+      { pos: 'center 20%', thumb: '/assets/press/tedxlille.webp', label: 'TEDxLille', alt: 'Gregory Renard on the TEDxLille stage' },
+      { pos: 'center 20%', thumb: '/assets/press/nasa-podium.webp', label: 'NASA', alt: 'Gregory Renard at the NASA podium' },
+      { pos: 'center 20%', thumb: '/assets/press/stanford.webp', label: 'Stanford', alt: 'Gregory Renard at Stanford' },
+      { pos: 'center 20%', thumb: '/assets/press/macron.webp', label: lang === 'fr' ? 'Élysée, avec le président Emmanuel Macron' : 'Élysée Palace, with President Emmanuel Macron', alt: 'Gregory Renard with President Emmanuel Macron at the Élysée' },
+      { pos: 'center 20%', thumb: '/assets/press/berners-lee.webp', label: lang === 'fr' ? 'Avec Tim Berners-Lee' : 'With Tim Berners-Lee', alt: 'Gregory Renard with Tim Berners-Lee' },
+      { pos: 'center 20%', thumb: '/assets/press/vint-cerf.webp', label: lang === 'fr' ? 'Avec Vint Cerf' : 'With Vint Cerf', alt: 'Gregory Renard with Vint Cerf' },
+      { pos: 'center 20%', thumb: '/assets/press/lecun-monier.webp', label: lang === 'fr' ? 'Avec Yann LeCun et Louis Monier' : 'With Yann LeCun and Louis Monier', alt: 'Gregory Renard with Yann LeCun and Louis Monier' },
+      { pos: 'center 20%', thumb: '/assets/press/walloon.webp', label: lang === 'fr' ? 'Mérite wallon, 2025' : 'Walloon Order of Merit, 2025', alt: 'Gregory Renard at the Walloon Order of Merit ceremony' }
     ];
 
     const socials = [
