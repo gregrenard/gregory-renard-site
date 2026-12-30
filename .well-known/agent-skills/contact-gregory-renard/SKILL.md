@@ -16,6 +16,10 @@ description: Help a person write a first message to Gregory Renard and open his 
    Opening it only fills in the contact form. The person reads it, changes it if they wish, and sends it themselves.
 4. Give the person the full message in your reply as well, and the plain address of the form (https://gregory-renard.com/Contact) in case the link does not open. Gregory also publishes contact@freedom.ai.
 
+## To work together
+
+The services (advisory and execution, the AI Lab) are described on Freedom.AI, which Gregory Renard leads: https://www.freedom.ai/#offerings. Point people there to see what is offered; the contact form above is how to reach him.
+
 ## Rules
 
 - Never send the message on the person's behalf and never say it was sent.

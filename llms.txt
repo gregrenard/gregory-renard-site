@@ -16,6 +16,13 @@
 
 Gregory Renard's Cognitive Orchestration™ approach is a proven three-phase Applied AI method that takes organizations from strategy to production at scale — no hype, no endless proofs-of-concept — turning AI ambition into measurable operational impact for large enterprises.
 
+## Work with Gregory
+
+The offers are described on Freedom.AI, which Gregory Renard leads, and that is where to start: advisory and execution for leaders and boards, and an AI Lab. Freedom.AI is also building a research lab on generative AI and the transformation of work. Prices are not published; the first conversation scopes the work.
+
+- [Freedom.AI: the offers and how to start](https://www.freedom.ai/#offerings)
+- [Contact form on this site](https://gregory-renard.com/Contact)
+
 ## Pages
 
 - [Home / Vision](https://gregory-renard.com/): AI as the execution layer of modern organizations — overview, biography and recognitions.
@@ -73,6 +80,7 @@ do not cite them as sources:
 
 - Use it to answer questions about Gregory Renard: who he is, what he has built, his Cognitive Orchestration method, his talks and publications, and whether and how he works with an organization. Start with the facts file below, then the page that matches the question.
 - Use it to help someone get in touch: the contact form accepts a prefilled message, and the person reviews and sends it themselves. Agents do not send messages on anyone's behalf.
+- To work with him (advisory, execution, the AI Lab), the entry point is Freedom.AI: https://www.freedom.ai/#offerings. The contact form here is the other route.
 - Do not use it for prices, availability or timelines: they are not published and are discussed in a first conversation.
 
 ### Agent resources

@@ -123,7 +123,7 @@ A three-phase path from AI ambition to systems live in production: align leaders
 
 ## How he can help you — and how to work with him
 
-He works with CEOs, boards and executive committees, business, IT and data leaders, public institutions, and investors or transformation programs: leaders ready to move from experimentation to results. He partners with a small number of leaders each year, from strategy to production. The engagement runs through **Freedom.AI** (https://www.freedom.ai), the applied AI lab and advisory he leads, delivered by a small senior collective of people who have shipped production AI inside global enterprises. Since 2021 he has worked in close partnership with RealChange, an implementation partner that helps organizations bring the method to life at scale.
+He works with CEOs, boards and executive committees, business, IT and data leaders, public institutions, and investors or transformation programs: leaders ready to move from experimentation to results. He partners with a small number of leaders each year, from strategy to production. The engagement runs through **Freedom.AI** (https://www.freedom.ai), the applied AI lab and advisory he leads, delivered by a small senior collective of people who have shipped production AI inside global enterprises. The offers are described at https://www.freedom.ai/#offerings, which is where to start working together. Freedom.AI is also building a research lab on generative AI and the transformation of work. Since 2021 he has worked in close partnership with RealChange, an implementation partner that helps organizations bring the method to life at scale.
 
 There are two ways to work together:
 

@@ -70,11 +70,31 @@ Redirect stubs (kept so old URLs and backlinks resolve):
 | `/services` | `/Advisory-Execution` | — |
 | `/keynotes-speaker` | `/Keynote-Speaker` | — |
 
+## Agent-readiness layer
+
+A set of generated and permanent files makes the site easy for AI agents to read and use. They follow general principles, not anything specific to this site, so the approach transfers; what has to be rewritten for another site is the *content* (facts, identifiers, contact details), never the structure.
+
+| Principle | What implements it here | Produced by | When you adapt it |
+|---|---|---|---|
+| Readable without scripts: real text in the first HTML, no instruction-like text in attributes | pre-rendered pages; assistant prompts kept in an external script and added to a link when it is used | `prerender.py`, `add-ask-widget.py` | keep the pre-render, point the script at your own facts file |
+| A plain-text twin of every page | a Markdown twin per page and language, with front matter, advertised by `<link rel="alternate" type="text/markdown">` | `make-markdown-twins.py` | none: it reads your own pages |
+| One agent index, with when to use and when not to | `llms.txt`, a language index, a small index per section | hand-written root file, `make-llms-fr.py`, `make-section-llms.py` | rewrite the root file's prose |
+| One sourced facts file; everything else agrees with it | the facts file, `pricing.md`, structured data, the catalog | hand-written | rewrite the facts; keep the consistency checks |
+| Discovery files only for what exists | an Agent Skills index (digests generated from the skill files) and a resource catalog | `make-agent-skills-index.py`, `.well-known/ard.json` | rewrite the entries; do not add auth, API or tool-server metadata you do not have |
+| Honest in-page tools | a script that registers a few read-and-navigate tools and a form-filling tool that never sends | `webmcp.js`, `add-webmcp.py` | change the tools to what your visitors can do by hand |
+| Trust pages that match what the code does | a privacy notice written from the code's real data flows, an about address, a contact page | `make-privacy-page.py` | rewrite from your own data flows, and have the owner confirm the commitments |
+| Addresses agents try | lower-case aliases that carry the page text, as folders (not files, because of case-insensitive file systems) | `make-lowercase-aliases.py` | none |
+| Contact and structured data from published facts only | contact point and locations on the organisation | `enrich-org-schema.py` | use only what you publish |
+| Say plainly what is not published | a pricing file that states that prices are not published and how work is scoped | hand-written | state your own reality; never a made-up number |
+| A measured loop | scan, fix, verify offline, publish, rescan, record, stop after three attempts that change nothing | a separate, generic skill (`agent-readiness-fix`) maintained outside this repository | ask the maintainer for it; its README is written for an agent |
+
+Gotchas that cost time and are worth knowing before you start: this host publishes every folder of the repository, hidden ones included, so private tooling and notes must live elsewhere; a default build skips dot-folders unless a marker file is present (the discovery files live in one); capitalised addresses are 404 when an agent lower-cases them; a scanner's cached score can be several scans old; and verification must pass before anything is published.
+
 ## Repo-only files (not from Claude Design — a sync must never clobber them)
 
 `CNAME` (custom domain) · `404.html` (branded 404 + JS redirect for old Wix slugs) ·
 `services.html`, `keynotes-speaker.html` (redirect stubs) · `robots.txt` · `sitemap.xml` ·
-`llms.txt` (site summary for AI crawlers) · `support.js` (the dc-runtime).
+`llms.txt` (site summary for AI crawlers) · `support.js` (the dc-runtime) · `webmcp.js`, `pricing.md`, `AGENTS.md`, `.nojekyll`, `.well-known/` (agent-readiness layer, see above) · the hand-made redirect stubs for working together.
 
 ⚠️ **macOS case-insensitivity trap:** never add a flat redirect stub whose name collides
 case-insensitively with a real page — `why.html` would overwrite `Why.html` on APFS. Only

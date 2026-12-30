@@ -11,7 +11,7 @@ language: en
 
 ## How the work is structured
 
-Gregory Renard works with a small number of leaders each year, through Freedom.AI. There are two ways to work together:
+Gregory Renard works with a small number of leaders each year, through [Freedom.AI](https://www.freedom.ai/#offerings), which describes the offers and is where to start. There are two ways to work together:
 
 - **Advisory & Execution**: board and executive advisory, fractional AI leadership, and execution sprints, following a path of diagnose, architect, build, transfer.
 - **AI Lab**: rapid prototyping and R&D, production generative AI systems, on-premise and edge deployment.

@@ -161,6 +161,33 @@
           }
         }
       ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:work-with-gregory",
+      "displayName": "Work with Gregory Renard: Freedom.AI offers",
+      "type": "text/html",
+      "url": "https://www.freedom.ai/",
+      "description": "Where the offers are described and where to start working with Gregory Renard: advisory and execution for leaders and boards, and an AI Lab. Freedom.AI is also building a research lab on generative AI and the transformation of work.",
+      "tags": [
+        "services",
+        "advisory",
+        "ai-lab"
+      ],
+      "representativeQueries": [
+        "how do I work with Gregory Renard",
+        "what services does Gregory Renard offer"
+      ],
+      "trustManifests": [
+        {
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
+        }
+      ]
     }
   ]
 }

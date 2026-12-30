@@ -42,7 +42,7 @@
       name: 'get_about_gregory_renard',
       annotations: { readOnlyHint: true, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'Get Gregory Renard profile',
-      description: 'Returns who Gregory Renard is and where the full, sourced facts are published (a Markdown brief and llms.txt). Read-only.',
+      description: 'Returns who Gregory Renard is, where the full, sourced facts are published (a Markdown brief and llms.txt), and where to start working with him (Freedom.AI). Read-only.',
       readOnly: true,
       inputSchema: { type: 'object', properties: {} },
       run: function () {
@@ -53,6 +53,7 @@
           facts: location.origin + '/ask-gregory.md',
           llms_txt: location.origin + '/llms.txt',
           contact_form: url('/Contact'),
+          work_with_gregory: 'https://www.freedom.ai/#offerings',
           pricing: 'Prices, availability and timelines are not published; they are discussed in a first conversation through the contact form.'
         };
       }
