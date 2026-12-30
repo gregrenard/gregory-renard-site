@@ -39,7 +39,7 @@
   var OBJECT = { type: 'object' };
   var TOOLS = [
     {
-      name: 'get_profile',
+      name: 'get_about_gregory_renard',
       annotations: { readOnlyHint: true, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'Get Gregory Renard profile',
       description: 'Returns who Gregory Renard is and where the full, sourced facts are published (a Markdown brief and llms.txt). Read-only.',

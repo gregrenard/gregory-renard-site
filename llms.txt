@@ -83,4 +83,4 @@ do not cite them as sources:
 - [Pricing](https://gregory-renard.com/pricing.md): prices are not published; how the work is structured and how an engagement is scoped.
 - [Source repository](https://github.com/gregrenard/gregory-renard-site): how the site is built and deployed; AGENTS.md has the rules for coding agents.
 - [Agent skills index](https://gregory-renard.com/.well-known/agent-skills/index.json): two skills, one to answer questions about him from his published facts, one to prepare a message to him.
-- In a browser that supports WebMCP, the site registers four tools (get_profile, list_pages, open_page, open_contact_form). Nothing is ever sent for the visitor: the contact tool only fills the form.
+- In a browser that supports WebMCP, the site registers four tools (get_about_gregory_renard, list_pages, open_page, open_contact_form). Nothing is ever sent for the visitor: the contact tool only fills the form.
