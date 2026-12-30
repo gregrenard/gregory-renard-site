@@ -1,0 +1,71 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Gregory Renard",
+    "documentationUrl": "https://gregory-renard.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:gregory-renard.com:facts",
+      "displayName": "Gregory Renard: facts, projects and contact routes",
+      "type": "text/markdown",
+      "url": "https://gregory-renard.com/ask-gregory.md",
+      "description": "Plain-Markdown fact sheet about Gregory Renard, an applied AI architect: his projects and dates, his Cognitive Orchestration method, how he works with organizations, and how to reach him. The source of truth for questions about him.",
+      "tags": ["person", "applied-ai", "biography", "contact"],
+      "representativeQueries": [
+        "who is Gregory Renard",
+        "what has Gregory Renard built in applied AI",
+        "how does Gregory Renard work with organizations",
+        "how do I contact Gregory Renard"
+      ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:llms-txt",
+      "displayName": "gregory-renard.com llms.txt",
+      "type": "text/plain",
+      "url": "https://gregory-renard.com/llms.txt",
+      "description": "One-line summary of every page of gregory-renard.com in English and French, with when to use the site and where the agent resources are.",
+      "tags": ["site-index"],
+      "representativeQueries": [
+        "what pages does gregory-renard.com have",
+        "when should an agent use gregory-renard.com"
+      ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:agent-skills",
+      "displayName": "Agent Skills index",
+      "type": "application/agent-skills+json",
+      "url": "https://gregory-renard.com/.well-known/agent-skills/index.json",
+      "description": "Index of the two agent skills published by gregory-renard.com, with a sha256 digest for each SKILL.md.",
+      "tags": ["agent-skills"],
+      "representativeQueries": [
+        "which agent skills does gregory-renard.com publish",
+        "skill to answer questions about Gregory Renard"
+      ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:ask-about-gregory-renard:skill",
+      "displayName": "Skill: answer questions about Gregory Renard",
+      "type": "application/agent-skills+md",
+      "url": "https://gregory-renard.com/.well-known/agent-skills/ask-about-gregory-renard/SKILL.md",
+      "description": "How to answer questions about Gregory Renard from his published facts only: which sources to use, and what is deliberately not published (prices, availability, timelines).",
+      "tags": ["skill", "question-answering"],
+      "representativeQueries": [
+        "answer a question about Gregory Renard's background",
+        "does Gregory Renard give keynotes"
+      ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:contact-gregory-renard:skill",
+      "displayName": "Skill: prepare a first message to Gregory Renard",
+      "type": "application/agent-skills+md",
+      "url": "https://gregory-renard.com/.well-known/agent-skills/contact-gregory-renard/SKILL.md",
+      "description": "How to help a person draft a first message to Gregory Renard and open his contact form already filled in. The person reviews and sends it; nothing is sent for them.",
+      "tags": ["skill", "contact"],
+      "representativeQueries": [
+        "help me contact Gregory Renard about an AI project",
+        "book Gregory Renard for a keynote"
+      ]
+    }
+  ]
+}

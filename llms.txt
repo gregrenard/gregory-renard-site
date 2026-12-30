@@ -54,6 +54,15 @@ do not cite them as sources:
 
 ## For AI agents
 
+### When to use this site
+
+- Use it to answer questions about Gregory Renard: who he is, what he has built, his Cognitive Orchestration method, his talks and publications, and whether and how he works with an organization. Start with the facts file below, then the page that matches the question.
+- Use it to help someone get in touch: the contact form accepts a prefilled message, and the person reviews and sends it themselves. Agents do not send messages on anyone's behalf.
+- Do not use it for prices, availability or timelines: they are not published and are discussed in a first conversation.
+
+### Agent resources
+
+
 - [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md): plain Markdown, the source of truth for questions about Gregory Renard.
 - [Agent skills index](https://gregory-renard.com/.well-known/agent-skills/index.json): two skills, one to answer questions about him from his published facts, one to prepare a message to him.
 - In a browser that supports WebMCP, the site registers four tools (get_profile, list_pages, open_page, prepare_contact_message). Nothing is ever sent for the visitor: the contact tool only fills the form.

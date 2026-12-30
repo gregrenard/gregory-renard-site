@@ -48,6 +48,39 @@ def build():
     return json.dumps({"$schema": SCHEMA, "skills": skills}, indent=2, ensure_ascii=False) + "\n"
 
 
+def check_ard():
+    """ard.json (Agentic Resource Discovery catalog): valid shape, urn:air identifiers, every local url resolves to a file."""
+    path = os.path.join(REPO, ".well-known", "ard.json")
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        print("  BAD: .well-known/ard.json unreadable: %s" % e); return 1
+    bad = []
+    seen = set()
+    for i, e in enumerate(d.get("entries", [])):
+        tag = "entry %d" % i
+        ident = e.get("identifier", "")
+        if not re.match(r"^urn:air:[a-z0-9.-]+:[^:\s]+(:[^:\s]+)?$", ident) or ident in seen:
+            bad.append("%s: identifier must be a unique lowercase urn:air:<host>:<name>[:<kind>]" % tag)
+        seen.add(ident)
+        if not e.get("type"):
+            bad.append("%s: type is required" % tag)
+        if ("url" in e) == ("data" in e):
+            bad.append("%s: exactly one of url or data" % tag)
+        if not 2 <= len(e.get("representativeQueries", [])) <= 5:
+            bad.append("%s: 2 to 5 representativeQueries" % tag)
+        m = re.match(r"^https://gregory-renard\.com(/[^?#]*)$", e.get("url", ""))
+        if "url" in e and m and not os.path.isfile(os.path.join(REPO, m.group(1).lstrip("/"))):
+            bad.append("%s: %s does not exist in the repo" % (tag, m.group(1)))
+    if not d.get("entries"):
+        bad.append("no entries")
+    for b in bad:
+        print("  BAD: ard.json %s" % b)
+    if not bad:
+        print("  ok: ard.json valid (%d entries, local urls resolve)" % len(d["entries"]))
+    return 1 if bad else 0
+
+
 def main():
     try:
         want = build()
@@ -56,8 +89,9 @@ def main():
     path = os.path.join(ROOT, "index.json")
     have = open(path, encoding="utf-8").read() if os.path.exists(path) else None
     if "--check" in sys.argv:
+        rc = check_ard()
         if have == want:
-            print("  ok: agent-skills index.json up to date (%d skills)" % len(json.loads(want)["skills"])); return 0
+            print("  ok: agent-skills index.json up to date (%d skills)" % len(json.loads(want)["skills"])); return rc
         print("  BAD: .well-known/agent-skills/index.json is missing or out of date: run make-agent-skills-index.py"); return 1
     if have != want:
         open(path, "w", encoding="utf-8", newline="").write(want)
