@@ -51,3 +51,9 @@ do not cite them as sources:
 - [GitHub](https://github.com/gregrenard/)
 - [X](https://x.com/Redo)
 - [YouTube](https://www.youtube.com/@GregoryRenard)
+
+## For AI agents
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md): plain Markdown, the source of truth for questions about Gregory Renard.
+- [Agent skills index](https://gregory-renard.com/.well-known/agent-skills/index.json): two skills, one to answer questions about him from his published facts, one to prepare a message to him.
+- In a browser that supports WebMCP, the site registers four tools (get_profile, list_pages, open_page, prepare_contact_message). Nothing is ever sent for the visitor: the contact tool only fills the form.

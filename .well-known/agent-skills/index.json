@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "ask-about-gregory-renard",
+      "type": "skill-md",
+      "description": "Answer questions about Gregory Renard (applied AI architect, creator of the Cognitive Orchestration method, co-initiator of France's national AI strategy) using only what his websites publish. Use when someone asks who he is, what he has built, how he works with organizations, or whether he speaks at events.",
+      "url": "/.well-known/agent-skills/ask-about-gregory-renard/SKILL.md",
+      "digest": "sha256:d99b00f4b92a213805a4011d52852e3fd6d944d646f4c6109a848bef2efc0856"
+    },
+    {
+      "name": "contact-gregory-renard",
+      "type": "skill-md",
+      "description": "Help a person write a first message to Gregory Renard and open his contact form with that message already filled in. The person reviews and sends it themselves. Use when someone wants to get in touch, book a keynote, or discuss an AI project with him.",
+      "url": "/.well-known/agent-skills/contact-gregory-renard/SKILL.md",
+      "digest": "sha256:e6d1c562d97798eedd91623d2653aa3ba4edd6a54363a532f0f6e02ac999b2c3"
+    }
+  ]
+}

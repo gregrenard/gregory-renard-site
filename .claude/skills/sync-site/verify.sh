@@ -50,7 +50,7 @@ for t in $(grep -rhoE "assets/[A-Za-z0-9%@_./-]+\.(png|jpg|jpeg|webp|gif|svg|mp4
 done
 
 echo "--- (f) permanent redirect / SEO files intact (must NOT be clobbered by a sync) ---"
-for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js; do
+for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js webmcp.js .nojekyll .well-known/agent-skills/index.json; do
   [ -f "$pf" ] && echo "  ok: $pf" || { echo "  BAD: $pf MISSING"; fail=1; }
 done
 # 404.html must still carry its migration redirect logic
@@ -157,6 +157,15 @@ for f in prerender_files():
         print("  ok:", fr)
 sys.exit(bad)
 PYJ
+
+echo "--- (k) agent access: webmcp.js on every content page (EN + FR), agent-skills index matches its SKILL.md files ---"
+kfail=0
+for f in $(python3 "$SKILL_DIR/manifest.py" prerender) $(ls fr/*.html 2>/dev/null); do
+  grep -q '/webmcp.js' "$f" || { echo "  MISS webmcp.js tag: $f"; fail=1; kfail=1; }
+done
+[ $kfail -eq 0 ] && echo "  ok: webmcp.js referenced on every content page"
+node --check webmcp.js 2>/dev/null && echo "  ok: webmcp.js parses" || { echo "  BAD: webmcp.js does not parse (or node missing)"; fail=1; }
+python3 "$SKILL_DIR/make-agent-skills-index.py" --check || fail=1
 
 echo
 [ $fail -eq 0 ] && echo "VERIFY: all checks passed ✅" || echo "VERIFY: FAILURES above ❌"

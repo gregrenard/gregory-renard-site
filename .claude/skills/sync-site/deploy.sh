@@ -7,7 +7,8 @@
 #   -> rename *.dc.html->*.html (+ rm Home) -> bump sitemap -> verify
 #
 # Does NOT touch the permanent repo files (404.html, services.html,
-# keynotes-speaker.html, CNAME, robots.txt, llms.txt, support.js) — those are not
+# keynotes-speaker.html, CNAME, robots.txt, llms.txt, support.js, webmcp.js, .nojekyll,
+# .well-known/agent-skills/*/SKILL.md) — those are not
 # from Design and must survive every sync.
 #
 # Usage:  bash .claude/skills/sync-site/deploy.sh      (run from anywhere)
@@ -57,6 +58,10 @@ rm -f "$HOME_SRC"
 echo "==> 5b/6 'Ask your AI' widget + \"Let's talk\" modal on every deployed content page (-> ask-gregory.md + contact form)"
 ASK_PAGES="$(python3 "$SKILL_DIR/manifest.py" prerender | tr '\n' ' ')"
 python3 "$SKILL_DIR/add-ask-widget.py" $ASK_PAGES
+
+echo "==> 5c/7 WebMCP tools (webmcp.js) on every content page + agent-skills index (digests from the SKILL.md files)"
+python3 "$SKILL_DIR/add-webmcp.py" $ASK_PAGES
+python3 "$SKILL_DIR/make-agent-skills-index.py"
 
 echo "==> 6/6  bump sitemap <lastmod> to today"
 TODAY="$(date +%F)"

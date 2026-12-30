@@ -1,0 +1,30 @@
+<div id="grx-talk" role="dialog" aria-modal="true" aria-labelledby="grx-t-title">
+<div class="grx-t-card">
+<button type="button" class="grx-t-x" aria-label="Close">&times;</button>
+<div class="grx-t-scroll">
+<div class="grx-t-head"><img class="grx-t-pic" src="{{PORTRAIT_SRC}}" alt="{{NAME}}" width="52" height="52"><div><div class="grx-t-name">{{NAME}}</div><div class="grx-t-role" data-k="role">{{ui.role}}</div></div></div>
+<h2 id="grx-t-title" data-k="title">{{ui.title}}</h2>
+<p data-k="lead">{{ui.lead}}</p>
+<div class="grx-t-row grx-t-main">{{BUTTONS}}</div>
+<p class="grx-t-hint" data-k="aiP">{{ui.aiP}}</p>
+<div class="grx-t-proof" data-k="proof">{{ui.proof}}</div>
+<div class="grx-t-or" data-k="or">{{ui.or}}</div>
+<h3 data-k="formH" class="grx-t-fh">{{ui.formH}}</h3>
+<div class="grx-t-fw">
+<form novalidate>
+<div class="grx-t-two">
+<div><label data-k="first">{{ui.first}}</label><input type="text" name="first" autocomplete="given-name"></div>
+<div><label data-k="last">{{ui.last}}</label><input type="text" name="last" autocomplete="family-name"></div>
+</div>
+<div><label data-k="email">{{ui.email}}</label><input type="email" name="email" autocomplete="email"></div>
+<div><label data-k="msg">{{ui.msg}}</label><textarea name="message" placeholder="{{ui.ph}}"></textarea></div>
+<input type="text" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;opacity:0;pointer-events:none">
+<p class="grx-t-err" data-k="err">{{ui.err}}</p>
+<button type="submit" class="grx-t-go" data-k="send">{{ui.send}}</button>
+</form>
+<div class="grx-t-ok"><h3 data-k="okH">{{ui.okH}}</h3><p data-k="okP">{{ui.okP}}</p></div>
+</div>
+{{MORE_LINK}}
+</div>
+</div>
+</div>
