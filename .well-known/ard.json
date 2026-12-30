@@ -25,7 +25,13 @@
       ],
       "trustManifests": [
         {
-          "contributor": "https://gregory-renard.com/"
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
         }
       ]
     },
@@ -44,7 +50,13 @@
       ],
       "trustManifests": [
         {
-          "contributor": "https://gregory-renard.com/"
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
         }
       ]
     },
@@ -63,7 +75,13 @@
       ],
       "trustManifests": [
         {
-          "contributor": "https://gregory-renard.com/"
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
         }
       ]
     },
@@ -83,7 +101,13 @@
       ],
       "trustManifests": [
         {
-          "contributor": "https://gregory-renard.com/"
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
         }
       ]
     },
@@ -103,7 +127,38 @@
       ],
       "trustManifests": [
         {
-          "contributor": "https://gregory-renard.com/"
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "urn:air:gregory-renard.com:pricing",
+      "displayName": "Pricing: how engagements are scoped",
+      "type": "text/markdown",
+      "url": "https://gregory-renard.com/pricing.md",
+      "description": "Prices are not published. States how the work is structured and how an engagement is scoped, and where to ask.",
+      "tags": [
+        "pricing"
+      ],
+      "representativeQueries": [
+        "how much does Gregory Renard cost",
+        "does Gregory Renard publish prices or rates"
+      ],
+      "trustManifests": [
+        {
+          "contributor": "https://gregory-renard.com/",
+          "extensions": {
+            "com.gregory-renard": {
+              "maintainedBy": "Gregory Renard",
+              "source": "https://github.com/gregrenard/gregory-renard-site"
+            }
+          }
         }
       ]
     }

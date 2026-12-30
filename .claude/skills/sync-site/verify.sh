@@ -50,7 +50,7 @@ for t in $(grep -rhoE "assets/[A-Za-z0-9%@_./-]+\.(png|jpg|jpeg|webp|gif|svg|mp4
 done
 
 echo "--- (f) permanent redirect / SEO files intact (must NOT be clobbered by a sync) ---"
-for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js webmcp.js .nojekyll .well-known/agent-skills/index.json .well-known/ard.json ask-prompts.js Privacy.html fr/Privacy.html fr/llms.txt schemamap.xml schema-feed.jsonl; do
+for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js webmcp.js .nojekyll .well-known/agent-skills/index.json .well-known/ard.json ask-prompts.js AGENTS.md pricing.md Privacy.html fr/Privacy.html fr/llms.txt schemamap.xml schema-feed.jsonl; do
   [ -f "$pf" ] && echo "  ok: $pf" || { echo "  BAD: $pf MISSING"; fail=1; }
 done
 # 404.html must still carry its migration redirect logic

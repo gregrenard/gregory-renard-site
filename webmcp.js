@@ -40,6 +40,7 @@
   var TOOLS = [
     {
       name: 'get_profile',
+      annotations: { readOnlyHint: true, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'Get Gregory Renard profile',
       description: 'Returns who Gregory Renard is and where the full, sourced facts are published (a Markdown brief and llms.txt). Read-only.',
       readOnly: true,
@@ -58,6 +59,7 @@
     },
     {
       name: 'list_pages',
+      annotations: { readOnlyHint: true, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'List the pages of this site',
       description: 'Lists every page of gregory-renard.com with its address and a one-line description, in the language of the current page. Read-only.',
       readOnly: true,
@@ -68,6 +70,7 @@
     },
     {
       name: 'open_page',
+      annotations: { readOnlyHint: false, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'Open a page of this site',
       description: 'Navigates the browser to one page of this site. Use list_pages to see the ids.',
       readOnly: false,
@@ -82,6 +85,7 @@
     },
     {
       name: 'open_contact_form',
+      annotations: { readOnlyHint: false, untrustedContentHint: false },   // outputs are this site's own fixed text
       title: 'Open the contact form with a drafted message',
       description: 'Opens the contact page with the form already filled in from the details given. Nothing is sent: the visitor reviews the message and presses send themselves. Ask the visitor for their own first name, email and what they want to build before calling it.',
       readOnly: false,
@@ -121,7 +125,7 @@
           name: t.name,
           description: t.description,
           inputSchema: t.inputSchema,
-          annotations: { readOnlyHint: t.readOnly, untrustedContentHint: false },
+          annotations: t.annotations,
           execute: function (args) {
             return Promise.resolve().then(function () { return t.run(args); }).then(function (r) {
               return { content: [{ type: 'text', text: JSON.stringify(r) }] };
