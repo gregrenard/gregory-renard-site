@@ -3,7 +3,7 @@
 add-webmcp.py - deploy-only transform: load /webmcp.js on every content page.
 
 webmcp.js (a permanent file at the repo root) registers four in-page tools for browser agents (WebMCP):
-get_profile, list_pages, open_page, prepare_contact_message. This script only adds the one <script> tag before
+get_profile, list_pages, open_page, open_contact_form. This script only adds the one <script> tag before
 </body>, on every file passed in (deploy.sh passes every content page, before build-fr.py so the French twins inherit it).
 Idempotent (guarded by the "/webmcp.js" reference).
 

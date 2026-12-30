@@ -81,7 +81,7 @@
       }
     },
     {
-      name: 'prepare_contact_message',
+      name: 'open_contact_form',
       title: 'Open the contact form with a drafted message',
       description: 'Opens the contact page with the form already filled in from the details given. Nothing is sent: the visitor reviews the message and presses send themselves. Ask the visitor for their own first name, email and what they want to build before calling it.',
       readOnly: false,
@@ -121,7 +121,7 @@
           name: t.name,
           description: t.description,
           inputSchema: t.inputSchema,
-          annotations: { readOnlyHint: t.readOnly },
+          annotations: { readOnlyHint: t.readOnly, untrustedContentHint: false },
           execute: function (args) {
             return Promise.resolve().then(function () { return t.run(args); }).then(function (r) {
               return { content: [{ type: 'text', text: JSON.stringify(r) }] };

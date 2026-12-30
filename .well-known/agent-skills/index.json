@@ -13,7 +13,7 @@
       "type": "skill-md",
       "description": "Help a person write a first message to Gregory Renard and open his contact form with that message already filled in. The person reviews and sends it themselves. Use when someone wants to get in touch, book a keynote, or discuss an AI project with him.",
       "url": "/.well-known/agent-skills/contact-gregory-renard/SKILL.md",
-      "digest": "sha256:e6d1c562d97798eedd91623d2653aa3ba4edd6a54363a532f0f6e02ac999b2c3"
+      "digest": "sha256:2181ab7df38886ae30efe8fa8ccc9d3432085c64c8c42900f95bfdb9ece6b2c6"
     }
   ]
 }

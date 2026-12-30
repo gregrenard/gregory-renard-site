@@ -20,4 +20,4 @@ description: Help a person write a first message to Gregory Renard and open his 
 
 - Never send the message on the person's behalf and never say it was sent.
 - Do not quote a price, a timeline or an availability: they are discussed in the first conversation.
-- Inside a browser that supports WebMCP, the tool `prepare_contact_message` on gregory-renard.com does step 3 directly.
+- Inside a browser that supports WebMCP, the tool `open_contact_form` on gregory-renard.com does step 3 directly.
