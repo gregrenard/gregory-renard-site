@@ -1,0 +1,27 @@
+# Gregory Renard (version française)
+
+> Gregory Renard — pionnier de l'IA appliquée, de l'IA conversationnelle et du NLP depuis plus de 30 ans. Créateur de Cognitive Orchestration™, lauréat du NASA FDL Applied AI Award of Merit.
+
+Index des pages en français de gregory-renard.com. English index: https://gregory-renard.com/llms.txt
+
+## Pages
+
+- [Gregory Renard](https://gregory-renard.com/fr/): Gregory Renard — pionnier de l'IA appliquée, de l'IA conversationnelle et du NLP depuis plus de 30 ans. Créateur de Cognitive Orchestration™, lauréat du NASA FDL Applied AI Award of Merit.
+- [Méthode de transformation IA](https://gregory-renard.com/fr/Method): De l'ambition IA à la réalité opérationnelle — une méthode éprouvée en trois phases qui mène les entreprises de l'idée à la production, à grande échelle.
+- [Essais](https://gregory-renard.com/fr/Essays): Deux essais sur le travail à l'ère de l'IA — Le capital technologique. 30 ans d'IA appliquée distillés : expériences, leçons apprises et vision de l'avenir de l'IA et du travail. Disponibles en anglais et en français.
+- [Qui est Gregory Renard ?](https://gregory-renard.com/fr/Why): L'histoire de Gregory Renard — pionnier de l'IA appliquée, de l'IA conversationnelle et du NLP depuis plus de 30 ans, de xBrain et Angie au NASA FDL et à Cognitive Orchestration™.
+- [Conférencier IA (keynotes)](https://gregory-renard.com/fr/Keynote-Speaker): Keynotes sur l'IA pour dirigeants et décideurs. Pas de hype, pas de théorie pour la théorie — des signaux clairs et l'expérience du terrain pour des décisions critiques.
+- [AI for Good 2026](https://gregory-renard.com/fr/AI-for-Good-2026): Retour sur l'intervention de Gregory Renard sur la Solution Stage, avec la Dre Mathilde Cerioli, au sommet AI for Good de l'ONU / UIT à Genève — un label de sécurité pour les outils d'IA utilisés par les enfants.
+- [WEF Global Coalition for Digital Safety 2026](https://gregory-renard.com/fr/WEF-Digital-Safety-2026): Retour sur la participation de Gregory Renard, expert invité, au workshop de la Global Coalition for Digital Safety du World Economic Forum à San Francisco — pour façonner les bonnes pratiques d'une IA sûre pour les enfants.
+- [AI for Humanity 2018](https://gregory-renard.com/fr/AI-for-Humanity-2018): Retour sur la soirée de Gregory Renard à l'Élysée avec le président Emmanuel Macron pour le sommet AI for Humanity — l'un des trois co-initiateurs d'AI4Humanity, la stratégie nationale d'IA de la France.
+- [Éthique & responsabilité de l'IA](https://gregory-renard.com/fr/Ethics): L'IA doit rester centrée sur l'humain. Depuis 2016, Gregory Renard défend publiquement une approche éthique et responsable de l'intelligence artificielle.
+- [Publications, brevets & recherche](https://gregory-renard.com/fr/Publications): Trois décennies à la frontière de l'IA appliquée — sciences spatiales, automatisation d'entreprise et IA responsable, avec plus de 15 brevets et des travaux évalués par les pairs.
+- [Presse & distinctions](https://gregory-renard.com/fr/Press): Reconnu pour son rôle dans l'IA appliquée — du prix d'excellence IA appliquée de la NASA aux distinctions nationales et aux plus grandes scènes du monde.
+- [Contact](https://gregory-renard.com/fr/Contact): Construisons. De la stratégie à la production — si votre organisation est prête à passer de l'expérimentation à de vrais résultats, contactons-nous.
+- [Confidentialité](https://gregory-renard.com/fr/Privacy): Ce que gregory-renard.com collecte (très peu), où cela va, et comment le faire supprimer.
+
+## Pour les agents IA
+
+- [Faits, dates, projets et coordonnées](https://gregory-renard.com/ask-gregory.md) : fiche en Markdown, source de vérité sur Gregory Renard (en anglais).
+- [Index des agent skills](https://gregory-renard.com/.well-known/agent-skills/index.json)
+- Chaque page existe aussi en Markdown : ajoutez .md à son adresse (par exemple https://gregory-renard.com/fr/Method.md).

@@ -30,10 +30,11 @@ Gregory Renard's Cognitive Orchestration™ approach is a proven three-phase App
 - [AI for Good 2026](https://gregory-renard.com/AI-for-Good-2026): Recap of Gregory Renard's UN/ITU AI for Good Global Summit talk with Dr. Mathilde Cerioli — toward a safety label for the AI tools children use (like a TV age rating), with photos, the slide deck, and the AiA Safety Builder.
 - [WEF Digital Safety 2026](https://gregory-renard.com/WEF-Digital-Safety-2026): Recap of Gregory Renard's participation as invited expert at the World Economic Forum's Global Coalition for Digital Safety workshop (San Francisco, 23 July 2026) — shaping the "Best Practices for Child-Safe AI Systems" white paper.
 - [AI for Humanity 2018](https://gregory-renard.com/AI-for-Humanity-2018): Recap of the Élysée Palace dinner with President Emmanuel Macron on the eve of France's national AI strategy (28 March 2018) — Gregory Renard as one of the three co-initiators of AI4Humanity, at a table with Yann LeCun, Sam Altman, Demis Hassabis and Fei-Fei Li.
+- [Privacy](https://gregory-renard.com/Privacy): What this site collects (very little), where it goes, and how to have it removed. No analytics, no cookies.
 
 ## French version
 
-Every page above also exists in French under /fr/ (same names): [Accueil](https://gregory-renard.com/fr/), [Méthode](https://gregory-renard.com/fr/Method), [Essais](https://gregory-renard.com/fr/Essays), [Mon parcours](https://gregory-renard.com/fr/Why), [Conférencier](https://gregory-renard.com/fr/Keynote-Speaker), [Éthique](https://gregory-renard.com/fr/Ethics), [Publications](https://gregory-renard.com/fr/Publications), [Presse](https://gregory-renard.com/fr/Press), [Contact](https://gregory-renard.com/fr/Contact), [AI for Good 2026](https://gregory-renard.com/fr/AI-for-Good-2026), [WEF Digital Safety 2026](https://gregory-renard.com/fr/WEF-Digital-Safety-2026), [AI for Humanity 2018](https://gregory-renard.com/fr/AI-for-Humanity-2018). Each page declares its twin with hreflang.
+Every page above also exists in French under /fr/ (same names): [Accueil](https://gregory-renard.com/fr/), [Méthode](https://gregory-renard.com/fr/Method), [Essais](https://gregory-renard.com/fr/Essays), [Mon parcours](https://gregory-renard.com/fr/Why), [Conférencier](https://gregory-renard.com/fr/Keynote-Speaker), [Éthique](https://gregory-renard.com/fr/Ethics), [Publications](https://gregory-renard.com/fr/Publications), [Presse](https://gregory-renard.com/fr/Press), [Contact](https://gregory-renard.com/fr/Contact), [AI for Good 2026](https://gregory-renard.com/fr/AI-for-Good-2026), [WEF Digital Safety 2026](https://gregory-renard.com/fr/WEF-Digital-Safety-2026), [AI for Humanity 2018](https://gregory-renard.com/fr/AI-for-Humanity-2018). Each page declares its twin with hreflang. An index of the French pages only: [llms.txt (français)](https://gregory-renard.com/fr/llms.txt).
 
 ## Retired URLs
 
@@ -52,6 +53,20 @@ do not cite them as sources:
 - [X](https://x.com/Redo)
 - [YouTube](https://www.youtube.com/@GregoryRenard)
 
+## Section indexes
+
+- [AI Transformation Method](https://gregory-renard.com/method/llms.txt)
+- [Essays](https://gregory-renard.com/essays/llms.txt)
+- [Who is Gregory Renard?](https://gregory-renard.com/why/llms.txt)
+- [AI Keynote Speaker](https://gregory-renard.com/keynote-speaker/llms.txt)
+- [AI for Good 2026](https://gregory-renard.com/ai-for-good-2026/llms.txt)
+- [WEF Global Coalition for Digital Safety 2026](https://gregory-renard.com/wef-digital-safety-2026/llms.txt)
+- [AI for Humanity 2018](https://gregory-renard.com/ai-for-humanity-2018/llms.txt)
+- [AI Ethics & Responsibility](https://gregory-renard.com/ethics/llms.txt)
+- [Publications, Patents & Research](https://gregory-renard.com/publications/llms.txt)
+- [Press & Recognition](https://gregory-renard.com/press/llms.txt)
+- [Contact](https://gregory-renard.com/contact/llms.txt)
+
 ## For AI agents
 
 ### When to use this site
@@ -64,5 +79,6 @@ do not cite them as sources:
 
 
 - [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md): plain Markdown, the source of truth for questions about Gregory Renard.
+- Every page also exists as Markdown: add .md to its address (for example https://gregory-renard.com/Method.md, https://gregory-renard.com/index.md for the home page).
 - [Agent skills index](https://gregory-renard.com/.well-known/agent-skills/index.json): two skills, one to answer questions about him from his published facts, one to prepare a message to him.
 - In a browser that supports WebMCP, the site registers four tools (get_profile, list_pages, open_page, prepare_contact_message). Nothing is ever sent for the visitor: the contact tool only fills the form.

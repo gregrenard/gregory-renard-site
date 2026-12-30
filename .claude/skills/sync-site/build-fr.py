@@ -29,10 +29,10 @@ Also rewrites sitemap.xml with both languages (xhtml:link alternates).
 
 Usage:  python3 .claude/skills/sync-site/build-fr.py      (from the repo root)
 """
-import os, re, sys
+import os, time, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from manifest import prerender_files  # noqa: E402
+from manifest import prerender_files, static_slugs  # noqa: E402
 
 SITE = "https://gregory-renard.com"
 REPO = os.getcwd()
@@ -168,7 +168,7 @@ def sitemap(slugs):
                      re.search(r"<changefreq>([^<]*)</changefreq>", blk).group(1),
                      re.search(r"<priority>([^<]*)</priority>", blk).group(1))
     for slug in slugs:
-        lm, cf, pr = meta.get(url("en", slug), meta.get(url("en", slug).rstrip("/"), ("2026-12-24", "monthly", "0.8")))
+        lm, cf, pr = meta.get(url("en", slug), meta.get(url("en", slug).rstrip("/"), (time.strftime("%Y-%m-%d"), "monthly", "0.5")))
         for lang in ("en", "fr"):
             out.append("  <url>")
             out.append("    <loc>%s</loc>" % url(lang, slug))
@@ -197,8 +197,9 @@ def main():
         fr = build_fr_page(s2, slug)
         open(os.path.join("fr", f), "w", encoding="utf-8").write(fr)
         print("built fr/%s" % f)
-    open("sitemap.xml", "w", encoding="utf-8").write(sitemap(slugs))
-    print("sitemap.xml: %d URLs" % (2 * len(slugs)))
+    allslugs = slugs + [s for s in static_slugs() if os.path.exists(os.path.join("fr", s + ".html"))]
+    open("sitemap.xml", "w", encoding="utf-8").write(sitemap(allslugs))
+    print("sitemap.xml: %d URLs" % (2 * len(allslugs)))
 
 
 if __name__ == "__main__":

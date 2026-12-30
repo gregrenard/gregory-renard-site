@@ -1,0 +1,16 @@
+# Essays - Gregory Renard
+
+> Two essays on work in the age of AI — The Technological Capital. 30 years of applied AI distilled: experiences, lessons learned, and a vision for the future of AI and work. Available in English and French.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [Essays](https://gregory-renard.com/Essays): Two essays on work in the age of AI — The Technological Capital. 30 years of applied AI distilled: experiences, lessons learned, and a vision for the future of AI and work. Available in English and French.
+- [Essays as Markdown](https://gregory-renard.com/Essays.md): the same page as plain text.
+- [Essais, in French](https://gregory-renard.com/fr/Essays): Deux essais sur le travail à l'ère de l'IA — Le capital technologique. 30 ans d'IA appliquée distillés : expériences, leçons apprises et vision de l'avenir de l'IA et du travail. Disponibles en anglais et en français.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

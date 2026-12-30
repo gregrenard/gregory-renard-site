@@ -1,0 +1,16 @@
+# AI for Good 2026 - Gregory Renard
+
+> Recap of Gregory Renard's Solution Stage talk with Dr. Mathilde Cerioli at the United Nations / ITU AI for Good Global Summit, Geneva — a safety label for the AI tools children use.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [AI for Good 2026](https://gregory-renard.com/AI-for-Good-2026): Recap of Gregory Renard's Solution Stage talk with Dr. Mathilde Cerioli at the United Nations / ITU AI for Good Global Summit, Geneva — a safety label for the AI tools children use.
+- [AI for Good 2026 as Markdown](https://gregory-renard.com/AI-for-Good-2026.md): the same page as plain text.
+- [AI for Good 2026, in French](https://gregory-renard.com/fr/AI-for-Good-2026): Retour sur l'intervention de Gregory Renard sur la Solution Stage, avec la Dre Mathilde Cerioli, au sommet AI for Good de l'ONU / UIT à Genève — un label de sécurité pour les outils d'IA utilisés par les enfants.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

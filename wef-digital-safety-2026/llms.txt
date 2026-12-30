@@ -1,0 +1,16 @@
+# WEF Global Coalition for Digital Safety 2026 - Gregory Renard
+
+> Recap of Gregory Renard's participation as invited expert at the World Economic Forum's Global Coalition for Digital Safety workshop, San Francisco — shaping the Best Practices for Child-Safe AI Systems white paper.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [WEF Global Coalition for Digital Safety 2026](https://gregory-renard.com/WEF-Digital-Safety-2026): Recap of Gregory Renard's participation as invited expert at the World Economic Forum's Global Coalition for Digital Safety workshop, San Francisco — shaping the Best Practices for Child-Safe AI Systems white paper.
+- [WEF Global Coalition for Digital Safety 2026 as Markdown](https://gregory-renard.com/WEF-Digital-Safety-2026.md): the same page as plain text.
+- [WEF Global Coalition for Digital Safety 2026, in French](https://gregory-renard.com/fr/WEF-Digital-Safety-2026): Retour sur la participation de Gregory Renard, expert invité, au workshop de la Global Coalition for Digital Safety du World Economic Forum à San Francisco — pour façonner les bonnes pratiques d'une IA sûre pour les enfants.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

@@ -1,0 +1,16 @@
+# AI Transformation Method - Gregory Renard
+
+> From AI ambition to operational reality — a proven three-phase Applied AI method that takes enterprises from idea to production at scale.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [AI Transformation Method](https://gregory-renard.com/Method): From AI ambition to operational reality — a proven three-phase Applied AI method that takes enterprises from idea to production at scale.
+- [AI Transformation Method as Markdown](https://gregory-renard.com/Method.md): the same page as plain text.
+- [Méthode de transformation IA, in French](https://gregory-renard.com/fr/Method): De l'ambition IA à la réalité opérationnelle — une méthode éprouvée en trois phases qui mène les entreprises de l'idée à la production, à grande échelle.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

@@ -216,4 +216,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://gregory-renard.com/Privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gregory-renard.com/Privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gregory-renard.com/fr/Privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gregory-renard.com/Privacy"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://gregory-renard.com/fr/Privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gregory-renard.com/Privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gregory-renard.com/fr/Privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gregory-renard.com/Privacy"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

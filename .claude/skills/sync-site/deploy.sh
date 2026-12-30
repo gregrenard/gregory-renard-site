@@ -63,6 +63,9 @@ echo "==> 5c/7 WebMCP tools (webmcp.js) on every content page + agent-skills ind
 python3 "$SKILL_DIR/add-webmcp.py" $ASK_PAGES
 python3 "$SKILL_DIR/make-agent-skills-index.py"
 
+echo "==> 5d/7 hand-managed Privacy page (EN + FR), before the French twins and the sitemap are built"
+python3 "$SKILL_DIR/make-privacy-page.py"
+
 echo "==> 6/6  bump sitemap <lastmod> to today"
 TODAY="$(date +%F)"
 sed -i '' "s|<lastmod>[^<]*</lastmod>|<lastmod>$TODAY</lastmod>|g" sitemap.xml
@@ -72,6 +75,13 @@ python3 "$SKILL_DIR/build-fr.py"
 
 echo "==> 7/7  static pre-render (headless, EN + FR): real content for no-JS / non-JS crawlers"
 python3 "$SKILL_DIR/prerender.py"
+
+echo "==> 8/8  Markdown twins + <link rel=alternate>, lower-case aliases (/method), French and section llms.txt, schema feed  (after the pre-render)"
+python3 "$SKILL_DIR/make-markdown-twins.py"
+python3 "$SKILL_DIR/make-lowercase-aliases.py"
+python3 "$SKILL_DIR/make-llms-fr.py"
+python3 "$SKILL_DIR/make-section-llms.py"
+python3 "$SKILL_DIR/make-schema-feed.py"
 
 echo
 bash "$SKILL_DIR/verify.sh"

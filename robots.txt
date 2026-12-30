@@ -26,3 +26,5 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://gregory-renard.com/sitemap.xml
+
+schemamap: https://gregory-renard.com/schemamap.xml

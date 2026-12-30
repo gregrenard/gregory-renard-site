@@ -1,0 +1,16 @@
+# Who is Gregory Renard? - Gregory Renard
+
+> The story of Gregory Renard — a pioneer of applied AI, conversational AI and NLP for 30+ years, from xBrain and Angie to NASA FDL and Cognitive Orchestration™.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [Who is Gregory Renard?](https://gregory-renard.com/Why): The story of Gregory Renard — a pioneer of applied AI, conversational AI and NLP for 30+ years, from xBrain and Angie to NASA FDL and Cognitive Orchestration™.
+- [Who is Gregory Renard? as Markdown](https://gregory-renard.com/Why.md): the same page as plain text.
+- [Qui est Gregory Renard ?, in French](https://gregory-renard.com/fr/Why): L'histoire de Gregory Renard — pionnier de l'IA appliquée, de l'IA conversationnelle et du NLP depuis plus de 30 ans, de xBrain et Angie au NASA FDL et à Cognitive Orchestration™.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

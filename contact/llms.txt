@@ -1,0 +1,16 @@
+# Contact - Gregory Renard
+
+> Let's build. From strategy to production — if your organization is ready to move from experimentation to real results, get in touch.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [Contact](https://gregory-renard.com/Contact): Let's build. From strategy to production — if your organization is ready to move from experimentation to real results, get in touch.
+- [Contact as Markdown](https://gregory-renard.com/Contact.md): the same page as plain text.
+- [Contact, in French](https://gregory-renard.com/fr/Contact): Construisons. De la stratégie à la production — si votre organisation est prête à passer de l'expérimentation à de vrais résultats, contactons-nous.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

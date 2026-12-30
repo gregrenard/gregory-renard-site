@@ -1,0 +1,16 @@
+# AI Ethics & Responsibility - Gregory Renard
+
+> AI must stay human-centered. Since 2016, Gregory Renard has publicly championed an ethical, responsible approach to artificial intelligence.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [AI Ethics & Responsibility](https://gregory-renard.com/Ethics): AI must stay human-centered. Since 2016, Gregory Renard has publicly championed an ethical, responsible approach to artificial intelligence.
+- [AI Ethics & Responsibility as Markdown](https://gregory-renard.com/Ethics.md): the same page as plain text.
+- [Éthique & responsabilité de l'IA, in French](https://gregory-renard.com/fr/Ethics): L'IA doit rester centrée sur l'humain. Depuis 2016, Gregory Renard défend publiquement une approche éthique et responsable de l'intelligence artificielle.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

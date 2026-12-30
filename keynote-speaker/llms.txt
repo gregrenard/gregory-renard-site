@@ -1,0 +1,16 @@
+# AI Keynote Speaker - Gregory Renard
+
+> AI keynotes for executive decision-makers. No hype, no theory for theory's sake — clear signals and field experience for critical decisions.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [AI Keynote Speaker](https://gregory-renard.com/Keynote-Speaker): AI keynotes for executive decision-makers. No hype, no theory for theory's sake — clear signals and field experience for critical decisions.
+- [AI Keynote Speaker as Markdown](https://gregory-renard.com/Keynote-Speaker.md): the same page as plain text.
+- [Conférencier IA (keynotes), in French](https://gregory-renard.com/fr/Keynote-Speaker): Keynotes sur l'IA pour dirigeants et décideurs. Pas de hype, pas de théorie pour la théorie — des signaux clairs et l'expérience du terrain pour des décisions critiques.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

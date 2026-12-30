@@ -1,0 +1,16 @@
+# AI for Humanity 2018 - Gregory Renard
+
+> Recap of Gregory Renard's evening at the Élysée Palace with President Emmanuel Macron for the AI for Humanity summit — as one of the three co-initiators of AI4Humanity, France's national AI strategy.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [AI for Humanity 2018](https://gregory-renard.com/AI-for-Humanity-2018): Recap of Gregory Renard's evening at the Élysée Palace with President Emmanuel Macron for the AI for Humanity summit — as one of the three co-initiators of AI4Humanity, France's national AI strategy.
+- [AI for Humanity 2018 as Markdown](https://gregory-renard.com/AI-for-Humanity-2018.md): the same page as plain text.
+- [AI for Humanity 2018, in French](https://gregory-renard.com/fr/AI-for-Humanity-2018): Retour sur la soirée de Gregory Renard à l'Élysée avec le président Emmanuel Macron pour le sommet AI for Humanity — l'un des trois co-initiateurs d'AI4Humanity, la stratégie nationale d'IA de la France.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

@@ -1,0 +1,16 @@
+# Press & Recognition - Gregory Renard
+
+> Recognized for shaping applied AI — from NASA's applied-AI excellence award to national honors and the world's largest stages.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [Press & Recognition](https://gregory-renard.com/Press): Recognized for shaping applied AI — from NASA's applied-AI excellence award to national honors and the world's largest stages.
+- [Press & Recognition as Markdown](https://gregory-renard.com/Press.md): the same page as plain text.
+- [Presse & distinctions, in French](https://gregory-renard.com/fr/Press): Reconnu pour son rôle dans l'IA appliquée — du prix d'excellence IA appliquée de la NASA aux distinctions nationales et aux plus grandes scènes du monde.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

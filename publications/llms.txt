@@ -1,0 +1,16 @@
+# Publications, Patents & Research - Gregory Renard
+
+> Three decades at the frontier of applied AI — space science, enterprise automation and responsible AI, with 15+ patents and peer-reviewed work.
+
+A focused index for this section. Index of the whole site: https://gregory-renard.com/llms.txt
+
+## This section
+
+- [Publications, Patents & Research](https://gregory-renard.com/Publications): Three decades at the frontier of applied AI — space science, enterprise automation and responsible AI, with 15+ patents and peer-reviewed work.
+- [Publications, Patents & Research as Markdown](https://gregory-renard.com/Publications.md): the same page as plain text.
+- [Publications, brevets & recherche, in French](https://gregory-renard.com/fr/Publications): Trois décennies à la frontière de l'IA appliquée — sciences spatiales, automatisation d'entreprise et IA responsable, avec plus de 15 brevets et des travaux évalués par les pairs.
+
+## Facts about Gregory Renard
+
+- [Facts, dates, projects and contact routes](https://gregory-renard.com/ask-gregory.md)
+- [Contact](https://gregory-renard.com/Contact)

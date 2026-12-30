@@ -50,7 +50,7 @@ for t in $(grep -rhoE "assets/[A-Za-z0-9%@_./-]+\.(png|jpg|jpeg|webp|gif|svg|mp4
 done
 
 echo "--- (f) permanent redirect / SEO files intact (must NOT be clobbered by a sync) ---"
-for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js webmcp.js .nojekyll .well-known/agent-skills/index.json .well-known/ard.json ask-prompts.js; do
+for pf in 404.html services.html keynotes-speaker.html CNAME robots.txt sitemap.xml llms.txt support.js webmcp.js .nojekyll .well-known/agent-skills/index.json .well-known/ard.json ask-prompts.js Privacy.html fr/Privacy.html fr/llms.txt schemamap.xml schema-feed.jsonl; do
   [ -f "$pf" ] && echo "  ok: $pf" || { echo "  BAD: $pf MISSING"; fail=1; }
 done
 # 404.html must still carry its migration redirect logic
@@ -166,6 +166,52 @@ done
 [ $kfail -eq 0 ] && echo "  ok: webmcp.js referenced on every content page"
 node --check webmcp.js 2>/dev/null && echo "  ok: webmcp.js parses" || { echo "  BAD: webmcp.js does not parse (or node missing)"; fail=1; }
 python3 "$SKILL_DIR/make-agent-skills-index.py" --check || fail=1
+
+echo "--- (l) twins, aliases, privacy page, French llms.txt ---"
+python3 - "$SKILL_DIR" <<'PYL' || fail=1
+import os, re, sys
+sys.path.insert(0, sys.argv[1])
+from manifest import prerender_files, content_slugs, static_slugs, SITE
+bad = []
+pages = [(p, f) for f in prerender_files() + [s + ".html" for s in static_slugs()] for p in ("", "fr/") if os.path.exists(p + f)]
+for prefix, f in pages:
+    path = prefix + f
+    md = path[:-5] + ".md"
+    if not os.path.exists(md):
+        bad.append("no Markdown twin: " + md); continue
+    t = open(md, encoding="utf-8").read()
+    if not t.startswith("---\ntitle:") or len(t) < 500:
+        bad.append("Markdown twin too short or without front matter: " + md)
+    if ('type="text/markdown" href="/%s"' % md) not in open(path, encoding="utf-8").read():
+        bad.append("%s lacks its <link rel=alternate type=text/markdown>" % path)
+for slug in content_slugs() + static_slugs():
+    if slug == slug.lower():
+        continue
+    for prefix in ("", "fr/"):
+        a = os.path.join(prefix + slug.lower(), "index.html")
+        if os.path.exists(prefix + slug + ".html") and not (os.path.exists(a) and ('rel="canonical" href="%s/%s%s"' % (SITE, prefix, slug)) in open(a, encoding="utf-8").read()):
+            bad.append("lower-case alias missing or wrong: " + a)
+for lang, p in (("en", "Privacy.html"), ("fr", "fr/Privacy.html")):
+    if not os.path.exists(p):
+        bad.append("missing " + p); continue
+    s = open(p, encoding="utf-8").read()
+    txt = re.sub(r"\s+", " ", re.sub(r"<style.*?</style>|<script.*?</script>|<[^>]+>", " ", s, flags=re.S))
+    if len(txt) < 1500: bad.append(p + ": too short for a privacy notice")
+    if "<main" not in s or s.count("<h1") != 1: bad.append(p + ": needs one <h1> inside <main>")
+    for tgt in ("https://gregory-renard.com/Privacy", "https://gregory-renard.com/fr/Privacy"):
+        if tgt not in s: bad.append("%s: link to %s missing (hreflang/canonical)" % (p, tgt))
+for slug in content_slugs():
+    sec = os.path.join(slug.lower(), "llms.txt")
+    if not os.path.exists(sec): bad.append("section index missing: " + sec)
+    elif ("/%s/llms.txt" % slug.lower()) not in open("llms.txt", encoding="utf-8").read(): bad.append("root llms.txt does not link " + sec)
+if not re.search(r"^schemamap:\s*https://gregory-renard\.com/schemamap\.xml", open("robots.txt", encoding="utf-8").read(), re.M | re.I): bad.append("robots.txt has no schemamap line")
+elif not (os.path.exists("schemamap.xml") and os.path.exists("schema-feed.jsonl")): bad.append("schemamap.xml or schema-feed.jsonl missing")
+if not os.path.exists("fr/llms.txt"): bad.append("fr/llms.txt missing")
+elif "fr/llms.txt" not in open("llms.txt", encoding="utf-8").read(): bad.append("root llms.txt does not link fr/llms.txt")
+for b in bad: print("  BAD:", b)
+if not bad: print("  ok: %d Markdown twins, lower-case aliases, Privacy EN+FR, fr/llms.txt" % len(pages))
+sys.exit(1 if bad else 0)
+PYL
 
 echo
 [ $fail -eq 0 ] && echo "VERIFY: all checks passed ✅" || echo "VERIFY: FAILURES above ❌"

@@ -35,7 +35,7 @@ def _by_role(*roles):
 
 def design_pages():
     """Every Design-side filename to pull, home included (extract-pulled.py)."""
-    return [p["design"] for p in PAGES]
+    return [p["design"] for p in PAGES if p.get("design")]
 
 
 def home_design():
@@ -61,6 +61,11 @@ def stub_slugs():
     return [p["slug"] for p in _by_role("stub")]
 
 
+def static_slugs():
+    """Hand-managed pages (no Design source): in the sitemap and llms.txt, not renamed, not pre-rendered."""
+    return [p["slug"] for p in _by_role("static")]
+
+
 def prerender_files():
     """Deployed .html files that carry a static pre-render mirror (index.html first)."""
     return ["index.html"] + [s + ".html" for s in content_slugs()]
@@ -68,7 +73,7 @@ def prerender_files():
 
 def sitemap_urls():
     """Canonical URLs that must appear in sitemap.xml AND llms.txt."""
-    return [SITE + "/"] + [SITE + "/" + s for s in content_slugs()]
+    return [SITE + "/"] + [SITE + "/" + s for s in content_slugs() + static_slugs()]
 
 
 _QUERIES = {
@@ -77,6 +82,7 @@ _QUERIES = {
     "subpages": subpage_slugs,
     "content": content_slugs,
     "stubs": stub_slugs,
+    "static": static_slugs,
     "prerender": prerender_files,
     "sitemap-urls": sitemap_urls,
 }
