@@ -191,6 +191,8 @@ for slug in content_slugs() + static_slugs():
         a = os.path.join(prefix + slug.lower(), "index.html")
         if os.path.exists(prefix + slug + ".html") and not (os.path.exists(a) and ('rel="canonical" href="%s/%s%s"' % (SITE, prefix, slug)) in open(a, encoding="utf-8").read()):
             bad.append("lower-case alias missing or wrong: " + a)
+for p in ("index.html", "Why.html", "fr/index.html", "fr/Why.html"):
+    if '"contactPoint"' not in open(p, encoding="utf-8").read(): bad.append(p + ": the Organization in the JSON-LD has no contactPoint")
 for lang, p in (("en", "Privacy.html"), ("fr", "fr/Privacy.html")):
     if not os.path.exists(p):
         bad.append("missing " + p); continue

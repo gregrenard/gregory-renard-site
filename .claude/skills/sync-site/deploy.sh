@@ -62,6 +62,7 @@ python3 "$SKILL_DIR/add-ask-widget.py" $ASK_PAGES
 echo "==> 5c/7 WebMCP tools (webmcp.js) on every content page + agent-skills index (digests from the SKILL.md files)"
 python3 "$SKILL_DIR/add-webmcp.py" $ASK_PAGES
 python3 "$SKILL_DIR/make-agent-skills-index.py"
+python3 "$SKILL_DIR/enrich-org-schema.py" index.html Why.html
 
 echo "==> 5d/7 hand-managed Privacy page (EN + FR), before the French twins and the sitemap are built"
 python3 "$SKILL_DIR/make-privacy-page.py"
