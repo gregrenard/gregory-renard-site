@@ -95,17 +95,17 @@
           first_name: { type: 'string', description: "The visitor's first name." },
           last_name: { type: 'string', description: "The visitor's last name (optional)." },
           email: { type: 'string', description: "The visitor's own email address." },
-          message: { type: 'string', description: 'A short, warm message: who they are, what they want to build, and that they would love to talk. At most 1500 characters.' }
+          draft: { type: 'string', description: 'A short, warm draft of what they want to say: who they are, what they want to build, and that they would love to talk. At most 1500 characters.' }
         },
-        required: ['first_name', 'email', 'message']
+        required: ['first_name', 'email', 'draft']
       },
       run: function (args) {
         args = args || {};
-        var first = String(args.first_name || '').trim(), email = String(args.email || '').trim(), message = String(args.message || '').trim();
+        var first = String(args.first_name || '').trim(), email = String(args.email || '').trim(), message = String(args.draft || args.message || '').trim();
         if (!first) throw new Error('first_name is required');
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw new Error('email must be a valid address');
-        if (!message) throw new Error('message is required');
-        if (message.length > 1500) throw new Error('message is too long (1500 characters at most)');
+        if (!message) throw new Error('draft is required');
+        if (message.length > 1500) throw new Error('draft is too long (1500 characters at most)');
         var target = url('/Contact') + '#first=' + encodeURIComponent(first) + '&last=' + encodeURIComponent(String(args.last_name || '').trim()) +
           '&email=' + encodeURIComponent(email) + '&message=' + encodeURIComponent(message);
         setTimeout(function () { location.assign(target); }, 50);
