@@ -27,7 +27,7 @@ Usage:
   python3 add-ask-widget.py                          # default: index.html
   python3 add-ask-widget.py index.html Why.html Ethics.html   # any pages
 """
-import os, re, sys, urllib.parse
+import json, os, re, sys, urllib.parse
 
 BRIEF = "https://gregory-renard.com/ask-gregory.md"
 PROMPT = (
@@ -159,11 +159,14 @@ def _icon(fname):
 ICONS = {n: _icon(f) for n, f in [("Claude", "claude"), ("ChatGPT", "chatgpt"),
                                   ("Gemini", "gemini"), ("Perplexity", "perplexity")]}
 
-# English link by default; data-fr carries the French one, swapped in by the page script
-# according to the site's own FR/EN toggle.
+# The prompts are NOT in the page: they sit in /ask-prompts.js (written by main()) and are added to the link when it is used
+# (click, or language switch in the popup). Pages stay light, and nothing in the HTML reads like instructions aimed at an agent.
+def _bare(base):
+    return re.sub(r"[?&]q=$", "", base)
+
+
 def _btn(name, base, cls, inner):
-    return (f'<a class="{cls}" data-name="{name}" href="{base + Q}" data-en="{base + Q}" '
-            f'data-fr="{base + QF}" target="_blank" rel="noopener" '
+    return (f'<a class="{cls}" data-name="{name}" href="{_bare(base)}" data-base="{base}" target="_blank" rel="noopener" '
             f'aria-label="Ask {name} about Gregory Renard" title="{name}">{inner}</a>')
 
 BUTTONS = "".join(_btn(n, b, "grx-ask-btn", ICONS[n]) for n, b in PROVIDER_BASES)
@@ -256,7 +259,7 @@ BLOCK = (
     "ps.textContent=f?'Demandez à votre IA à propos de Gregory':EN0[3]}"
     "sync();el.addEventListener('mouseenter',sync);setTimeout(sync,700);setTimeout(sync,2000);"
     "document.addEventListener('click',function(){setTimeout(sync,200)});"
-    "el.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.grx-ask-btn');if(a)a.href=a.getAttribute(isFr()?'data-fr':'data-en')},true);"
+    "el.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.grx-ask-btn');if(a&&window.__askHref)a.href=window.__askHref(a,isFr())},true);"
     "})();</script>"
 )
 
@@ -368,7 +371,7 @@ var EP='__EP__',el=document.getElementById('grx-talk');if(!el)return;
 var FR={role:'Architecte IA appliquée · depuis 1996',title:'Demandez à votre IA à propos de Gregory.',lead:'Faites connaissance — mon parcours, mes valeurs, mon travail — via votre propre assistant IA. Un projet ? Il vous aidera à me contacter, et je vous dirai honnêtement ce qu’il faut pour y arriver. Sans bluff, sans POC sans fin.',proof:'NASA FDL Award of Merit · ONU AI for Good · World Economic Forum · IA native depuis 1996',formH:'Vous préférez m’écrire directement ?',first:'Prénom *',last:'Nom',email:'Email professionnel *',msg:'Votre projet',ph:'Votre organisation, où vous en êtes avec l’IA, ce que vous aimeriez accomplir…',err:'Merci d’indiquer votre prénom et un email valide.',send:'Envoyer mon message →',okH:'Message reçu.',okP:'Merci — l’équipe de Gregory revient vers vous très vite.',or:'ou',aiP:'Votre assistant lit mon brief public et répond à vos questions : mon parcours, mes valeurs, mes projets, mes interventions récentes. Claude et ChatGPT s’ouvrent avec le prompt prêt — appuyez simplement sur Entrée.',more:'Ouvrir la page de contact complète'};
 var EN={},ta=el.querySelector('textarea');EN.ph=ta.getAttribute('placeholder');
 [].forEach.call(el.querySelectorAll('[data-k]'),function(n){EN[n.getAttribute('data-k')]=n.innerHTML});
-function lang(fr){[].forEach.call(el.querySelectorAll('[data-k]'),function(n){var k=n.getAttribute('data-k');if(fr)n.textContent=FR[k];else n.innerHTML=EN[k]});ta.setAttribute('placeholder',fr?FR.ph:EN.ph);[].forEach.call(el.querySelectorAll('.grx-t-btn'),function(a){a.href=a.getAttribute(fr?'data-fr':'data-en')})}
+function lang(fr){[].forEach.call(el.querySelectorAll('[data-k]'),function(n){var k=n.getAttribute('data-k');if(fr)n.textContent=FR[k];else n.innerHTML=EN[k]});ta.setAttribute('placeholder',fr?FR.ph:EN.ph);[].forEach.call(el.querySelectorAll('.grx-t-btn'),function(a){if(window.__askHref)a.href=window.__askHref(a,fr)})}
 var last=null,f=el.querySelector('form'),err=el.querySelector('.grx-t-err'),ok=el.querySelector('.grx-t-ok');
 var fh=el.querySelector('.grx-t-fh'),fw=el.querySelector('.grx-t-fw');fh.addEventListener('click',function(){fh.classList.toggle('grx-show');fw.classList.toggle('grx-show')});
 function open(fr){last=document.activeElement;lang(fr);fh.classList.remove('grx-show');fw.classList.remove('grx-show');f.style.display='';ok.style.display='none';err.style.display='none';el.classList.add('grx-open');document.documentElement.style.overflow='hidden';setTimeout(function(){var i=el.querySelector('.grx-t-btn');i&&i.focus()},30)}
@@ -395,23 +398,49 @@ f.addEventListener('submit',function(e){
 TALK_BLOCK = TALK_CSS + TALK_HTML + TALK_JS.replace("__EP__", ENDPOINT)
 
 
+PROMPTS_JS = ("/* The prompts the \"Ask your AI\" buttons send to the visitor's own assistant. Kept out of the page HTML on purpose: the buttons add them to\n"
+              "   the link when it is used (see add-ask-widget.py). */\n"
+              "window.__askPrompts=" + json.dumps({"en": PROMPT, "fr": PROMPT_FR}, ensure_ascii=False) + ";\n"
+              "window.__askHref=function(a,fr){var b=a.getAttribute('data-base')||'';var p=window.__askPrompts[fr?'fr':'en']||'';return p?b+encodeURIComponent(p):b};\n")
+TAG = '<script src="/ask-prompts.js" defer></script>'
+OLD_ANCHOR = re.compile(r'<a class="(grx-ask-btn|grx-t-btn)" data-name="(\w+)" href="[^"]*" data-en="([^"]*)" data-fr="[^"]*" target="_blank"')
+
+
+def upgrade(s):
+    """Pages patched by an earlier version carry the prompts three times per link: rewrite those links in place (idempotent)."""
+    def link(m):
+        en = m.group(3)
+        base = en[:-len(Q)] if en.endswith(Q) else en
+        return '<a class="%s" data-name="%s" href="%s" data-base="%s" target="_blank"' % (m.group(1), m.group(2), _bare(base), base)
+    s = OLD_ANCHOR.sub(link, s)
+    s = s.replace("if(a)a.href=a.getAttribute(isFr()?'data-fr':'data-en')", "if(a&&window.__askHref)a.href=window.__askHref(a,isFr())")
+    s = s.replace("a.href=a.getAttribute(fr?'data-fr':'data-en')", "if(window.__askHref)a.href=window.__askHref(a,fr)")
+    return s
+
+
 def main():
     files = sys.argv[1:] or ["index.html"]
     n = 0
+    open("ask-prompts.js", "w", encoding="utf-8", newline="").write(PROMPTS_JS)
     for f in files:
         if not os.path.exists(f):
             continue
         s = open(f, encoding="utf-8").read()
         if "</body>" not in s:
             continue
+        before = s
+        s = upgrade(s)
         add = ""
         if 'id="grx-ask"' not in s:
             add += BLOCK
         if 'id="grx-talk"' not in s:
             add += TALK_BLOCK
-        if not add:
+        if "/ask-prompts.js" not in s:
+            add += TAG
+        if add:
+            s = s.replace("</body>", add + "\n</body>", 1)
+        if s == before:
             continue
-        s = s.replace("</body>", add + "\n</body>", 1)
         open(f, "w", encoding="utf-8", newline="").write(s)
         n += 1
         print("  ask widget/modal:", f)
