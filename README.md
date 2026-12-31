@@ -3,6 +3,17 @@
 Personal site of Gregory Renard — AI architect. Static site served by GitHub Pages at
 **https://gregory-renard.com**.
 
+## Skills in this repository (for a coding agent that just cloned or pulled it)
+
+This repository ships its own working method as skills in `.claude/skills/`. A coding agent loads them from there automatically; read the one that matches the task before changing anything.
+
+| Task | Skill | What it does |
+|---|---|---|
+| Publish a page change from the design source | `.claude/skills/sync-site/` | Pulls the pages, applies the deploy transforms (clean URLs, pre-render, language build, Markdown twins, discovery files), runs `verify.sh`, and publishes only if every gate passes. |
+| Make the site easy for AI agents, and keep it so | `.claude/skills/agent-readiness-fix/` | A measured loop: scan, sort each failing check by what it takes, fix, verify offline, publish, rescan, record, stop after three flat attempts. Its README is written for an agent; `PRINCIPLES.md` holds the general rules. |
+
+Work end to end in this order: change the content in the design source, run the sync skill, then run the readiness loop on the result. Other concerns of a good site (desktop and mobile rendering, search visibility, speed) are gates in `verify.sh`; add a check there when you find a new failure class instead of fixing it once by hand.
+
 > ### Reading this repo to reproduce the setup elsewhere?
 >
 > **Start with [`ADAPT-THIS-SETUP.md`](ADAPT-THIS-SETUP.md), not with the code.** It is
