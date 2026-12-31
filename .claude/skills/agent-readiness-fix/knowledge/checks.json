@@ -1,0 +1,136 @@
+{
+ "_lessons": [
+  "The cached score endpoint (GET /api/score/<domain>) can be several scans old; POST /api/scan returns the latest scan. A request right after publishing can return the previous scan for 10-20 minutes; the scanner page's Rescan link (/scan/<domain>?rescan=1) forces a new one.",
+  "The scanner probes lower-case paths (/about, /privacy, /method/llms.txt); a site with capitalised page URLs needs lower-case aliases carrying real text, and on a case-insensitive file system the aliases must be folders.",
+  "GitHub Pages' default Jekyll build skips dot-folders: without an empty .nojekyll, /.well-known/* is a 404.",
+  "Emerging-tier checks are worth 0 overall points even when they pass, but their layer points show in the page's breakdown.",
+  "A check can warn on a heuristic that does not fit the site (for example a content-trust hint on a tool that returns no third-party text); do not declare something untrue to clear it.",
+  "Never push unless the site's own verification exited 0: chain with && (a ';' pushed a failing state once). When steps are rerun by hand, keep the deploy order (privacy page, then the Markdown twins) or the Markdown alternate link disappears from regenerated pages.",
+  "The headline score is a rounded integer: a gain inside a layer (accessibility 24.5 to 25) is real progress, so an attempt counts as moved when the headline OR the sum of the layers changes."
+ ],
+ "agent-discovery-file": {
+  "attempts": 1,
+  "fix": "/.well-known/agent-skills/index.json (Agent Skills Discovery v0.2.0) with SKILL.md files and sha256 digests generated from them.",
+  "note": "Emerging tier: no overall points.",
+  "status": "solved"
+ },
+ "agent-friendly-404": {
+  "note": "Needs a Markdown 404 body when Accept: text/markdown; a static host sends the same 404 page to everyone.",
+  "status": "out-of-reach"
+ },
+ "agent-instruction": {
+  "attempts": 1,
+  "fix": "A 'When to use this site' section in llms.txt, and agent-skill descriptions that start 'Use when ...'.",
+  "gain_seen": 1.2,
+  "status": "solved"
+ },
+ "agent-rules-repo": {
+  "attempts": 3,
+  "note": "AGENTS.md exists in the public repository; llms.txt and every page's popup link the repository; the scanner still could not locate it.",
+  "status": "stuck"
+ },
+ "ard-catalog": {
+  "attempts": 1,
+  "fix": "/.well-known/ard.json (v1.0): specVersion, entries with lower-case urn:air identifiers, a media type, exactly one of url or data, 2 to 5 representativeQueries.",
+  "gain_seen": 3.7,
+  "status": "solved"
+ },
+ "ard-entries-valid": {
+  "attempts": 1,
+  "fix": "Same file: unique domain-anchored urn:air:<host>:<name>[:<kind>] identifiers.",
+  "status": "solved"
+ },
+ "ard-trust-manifest": {
+  "attempts": 2,
+  "fix": "trustManifests on every entry with contributor (the site's own URL) AND a non-empty extensions member (maintainer, source repository). A contributor alone is not valid. No signature claimed.",
+  "note": "Emerging tier: no overall points.",
+  "status": "solved"
+ },
+ "chatgpt-app-listed": {
+  "note": "A listing for an application; a content site is not one.",
+  "status": "out-of-reach"
+ },
+ "content-no-js": {
+  "attempts": 1,
+  "fix": "Moved the assistant prompts out of link attributes (three copies per link) into an external script read when the link is used: home page 326 KB to 189 KB, text ratio 3.3% to 8.3%, and no instruction-like text left in the HTML.",
+  "gain_seen": 2.0,
+  "status": "solved"
+ },
+ "link-headers-discovery": {
+  "note": "Needs HTTP Link response headers: not settable on a static host.",
+  "status": "out-of-reach"
+ },
+ "markdown-frontmatter": {
+  "attempts": 1,
+  "fix": "YAML front matter (title, description, url, language) on each Markdown twin.",
+  "status": "solved"
+ },
+ "markdown-link-alternate": {
+  "attempts": 1,
+  "fix": "<link rel=alternate type=text/markdown href=...> in each page's head.",
+  "status": "solved"
+ },
+ "markdown-negotiation": {
+  "attempts": 1,
+  "fix": "Option (b): a static /index.md with real Markdown content.",
+  "status": "solved"
+ },
+ "markdown-negotiation-vary": {
+  "note": "Needs Accept-based content negotiation and a Vary header: server behaviour.",
+  "status": "out-of-reach"
+ },
+ "markdown-url-fallback": {
+  "attempts": 1,
+  "fix": "A .md twin for every page in each language, generated from the page's own pre-render, including /index.md.",
+  "status": "solved"
+ },
+ "mcp-multi-surface-coverage": {
+  "note": "Needs a product MCP server and a documentation MCP server: a hosted service, not files.",
+  "status": "out-of-reach"
+ },
+ "modular-llms-txt": {
+  "attempts": 1,
+  "fix": "A small llms.txt in each section folder the scanner probes (/method/llms.txt, /why/llms.txt, ...) plus /fr/llms.txt, all linked from the root llms.txt.",
+  "status": "solved"
+ },
+ "nlweb-schema-feeds": {
+  "attempts": 1,
+  "fix": "robots.txt 'schemamap:' line, a sitemap-format schemamap.xml with <sf:contentType>structuredData/schema.org</sf:contentType>, and a JSON Lines feed of schema.org objects. Format from the scanner's recommendation text.",
+  "status": "solved"
+ },
+ "org-schema-completeness": {
+  "fix": "On the Organization a person works for: email, a ContactPoint (general inquiries) with the published contact address, and locality-only PostalAddress entries for the cities the organisation publishes. Use only published facts: no street or phone when none is published.",
+  "gain_seen": 0.5,
+  "note": "Complete means contact details AND an address; a name and url alone leave it at half.",
+  "status": "solved"
+ },
+ "pricing-info": {
+  "attempts": 1,
+  "note": "Needs a real price and currency in a page or Offer markup. Not invented. The book has no published price either.",
+  "owner_fact": true,
+  "status": "stuck"
+ },
+ "pricing-md": {
+  "attempts": 1,
+  "fix": "An honest pricing.md that says prices are not published and how the work is structured and scoped: accepted as a structured pricing.md.",
+  "note": "Emerging tier: no overall points. Contains no price.",
+  "status": "solved"
+ },
+ "trust-anchors": {
+  "attempts": 2,
+  "fix": "A real privacy page of 500+ characters at /Privacy AND lower-case aliases that carry the full page text (/privacy, /about for the about page): thin redirect stubs did not count.",
+  "gain_seen": 0.6,
+  "status": "solved"
+ },
+ "webmcp": {
+  "attempts": 2,
+  "fix": "A script that registers read-only and form-filling tools with document.modelContext.registerTool (feature-detect navigator.modelContext and window.toolManager too), verb-led names, annotations declared in each tool's own definition, errors from the API swallowed. 0/8 to 7.2/8.",
+  "gain_seen": 17.8,
+  "status": "solved"
+ },
+ "webmcp-untrusted-content-hint": {
+  "attempts": 3,
+  "note": "Warns that one tool 'looks like' it returns text written by others. No tool returns third-party text; declaring untrustedContentHint false, in the tool definition or at registration, did not clear it. Do not declare true for tools that return only the site's own text. Also tried: renaming a tool named like a profile to a descriptive verb-led name, and renaming the text parameter message to draft: neither cleared it. Next idea only if needed: the heuristic may require untrustedContentHint true, which would be untrue here.",
+  "status": "false-positive"
+ }
+}

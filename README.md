@@ -86,7 +86,7 @@ A set of generated and permanent files makes the site easy for AI agents to read
 | Addresses agents try | lower-case aliases that carry the page text, as folders (not files, because of case-insensitive file systems) | `make-lowercase-aliases.py` | none |
 | Contact and structured data from published facts only | contact point and locations on the organisation | `enrich-org-schema.py` | use only what you publish |
 | Say plainly what is not published | a pricing file that states that prices are not published and how work is scoped | hand-written | state your own reality; never a made-up number |
-| A measured loop | scan, fix, verify offline, publish, rescan, record, stop after three attempts that change nothing | a separate, generic skill (`agent-readiness-fix`) maintained outside this repository | ask the maintainer for it; its README is written for an agent |
+| A measured loop | scan, fix, verify offline, publish, rescan, record, stop after three attempts that change nothing | the generic skill in `.claude/skills/agent-readiness-fix/` (loaded after a `git pull`) | read its README first, it is written for an agent; it names no scanner, set `READINESS_API` |
 
 Gotchas that cost time and are worth knowing before you start: this host publishes every folder of the repository, hidden ones included, so private tooling and notes must live elsewhere; a default build skips dot-folders unless a marker file is present (the discovery files live in one); capitalised addresses are 404 when an agent lower-cases them; a scanner's cached score can be several scans old; and verification must pass before anything is published.
 

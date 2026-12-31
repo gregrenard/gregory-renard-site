@@ -22,4 +22,4 @@ This repository is the **deployed output** of a website, not where its content i
 
 ## Making a site easier for agents
 
-The principles behind the generated files (readable without scripts, a plain-text twin of every page, one index and one facts file that agree, discovery files only for what exists, honest in-page tools, trust pages written from what the code does, tolerant addresses, a measured loop that stops after three flat attempts) are written up in general terms in the README section "Agent-readiness layer".
+The principles behind the generated files (readable without scripts, a plain-text twin of every page, one index and one facts file that agree, discovery files only for what exists, honest in-page tools, trust pages written from what the code does, tolerant addresses, a measured loop that stops after three flat attempts) are written up in general terms in the README section "Agent-readiness layer". The measured loop that applies them is the skill in `.claude/skills/agent-readiness-fix/`: read its README and `PRINCIPLES.md` before changing any generated file.
