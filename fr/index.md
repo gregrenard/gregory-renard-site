@@ -7,7 +7,7 @@ language: fr
 
 # Gregory Renard
 
-[Précommande Kindle ouverte · Broché le 12 janvier 2027 →](https://working-with-another-intelligence.com)
+[Travailler avec une autre intelligence](https://working-with-another-intelligence.com) — le nouveau livre de Marylene Delbourg-Delphis et Gregory Renard. [Précommande Kindle](https://www.amazon.fr/Travailler-avec-une-autre-intelligence/dp/B0HYQCSCHD) · [Broché le 12 janvier 2027 →](https://working-with-another-intelligence.com)
 
 L'IA, du côté de l'humain
 

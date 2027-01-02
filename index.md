@@ -7,7 +7,7 @@ language: en
 
 # Gregory Renard
 
-[Pre-order now on Kindle · Paperback out 12 January 2027 →](https://working-with-another-intelligence.com)
+[Working with Another Intelligence](https://working-with-another-intelligence.com) — the new book by Marylene Delbourg-Delphis and Gregory Renard. [Pre-order on Kindle](https://www.amazon.com/Working-with-Another-Intelligence/dp/B0HYQ99XL6) · [Paperback 12 January 2027 →](https://working-with-another-intelligence.com)
 
 AI — on humanity’s side
 
