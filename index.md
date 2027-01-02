@@ -7,7 +7,7 @@ language: en
 
 # Gregory Renard
 
-[Working with Another Intelligence](https://working-with-another-intelligence.com) — the new book by Marylene Delbourg-Delphis and Gregory Renard. [Pre-order on Kindle](https://www.amazon.com/Working-with-Another-Intelligence/dp/B0HYQ99XL6) · [Paperback 12 January 2027 →](https://working-with-another-intelligence.com)
+[Working with Another Intelligence](https://working-with-another-intelligence.com) — the new book by Marylene Delbourg-Delphis and Gregory Renard. [Pre-order on Kindle](https://www.amazon.com/dp/B0HYQ99XL6) · [Paperback 12 January 2027 →](https://working-with-another-intelligence.com)
 
 AI — on humanity’s side
 
@@ -77,7 +77,7 @@ AI works. Making it work within an organization is another story. Co-written wit
 
 🗓 Kindle pre-order open · Paperback out 12 January 2027, in English and in French.
 
-[Pre-order on Kindle →](https://www.amazon.com/Working-with-Another-Intelligence/dp/B0HYQ99XL6)[Discover the book →](https://working-with-another-intelligence.com)
+[Pre-order on Kindle →](https://www.amazon.com/dp/B0HYQ99XL6)[Discover the book →](https://working-with-another-intelligence.com)
 
 [Essays · The thinking behind the work Work in the Age of AI Two essays — The Technological Capital — distilling 30 years of applied AI into a vision for the future of work. Now available in English and French, with a 6-minute video overview. Read the essays →](https://gregory-renard.com/Essays)
 

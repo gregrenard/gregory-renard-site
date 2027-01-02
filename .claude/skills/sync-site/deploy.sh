@@ -50,6 +50,9 @@ python3 "$SKILL_DIR/hero-wrap-fix.py"
 echo "==> 4b'/6 mobile book banner (cover left, text right < 600px, instead of a centred cover over left-aligned text)"
 python3 "$SKILL_DIR/book-banner-mobile.py"
 
+echo "==> 4b''/6 book banner: Kindle link = the short /dp/ address the book site uses (opens the Amazon app cleanly on a phone)"
+sed -i '' 's|amazon\.com/Working-with-Another-Intelligence/dp/B0HYQ99XL6|amazon.com/dp/B0HYQ99XL6|g' *.dc.html index.html 2>/dev/null || true
+
 echo "==> 4c/6 photo galleries: .png refs -> .jpg (repo stores optimized JPEGs; Design references .png)"
 sed -i '' 's|\(assets/wef_digital_safety_sf/[A-Za-z0-9_-]*\)\.png|\1.jpg|g' *.dc.html index.html
 sed -i '' 's|\(assets/ai4humanity_elysee/[A-Za-z0-9_-]*\)\.png|\1.jpg|g' *.dc.html index.html
