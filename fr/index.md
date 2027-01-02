@@ -7,7 +7,7 @@ language: fr
 
 # Gregory Renard
 
-[Nouveau · Travailler avec une autre intelligence — le livre, le 12 janvier 2027 →](https://working-with-another-intelligence.com)
+[Précommande Kindle ouverte · Broché le 12 janvier 2027 →](https://working-with-another-intelligence.com)
 
 L'IA, du côté de l'humain
 
@@ -65,7 +65,7 @@ Le livre
 
 ## Travailler avec une autre intelligence
 
-Pourquoi la réussite de l'IA dépend plus des personnes que de la technologie. Co-écrit avec Marylène Delbourg-Delphis : deux ans au cœur d'un grand groupe industriel européen qui a fait passer l'IA de l'usage clandestin à sa propre plateforme souveraine, et ce que cela change pour tout dirigeant.
+L'IA marche. En faire un atout pour l'entreprise, c'est une autre affaire. Co-écrit avec Marylène Delbourg-Delphis : deux ans au cœur d'un grand groupe industriel européen qui a fait passer l'IA de l'usage clandestin à sa propre plateforme souveraine, et ce que cela change pour tout dirigeant.
 
 “La plupart des livres sur l'IA sont écrits depuis une salle de conférence, celui-ci vient du terrain.”
 
@@ -75,9 +75,9 @@ Pourquoi la réussite de l'IA dépend plus des personnes que de la technologie. 
 
 — Mariane Bekker, Founder, Founders Bay
 
-🗓 Sortie le 12 janvier 2027 · ebook et broché, en anglais et en français.
+🗓 Précommande Kindle ouverte · Broché le 12 janvier 2027, en anglais et en français.
 
-Découvrir le livre →
+[Précommander sur Kindle →](https://www.amazon.fr/Travailler-avec-une-autre-intelligence/dp/B0HYQCSCHD)[Découvrir le livre →](https://working-with-another-intelligence.com)
 
 [Essais · La pensée derrière le travail Le travail à l’ère de l’IA Deux essais — Le Capital Technologique — qui distillent 30 ans d’IA appliquée en une vision du futur du travail. Désormais disponibles en anglais et en français, avec une vidéo de synthèse de 6 minutes. Lire les essais →](https://gregory-renard.com/fr/Essays)
 

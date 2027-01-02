@@ -7,7 +7,7 @@ language: en
 
 # Gregory Renard
 
-[New · Working with Another Intelligence — the book, out 12 January 2027 →](https://working-with-another-intelligence.com)
+[Pre-order now on Kindle · Paperback out 12 January 2027 →](https://working-with-another-intelligence.com)
 
 AI — on humanity’s side
 
@@ -65,7 +65,7 @@ The book
 
 ## Working with Another Intelligence
 
-Why AI success depends more on people than technology. Co-written with Marylene Delbourg-Delphis: two years inside a large European industrial group that took AI from shadow use to its own sovereign platform, and what it means for every executive.
+AI works. Making it work within an organization is another story. Co-written with Marylene Delbourg-Delphis: two years inside a large European industrial group that took AI from shadow use to its own sovereign platform, and what it means for every executive.
 
 “Most AI books are written from a conference stage. This one comes from the trenches.”
 
@@ -75,9 +75,9 @@ Why AI success depends more on people than technology. Co-written with Marylene 
 
 — Mariane Bekker, Founder, Founders Bay
 
-🗓 Out 12 January 2027 · ebook and paperback, in English and in French.
+🗓 Kindle pre-order open · Paperback out 12 January 2027, in English and in French.
 
-Discover the book →
+[Pre-order on Kindle →](https://www.amazon.com/Working-with-Another-Intelligence/dp/B0HYQ99XL6)[Discover the book →](https://working-with-another-intelligence.com)
 
 [Essays · The thinking behind the work Work in the Age of AI Two essays — The Technological Capital — distilling 30 years of applied AI into a vision for the future of work. Now available in English and French, with a 6-minute video overview. Read the essays →](https://gregory-renard.com/Essays)
 
