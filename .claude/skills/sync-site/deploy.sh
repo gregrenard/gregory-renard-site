@@ -47,6 +47,9 @@ python3 "$SKILL_DIR/seo-clean-urls.py"
 echo "==> 4b/6 mobile hero-wrap fix (let hero titles wrap < 900px instead of shrinking)"
 python3 "$SKILL_DIR/hero-wrap-fix.py"
 
+echo "==> 4b'/6 mobile book banner (cover left, text right < 600px, instead of a centred cover over left-aligned text)"
+python3 "$SKILL_DIR/book-banner-mobile.py"
+
 echo "==> 4c/6 photo galleries: .png refs -> .jpg (repo stores optimized JPEGs; Design references .png)"
 sed -i '' 's|\(assets/wef_digital_safety_sf/[A-Za-z0-9_-]*\)\.png|\1.jpg|g' *.dc.html index.html
 sed -i '' 's|\(assets/ai4humanity_elysee/[A-Za-z0-9_-]*\)\.png|\1.jpg|g' *.dc.html index.html
