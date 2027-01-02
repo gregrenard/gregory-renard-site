@@ -47,7 +47,7 @@ python3 "$SKILL_DIR/seo-clean-urls.py"
 echo "==> 4b/6 mobile hero-wrap fix (let hero titles wrap < 900px instead of shrinking)"
 python3 "$SKILL_DIR/hero-wrap-fix.py"
 
-echo "==> 4b'/6 mobile book banner (cover left, text right < 600px, instead of a centred cover over left-aligned text)"
+echo "==> 4b'/6 mobile book banner (cover left, text right < 900px, instead of a centred cover over left-aligned text)"
 python3 "$SKILL_DIR/book-banner-mobile.py"
 
 echo "==> 4b''/6 book banner: Kindle link = the short /dp/ address the book site uses (opens the Amazon app cleanly on a phone)"
